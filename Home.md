@@ -39,7 +39,7 @@ The TIPS complement, with far more extensive explanations, the online HELP, Read
 
 When you fire up the `NLP_welcome_main.py` script you will see the following window with the rolling banner Go from texts to visuals at the simple click of a button! and rotating images of what the NLP Suite produces in output.
 
-![NLP Suite Welcome Page](https://github.com/NLP-Suite/NLP-Suite/tree/current-stable/lib/images/nlp-welcome.png)
+![NLP Suite Welcome Page](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/nlp-welcome.png)
 
 ## NLP Suite Menu Window
 
@@ -57,7 +57,7 @@ Upon entering the Suite, the menu window visualizes the range of options availab
 
 3. Tools that work at the sentence level.
 
- ![NLP Suite Tools](https://github.com/NLP-Suite/NLP-Suite/tree/current-stable/lib/images/nlp-tools.png)
+ ![NLP Suite Tools](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/nlp-tools.png)
 
 
 
