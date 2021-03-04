@@ -49,11 +49,11 @@ Upon entering the Suite, the menu window visualizes the range of options availab
 
 2. Tools that can deal indifferently with large sets of text files or a single file (e.g., the Stanford CoreNLP parser and annotators, knowledge-base annotators such as DBpedia or YAGO, WordNet, word clouds, sentence complexity and text readability, nominalization, Subject_Verb_Object extractor).
 
-> The NLP Suite heavily relies on Stanford CoreNLP, an open source, freeware natural language processing package (originally in Java and more recently also in Python, stanza (https://stanfordnlp.github.io/CoreNLP/). CoreNLP provides the basic parser and a variety of annotators for gender, quote, Name Entity Recognition, NER normalized date, sentiment analysis, coreference).
+The NLP Suite heavily relies on Stanford CoreNLP, an open source, freeware natural language processing package (originally in Java and more recently also in Python, stanza (https://stanfordnlp.github.io/CoreNLP/). CoreNLP provides the basic parser and a variety of annotators for gender, quote, Name Entity Recognition, NER normalized date, sentiment analysis, coreference).
 
-> More generally, the Suite relies on a wide variety of Python 3 packages stitched together to provide a hassle-free experience for non-experts.
+More generally, the Suite relies on a wide variety of Python 3 packages stitched together to provide a hassle-free experience for non-experts.
 
-> Several GUIs provide seamless pipelines, going from to text to geographic maps, from text to SVOs mapped in network graphs and maps, from text to narrative elements and their visualization.
+Several GUIs provide seamless pipelines, going from to text to geographic maps, from text to SVOs mapped in network graphs and maps, from text to narrative elements and their visualization.
 
 3. Tools that work at the sentence level.
 
