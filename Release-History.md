@@ -1,4 +1,4 @@
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
-| Content Cell     | date | ------- |
-| Content Cell     | date | ------- |
+| Content Cell     | date | updates |
+| Content Cell     | date | updates |
