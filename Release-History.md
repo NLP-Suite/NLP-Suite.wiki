@@ -1,4 +1,4 @@
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
-| Content Cell     | date | updates |
-| Content Cell     | date | updates |
+| vX.X.X           | date | updates |
+| vX.X.X           | date | updates |
