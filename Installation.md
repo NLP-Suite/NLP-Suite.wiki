@@ -39,12 +39,12 @@ The following systems are not officially supported, but have been proven to work
 
 If you encounter any problems, feel free to [start a new issue](https://github.com/NLP-Suite/NLP-Suite/issues/new/choose). For a list of current issues with the NLP Suite, [click here](https://github.com/NLP-Suite/NLP-Suite/issues).
 
-# Update Instructions
+## Update Instructions
 
 There are two ways of updating to the newest NLP Suite version.
 1. Double click `update.bat` on your local machine every time you want to get new/changed files from GitHub.
 2. Double click on `setup_auto_update.bat` and, from then on, when exiting the NLP Suite new/changed files will be automatically pulled from GitHub. You only need to click on setup_auto_update.bat once to configure the auto updates.
 
-## Shortcuts
+### Shortcuts
 
 Run the `add_shortcut.bat` file by double clicking it. This will add a shortcut to your command prompt that will allow you to type `nlp` and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. You can remove the alias this script creates by running the `remove_shortcut.bat`.
