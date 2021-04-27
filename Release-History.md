@@ -1,6 +1,6 @@
 | Release Version                                                                                                | Date | Changes | 
 | ----------------                                                                                               | ---- | ------- |
-|1.3.9 1. Trap Excel bug when when the number of rows in input file exceeds the maximum number allowed by Excel 
+|1.3.9 1. Trap Excel bug when when the number of rows in input file exceeds the maximum number allowed by Excel  | 1    | 1       |
 2. Trap pandas bug in sentence complexity
 3. Improved the WordNet GUI
 4. Improved the code behind SVO
