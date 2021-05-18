@@ -26,7 +26,9 @@ The following systems are not officially supported, but have been proven to work
 
 1. Unzip (extract) the downloaded zip folder
 
-2. Open the `NLP/setup_Windows/` subfolder 
+2. Open the `NLP/setup_Windows/` subfolder
+
+3. If you don't have [Anaconda](https://www.anaconda.com/products/individual#windows) installed yet, please download the `exe` and place the `exe` in the `NLP/setup_Windows/` subfolder.
 
 3. Run "STEP1-install_anaconda" by double-clicking on it.
     - SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE
