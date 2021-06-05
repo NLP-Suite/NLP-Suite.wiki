@@ -5,8 +5,8 @@ To install NLP Suite:
 1. Ensure your operating system is supported (listed supported architectures are below)
 2. Download the [latest release](https://github.com/NLP-Suite/NLP-Suite/releases/latest) of NLP Suite (both **Python** and **Java** files).
 3. After downloading, open the setup folder for your operating system and run the install scripts by double clicking on them.
-    - Instructions for [Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation#setup-instructions-for-windows)
-    - Instructions for [Mac](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation#setup-instructions-for-mac)
+    - Instructions for [Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Windows/readme.md)
+    - Instructions for [Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Mac/readme.md)
 5. Follow the installation by reading any terminal or console output. 
 
 ## Supported Systems
