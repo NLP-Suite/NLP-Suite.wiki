@@ -1,12 +1,12 @@
 # Mission Statement & Target Audience
 
-In an age of BIG DATA, the purpose of the suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
+In an age of BIG DATA, the purpose of the NLP Suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
 
-Furthermore, the NLP suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.**
+Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.**
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**: Matthew Chau, Jian Chen, Wei Dai, Wenqin Dong, Yilin Dong, Yuhang Feng, Jack Hester, Ziyang Hu, Hang Jiang, Josh Karol, Brett Landau, Rafael Piloto, Ishan Saran, Gabriel Wang, Yi Wang, Angel Xie, Catherine Xie, Doris Zhou.
 
-# Suite Architecture
+# NLP Suite Architecture
 
 The Python scripts in the NLP Suite have filenames that clearly identify the Suite architecture.
 Filename suffixes designate three different types of files: main, and util.
@@ -27,7 +27,7 @@ ALL SCRIPTS SUFFIXED BY `main` CAN BE RUN INDIPENDENTLY OF THE `NLP_menu_main.py
 
 ## NLP Suite Future Releases
 
-**The Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
+**The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
 
 1. Over 100 Python 3 files with several hundred functions, 
 2. 10 Java files, 
