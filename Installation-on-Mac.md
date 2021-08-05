@@ -1,3 +1,5 @@
+## Installation
+
 1. Double click to unzip the downloaded file and enter the extracted folder
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image007.png?raw=true)
@@ -18,3 +20,7 @@ Example of properly installed Anaconda in PATH
 Example of missing Anaconda in PATH
  
 3. Run "STEP2-install_components" by double-clicking on it
+
+## Shortcut
+
+Run the add_terminal_shortcut.command file by double clicking it. This will add a shortcut to your terminal that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. You can remove the alias this script creates by running the remove_terminal_shortcut.command.
