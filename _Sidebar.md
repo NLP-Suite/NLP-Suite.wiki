@@ -10,16 +10,16 @@
 
 ## Windows
 
-[**Installation on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
+- [**Installation on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
 
-[**Update on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Update-on-Windows)
+- [**Update on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Update-on-Windows)
 
-[**Running on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Running-on-Windows)
+- [**Running on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Running-on-Windows)
 
 ## Mac
 
-[**Installation on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)
+- [**Installation on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)
 
-[**Update on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Update-on-Mac)
+- [**Update on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Update-on-Mac)
 
-[**Running on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Running-on-Mac)
+- [**Running on Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Running-on-Mac)
