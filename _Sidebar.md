@@ -2,6 +2,8 @@
 
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)
 
+[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team)
+
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)
 
 [**External Software Download**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Download)
