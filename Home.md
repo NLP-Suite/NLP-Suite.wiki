@@ -17,4 +17,4 @@ Furthermore, the NLP suite is designed for non-specialists, for scholars with **
 
 Many of the core algorithms of the current release of **the NLP Suite only work for the English Language** (e.g., Stanford CoreNLP, WordNet).
 
-The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**: Matthew Chau, Jian Chen, Wei Dai, Wenqin Dong, Yilin Dong, Yuhang Feng, Jack Hester, Ziyang Hu, Hang Jiang, Josh Karol, Brett Landau, Rafael Piloto, Ishan Saran, Gabriel Wang, Yi Wang, Angel Xie, Catherine Xie, Doris Zhou.
+The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**: Matthew Chau, Jian Chen, Wei Dai, Wenqin Dong, Yilin Dong, Yuhang Feng, Jack Hester, Ziyang Hu, Hang Jiang, Josh Karol, Brett Landau, Rafael Piloto, Ishan Saran, Gabriel Wang, Yi Wang, Catherine Xiao, Angel Xie, Doris Zhou.
