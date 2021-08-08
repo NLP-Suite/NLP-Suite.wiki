@@ -17,4 +17,4 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 
 Many of the core algorithms of the current release of **the NLP Suite only work for the English Language** (e.g., Stanford CoreNLP, WordNet).
 
-The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of a team of collaborators. Check out the team https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team and see how your can join.
+The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of a team of collaborators. Check out **the team** (https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) and see how your can join.
