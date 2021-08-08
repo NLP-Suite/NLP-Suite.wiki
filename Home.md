@@ -15,6 +15,6 @@ In an age of BIG DATA, the purpose of the suite is rather to provide humanists a
 
 Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.**
 
-Many of the core algorithms of the current release of **the NLP Suite only work for the English Language** (e.g., Stanford CoreNLP, WordNet).
+The NLP Suite runs on either Windows or Mac **Operating Systems**. Many of the core algorithms of the current release of the NLP Suite work for the **English Language** only (e.g., Stanford CoreNLP, WordNet). Check out [**supported OS & language**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages).
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of a team of collaborators. Check out [**the team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) and see how your can join.
