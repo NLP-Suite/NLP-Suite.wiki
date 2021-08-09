@@ -16,9 +16,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Yi Wang
 - Catherine Xiao
 - Angel Xie
-- Doris Zhou. 
+- Doris Zhou
 
-Each script bears the signature of its developer.
+**The contribution of each developer is acknowledged at the top of each script.**
 
 Rafael and Wei are the main designers of the NLP Suite GitHub site and co-administrators of the repository.
 
