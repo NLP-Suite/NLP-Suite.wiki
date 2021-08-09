@@ -13,10 +13,11 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Brett Landau
 - Rafael Piloto
 - Ishan Saran
-- Gabriel Wang
 - Yi Wang
 - Catherine Xiao
 - Angel Xie
+- Gabriel Wang (Fall-Summer 2017)  
+  Gabriel contributed to the first release of the NLP implementation of the Stanford CoreNLP and developed the first release of the SVO extractor
 - Hang Jiang (Spring-Fall 2017)  
   Worked on the first release of the Shape of Stories algorithm and developed function to separate newspaper article titles from body
 - Doris Zhou (Fall 2016-Fall 2017)  
