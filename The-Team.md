@@ -5,7 +5,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Wei Dai (Spring 2021 - Present)  
   Co-developed the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic Modeling; contributed to fixing a number of minor bugs
 - Wenqin Dong
-- Yilin Dong
+- Yilin Dong (Spring 2018 - Present)  
+  Improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3 
+- Angel Xie
 - Yuhang Feng
 - Jack Hester
 - Ziyang Hu
@@ -15,9 +17,8 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Ishan Saran
 - Yi Wang
 - Catherine Xiao
-- Angel Xie
 - Gabriel Wang (Fall-Summer 2017)  
-  Gabriel contributed to the first release of the NLP implementation of the Stanford CoreNLP and developed the first release of the SVO extractor
+  Contributed to the first release of the NLP implementation of the Stanford CoreNLP parser and co-reference resolution and developed the first release of the SVO extractor
 - Hang Jiang (Spring-Fall 2017)  
   Worked on the first release of the Shape of Stories algorithm and developed function to separate newspaper article titles from body
 - Doris Zhou (Fall 2016-Fall 2017)  
