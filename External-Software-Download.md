@@ -3,6 +3,7 @@
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.
 
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)
+
 - **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)
 - **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)
 - **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)
