@@ -13,14 +13,16 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Greatly improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3, wrote some of the scripts behind the social_science_social_research_main
 - **Angel Xie** (Fall 2020 - Spring 2021)  
   Developed the YAGO knowledge base script; extended the code in the shape of stories script to deal with sentiment analysis output in a single merged file; improved the spelling checker script
-- **Jack Hester**
-- **Josh Karol**
+- **Jack Hester** (Fall 2018 - Present)  
+  Laid the foundation work for a GUI approach to the NLP Suite based on tkinter; developed the DBpedia knowledge base annotator; improved the code for Stanford CoreNLP coreference resolution; wrote some of the functions to deal with Stanford CoreNLP document size limits; laid the basic work for GIS visualization in Google Earth; generally worked on fixing bugs
 - **Brett Landau** (Fall 2020)  
   Wrote the database SQL script, several scripts to deal with data handling, and contributed to sharpen a generalized approach to Google Earth mapping
 - **Yi Wang** (Spring-Fall 2020)  
   Wrote the core code to deal in very general ways with all Stanford CoreNLP annotators (POS, DepRel, NER, gender, quote, sentiment analysis, parser); wrote the code to deal with NER locations, Ngrams
 - **Yuhang Feng** (Fall 2019 - Spring 2020)  
   Developed the generalized visualization approach to Excel charts, including with hover over effects
+- **Josh Karol** (Fall 2019)  
+  Fixed a number of bugs in various scripts, generalizing code, improved the GUI presentations in tkinter
 - **Jian Chen** (Spring-Fall 2018)  
   Wrote the script to query  in very general ways the ConLL table produced by the Stanford CoreNLP parser
 - **Catherine Xiao** (Fall 2017)  
