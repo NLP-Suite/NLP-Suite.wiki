@@ -3,12 +3,14 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Wei the GitHub repository pages
 - **Wei Dai** (Spring 2021 - Present)  
   Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic Modeling; contributed to fixing a number of minor bugs
-- **Matthew Chau** (Spring 2021 - Present)  
-  Implemented the SENNA parser for SVO extraction
+
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Jian Chen**
-- **Wenqin Dong**
+- **Matthew Chau** (Spring 2021 - Present)  
+  Implemented the SENNA parser for SVO extraction
+- **Wenqin Dong** (Spring 2019 - Present)  
+  Wrote/improved some of the fundamental scripts behind the NLP Suite: Stanford CoreNLP parser, completed the work for the SVO extraction, completed the work for the shape of stories script, extended the plagiarism function based on Lucene for the social_science_social_research_main
 - **Yilin Dong** (Spring 2018 - Present)  
   Greatly improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3, wrote some of the scripts behind the social_science_social_research_main
 - **Angel Xie** (Fall 2020 - Spring 2021)  
@@ -16,7 +18,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Jack Hester**
 - **Josh Karol**
 - **Brett Landau** (Fall 2020)  
-  Wrote the database SQL script and several scripts to deal with data handling
+  Wrote the database SQL script, several scripts to deal with data handling, and contributed to sharpen a generalized approach to Google Earth mapping
 - **Yi Wang** (Spring-Fall 2020)  
   Wrote the core code to deal in very general ways with all Stanford CoreNLP annotators (POS, DepRel, NER, gender, quote, sentiment analysis, parser); wrote the code to deal with NER locations, Ngrams
 - **Yuhang Feng** (Fall 2019 - Spring 2020)  
@@ -28,7 +30,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Hang Jiang** (Spring-Fall 2017)  
   Worked on the first release of the Shape of Stories algorithm and developed function to separate newspaper article titles from body
 - **Doris Zhou** (Fall 2016-Fall 2017)  
-  Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer) and contributed to the first release of the Shape of Stories algorithm
+  Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer); wrote the plagiarism function based on Lucene
 
 **The contribution of each developer is acknowledged at the top of each script.**
 
