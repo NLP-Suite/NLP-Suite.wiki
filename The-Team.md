@@ -3,7 +3,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Implemented the SENNA parser for SVO extraction
 - Jian Chen
 - Wei Dai (Spring 2021 - Present)  
-  Co-developed the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach t Topic Modeling; contributed to fixing a number of minor bugs
+  Co-developed the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic Modeling; contributed to fixing a number of minor bugs
 - Wenqin Dong
 - Yilin Dong
 - Yuhang Feng
