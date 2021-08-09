@@ -2,7 +2,8 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Rafael Piloto** (Spring 2021 - Present)  
   Co-developed with Wei the GitHub repository pages
 - **Wei Dai** (Spring 2021 - Present)  
-  Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic - **Matthew Chau** (Spring 2021 - Present)  
+  Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic 
+- **Matthew Chau** (Spring 2021 - Present)  
   Implemented the SENNA parser for SVO extraction
 - **Jian Chen**
 Modeling; contributed to fixing a number of minor bugs
