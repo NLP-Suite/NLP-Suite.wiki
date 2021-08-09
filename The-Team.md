@@ -18,7 +18,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Catherine Xiao
 - Angel Xie
 - Hang Jiang (Spring-Fall 2017)  
-  Worked on the first release of the Shape of Stories algorithm and the newspaper article
+  Worked on the first release of the Shape of Stories algorithm and developed function to separate newspaper article titles from body
 - Doris Zhou (Fall 2016-Fall 2017)  
   Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer) and contributed to the first release of the Shape of Stories algorithm
 
