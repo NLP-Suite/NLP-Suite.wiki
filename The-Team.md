@@ -5,7 +5,6 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic Modeling; contributed to fixing a number of minor bugs
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
-- **Jian Chen**
 - **Matthew Chau** (Spring 2021 - Present)  
   Implemented the SENNA parser for SVO extraction
 - **Wenqin Dong** (Spring 2019 - Present)  
@@ -22,6 +21,8 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Wrote the core code to deal in very general ways with all Stanford CoreNLP annotators (POS, DepRel, NER, gender, quote, sentiment analysis, parser); wrote the code to deal with NER locations, Ngrams
 - **Yuhang Feng** (Fall 2019 - Spring 2020)  
   Developed the generalized visualization approach to Excel charts, including with hover over effects
+- **Jian Chen** (Spring-Fall 2018)  
+  Wrote the script to query the ConLL table produced by the Stanford CoreNLP parser in very general ways
 - **Catherine Xiao** (Fall 2017)  
   Implemented a first version of the nominalization algorithm
 - **Gabriel Wang** (Fall-Summer 2017)  
