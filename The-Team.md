@@ -9,7 +9,6 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Yuhang Feng
 - Jack Hester
 - Ziyang Hu
-- Hang Jiang
 - Josh Karol
 - Brett Landau
 - Rafael Piloto
@@ -18,7 +17,10 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - Yi Wang
 - Catherine Xiao
 - Angel Xie
-- Doris Zhou
+- Hang Jiang (Spring-Fall 2017)  
+  Worked on the first release of the Shape of Stories algorithm and the newspaper article
+- Doris Zhou (Fall 2016-Fall 2017)  
+  Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer) and contributed to the first release of the Shape of Stories algorithm
 
 **The contribution of each developer is acknowledged at the top of each script.**
 
