@@ -2,22 +2,27 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Rafael Piloto** (Spring 2021 - Present)  
   Co-developed with Wei the GitHub repository pages
 - **Wei Dai** (Spring 2021 - Present)  
-  Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic 
+  Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Genism approach to Topic Modeling; contributed to fixing a number of minor bugs
 - **Matthew Chau** (Spring 2021 - Present)  
   Implemented the SENNA parser for SVO extraction
+- **Ziyang Hu** (Fall 2019 - Present)  
+  Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Jian Chen**
-Modeling; contributed to fixing a number of minor bugs
 - **Wenqin Dong**
 - **Yilin Dong** (Spring 2018 - Present)  
-  Improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3 
-- **Angel Xie**
-- **Yuhang Feng**
+  Greatly improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3, wrote some of the scripts behind the social_science_social_research_main
+- **Angel Xie** (Fall 2020 - Spring 2021)  
+  Developed the YAGO knowledge base script; extended the code in the shape of stories script to deal with sentiment analysis output in a single merged file; improved the spelling checker script
 - **Jack Hester**
-- **Ziyang Hu**
 - **Josh Karol**
-- **Brett Landau**
-- **Yi Wang**
-- **Catherine Xiao**
+- **Brett Landau** (Fall 2020)  
+  Wrote the database SQL script and several scripts to deal with data handling
+- **Yi Wang** (Spring-Fall 2020)  
+  Wrote the core code to deal in very general ways with all Stanford CoreNLP annotators (POS, DepRel, NER, gender, quote, sentiment analysis, parser); wrote the code to deal with NER locations, Ngrams
+- **Yuhang Feng** (Fall 2019 - Spring 2020)  
+  Developed the generalized visualization approach to Excel charts, including with hover over effects
+- **Catherine Xiao** (Fall 2017)  
+  Implemented a first version of the nominalization algorithm
 - **Gabriel Wang** (Fall-Summer 2017)  
   Contributed to the first release of the NLP implementation of the Stanford CoreNLP parser and co-reference resolution and developed the first release of the SVO extractor
 - **Hang Jiang** (Spring-Fall 2017)  
