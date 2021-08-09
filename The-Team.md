@@ -30,9 +30,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Gabriel Wang** (Fall-Summer 2017)  
   Contributed to the first release of the NLP implementation of the Stanford CoreNLP parser and co-reference resolution and developed the first release of the SVO extractor
 - **Hang Jiang** (Spring-Fall 2017)  
-  Worked on the first release of the Shape of Stories algorithm and developed function to separate newspaper article titles from body
+  Worked on the first release of the shape of stories algorithm and developed a function to split newspaper articles in titles and body text
 - **Doris Zhou** (Fall 2016-Fall 2017)  
-  Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer); wrote the plagiarism function based on Lucene
+  Worked on the dictionary-based sentiment analysis algorithms (ANEW, VADER, hedonometer); wrote the plagiarism algorithm based on Lucene
 
 **The contribution of each developer is acknowledged at the top of each script.**
 
