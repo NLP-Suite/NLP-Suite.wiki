@@ -1,6 +1,6 @@
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
 - Matthew Chau (Spring 2021 - Present)                                                                                             
-  Implemented the SENNA parser for SVO extraction fgag  fhf;klllllllllllllllllllllllllllllllllllllllllll jlkkkkkkkkkkkkkkkkkkkkkkkkkkk ljkkkkkkkkkkkkkkkjkllllllllll
+  Implemented the SENNA parser for SVO extraction
 - Jian Chen
 - Wei Dai
 - Wenqin Dong
