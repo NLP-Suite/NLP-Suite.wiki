@@ -22,7 +22,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Yuhang Feng** (Fall 2019 - Spring 2020)  
   Developed the generalized visualization approach to Excel charts, including with hover over effects
 - **Jian Chen** (Spring-Fall 2018)  
-  Wrote the script to query the ConLL table produced by the Stanford CoreNLP parser in very general ways
+  Wrote the script to query  in very general ways the ConLL table produced by the Stanford CoreNLP parser
 - **Catherine Xiao** (Fall 2017)  
   Implemented a first version of the nominalization algorithm
 - **Gabriel Wang** (Fall-Summer 2017)  
