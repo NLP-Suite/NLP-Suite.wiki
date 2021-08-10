@@ -14,27 +14,26 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
   and install the Java Standard Edition (SE) Development Kit **JDK** from the Oracle Java website. Currently, CoreNLP requires a Java release at least 
   8 or above, although Stanford CoreNLP seems to work best with JAVE JDK 8).  
-  JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
+  **STEP 1** JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA1.png?raw=true)  
-  scroll down to JAVA SE 8 and click on JDK Download (item circled in the picture). **Java 8 seems to work best with Stanford CoreNLP.**  
+  **STEP 2** scroll down to JAVA SE 8 and click on JDK Download (item circled in the picture). **Java 8 seems to work best with Stanford CoreNLP.**  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA2.png?raw=true)  
-  When the new JAVA JDK opens, you will need to scroll down and select the Java JDK version appropriate for your machine (Windows or Mac).  
+  **STEP 3** When the new JAVA JDK opens, you will need to scroll down and select the Java JDK version appropriate for your machine (Windows or Mac).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
-  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
-  Scroll down to macOSx64 Click if you have a Mac machine and click on the download button (item circled in the picture).  
+  **STEP 4** Scroll down to macOSx64 Click if you have a Mac machine and click on the download button (item circled in the picture).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
-  Scroll down to Windows x86 or Windows x64 if you have a Windows machine.  
-  How do you know which Windows system you are running? Click Start, type system in the search box, and, under Control Panel, click System. In the 
-  right pane, look at the System Type entry. For a 32-bit version operating system, it will say X86-based PC. For a 64-bit version, you'll see X64- 
-  based PC.  
-  Click on either download button (X86 or X64) depending upon your system (items circled in the picture).  
+  **STEP 5** Scroll down to Windows x86 or Windows x64 if you have a Windows machine.  
+  **STEP 6** How do you know which Windows system you are running? Click Start, type system in the search box, and, under Control Panel, click System. 
+  In the right pane, look at the System Type entry. For a 32-bit version operating system, it will say X86-based PC. For a 64-bit version, you'll see 
+  X64-based PC.  
+  **STEP 7** Click on either download button (X86 or X64) depending upon your system (items circled in the picture).  
   ![JAVA for Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
-  After clicking on the download button, you will be required to accept the Oracle License Agreement to continue (item circled in the picture).  
+  **STEP 8** After clicking on the download button, you will be required to accept the Oracle License Agreement to continue (item circled in the picture).  
   ![JAVA License Agreement](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
-  You will be required to sign in in your Oracle account or create a **free** account if you do not have one.  
+  **STEP 9** You will be required to sign in in your Oracle account or create a **free** account if you do not have one.  
   ![JAVA Sign in](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
-  After signing in, the download starts, at long last!
+  **STEP 10 AT LONG LAST!** After signing in, the download starts, at long last!
   ![JAVA download](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA7_download.png?raw=true)  
 
 ### Stanford CoreNLP
