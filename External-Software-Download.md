@@ -13,9 +13,11 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   At this point the SENNA archive will start downloading  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA3.png?raw=true)
 - **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)
-- **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)
+- **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
-- **Gephi** Network visualization [Download here](https://gephi.org/users/download/)
+- **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
+  When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
+  ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
 - **Google Earth Pro** Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)
 
