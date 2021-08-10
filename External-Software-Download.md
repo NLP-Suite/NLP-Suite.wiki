@@ -1,6 +1,9 @@
 ## External Software Download
 - [Stanford CoreNLP](#CoreNLP)
 - [SENNA](#SENNA)
+- [MALLET](#MALLET)
+- [WordNet](#WordNet)
+- [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
 
 
@@ -20,15 +23,24 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA2.png?raw=true)  
   At this point the SENNA archive will start downloading  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA3.png?raw=true)
+
+### WordNet
+
 - **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
   WordNet provides separate download archives for Windows and Mac. When the WordNet webpage opens, scroll down and click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
   ![WordNet_Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Windows.png?raw=true)  
   click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
   Scroll further down and click on Download tar-gzipped: WordNet-3.0.tar.gz if you have a Mac machine (item circled in the picture)  
   ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
+
+### MALLET
+
 - **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
+
+### GEPHI
+
 - **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
   When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
   ![Gephi](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
