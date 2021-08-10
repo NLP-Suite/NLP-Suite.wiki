@@ -16,7 +16,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   8 or above. **Java 8 seems to work best with Stanford CoreNLP.**  
   **You will be required to create a free account.**  
   Make sure to download a Java JDK version appropriate for your machine (Windows or Mac).  
-  [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
+  JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA1.png?raw=true)  
   scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)
