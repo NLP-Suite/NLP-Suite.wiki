@@ -24,7 +24,11 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
   Scroll down to macOSx64 Click if you have a Mac machine and click on the download button (item circled in the picture).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
-  Scroll down to Windows x86 or Windows x64 if you have a Windows machine; click on either download button depending upon your system (items circled in the picture).  
+  Scroll down to Windows x86 or Windows x64 if you have a Windows machine.  
+  How do you know which Windows system you are running? Click Start, type system in the search box, and, under Control Panel, click System. In the 
+  right pane, look at the System Type entry. For a 32-bit version operating system, it will say X86-based PC. For a 64-bit version, you'll see X64- 
+  based PC.  
+  Click on either download button (X86 or X64) depending upon your system (items circled in the picture).  
   ![JAVA for Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
   After clicking on the download button, you will be required to accept the Oracle License Agreement to continue (item circled in the picture).  
   ![JAVA License Agreement](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
