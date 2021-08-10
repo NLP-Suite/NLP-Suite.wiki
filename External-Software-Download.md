@@ -1,5 +1,6 @@
 ## External Software Download
 - [Stanford CoreNLP](#CoreNLP)
+- [SENNA](#SENNA)
 - [Google Earth Pro](#google-earth-pro)
 
 
@@ -9,6 +10,9 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
+
+### SENNA
+
 - **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)  
   When the SENNA webpage opens, click on download page (item circled in the picture, last line in the picture)  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA1.png?raw=true)  
