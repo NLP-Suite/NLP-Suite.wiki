@@ -19,7 +19,8 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA1.png?raw=true)  
-  scroll down to JAVA SE 8 **Java 8 seems to work best with Stanford CoreNLP.** 
+  scroll down to JAVA SE 8. **Java 8 seems to work best with Stanford CoreNLP.**  
+  ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA2.png?raw=true)  
 
 ### Stanford CoreNLP
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
