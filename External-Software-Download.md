@@ -13,9 +13,11 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   At this point the SENNA archive will start downloading  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA3.png?raw=true)
 - **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
-  WordNet provides separate download archives for Windows and Mac. When the WordNet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
-  ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
+  WordNet provides separate download archives for Windows and Mac. When the WordNet webpage opens, scroll down and click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
   ![WordNet_Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Windows.png?raw=true)  
+  click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
+  Scroll further down and click on Download tar-gzipped: WordNet-3.0.tar.gz if you have a Mac machine  
+  ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
 - **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
