@@ -5,9 +5,9 @@
 - [MALLET](#MALLET)
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
-- [Google Earth Pro](#google-earth-pro)
+- [Google Earth Pro](#google-earth-pro)  
 
-- [All software downloaded... Now what?](#All-software-downloaded...-Now-what?)
+- [All software downloaded... Now what?](#All-software-downloaded)
 
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.
 
