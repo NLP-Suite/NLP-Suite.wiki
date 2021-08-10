@@ -30,6 +30,8 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![JAVA License Agreement](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
   You will be required to sign in in your Oracle account or create a **free** account if you do not have one.  
   ![JAVA Sign in](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
+  After signing in, the download starts, at long last!
+  ![JAVA download](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA7_download.png?raw=true)  
 
 ### Stanford CoreNLP
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
