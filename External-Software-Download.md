@@ -18,6 +18,8 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
 - **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
   When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
-  ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
-- **Google Earth Pro** Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)
+  ![Gephi](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
+- **Google Earth Pro** Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)  
+  When the Google Earth Pro webpage opens, scroll down then click on the blue button Agree and Download (item circled in the picture)  
+  ![Google Earth Pro](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Google_Earth_Pro.png?raw=true)
 
