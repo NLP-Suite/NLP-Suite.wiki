@@ -22,12 +22,14 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   When the new JAVA JDK opens, you will need to scroll down and select the Java JDK version appropriate for your machine (Windows or Mac).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
+  Scroll down to macOSx64 Click if you have a Mac machine and click on the download button (item circled in the picture).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
-  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
-  You will be required to accept the Oracle terms and conditions to continue (item circled in the picture).  
-  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
+  Scroll down to Windows x86 or Windows x64 if you have a Windows machine; click on either download button depending upon your system (items circled in the picture).  
+  ![JAVA for Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
+  You will be required to accept the Oracle License Agreement to continue (item circled in the picture).  
+  ![JAVA License Agreement](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
   You will be required to sign in in your Oracle account or create a **free** account if you do not have one.  
-  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
+  ![JAVA Sign in](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
 
 ### Stanford CoreNLP
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
