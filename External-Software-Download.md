@@ -1,5 +1,5 @@
 ## External Software Download
-- [JAVA](#JAVA JDK)
+- [JAVA](#JAVA-JDK)
 - [Stanford CoreNLP](#CoreNLP)
 - [SENNA](#SENNA)
 - [MALLET](#MALLET)
