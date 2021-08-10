@@ -1,5 +1,5 @@
 ## External Software Download
-- [JAVA](#JAVA-JDK)
+- [JAVA JDK](#JAVA-JDK)
 - [Stanford CoreNLP](#CoreNLP)
 - [SENNA](#SENNA)
 - [MALLET](#MALLET)
@@ -11,7 +11,15 @@
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.
 
 ### JAVA JDK
-- **JAVA** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
+- **JAVA JDK**  [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
+
+Several scripts in the NLP Suite (e.g., Stanford CoreNLP, ngrams Viewer, Sentence complexity, WordNet) are written in Java. You will need to download and install the Java Standard Edition (SE) Development Kit from the Oracle Java website:
+https://www.oracle.com/java/technologies/javase-downloads.html#JDK14 
+Currently, CoreNLP requires a Java release at least 8 or above. Make sure to download a Java JDK version appropriate for your machine (Windows, Mac, Linux).
+
+You will be required to create a free account.
+ 
+
   Java Development Kit When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
 
