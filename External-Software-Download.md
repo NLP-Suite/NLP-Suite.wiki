@@ -5,7 +5,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)
 - **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)  
   When the SENNA webpage opens, click on download page (item circled in the picture, last line in the picture)  
-  ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA4.png?raw=true)  
+  ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA1.png?raw=true)  
   Scroll all the way down and click on I AGREE  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA2.png?raw=true)  
   At this point the SENNA archive will start downloading  
