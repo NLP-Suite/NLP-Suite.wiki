@@ -24,8 +24,9 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
+  You will be required to accept the Oracle terms and conditions to continue (item circled in the picture).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
-  You will be required to create a **free** account.  
+  You will be required to sign in in your Oracle account or create a **free** account if you do not have one.  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
 
 ### Stanford CoreNLP
