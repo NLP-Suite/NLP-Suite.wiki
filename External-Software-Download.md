@@ -13,7 +13,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### JAVA JDK
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
   and install the Java Standard Edition (SE) Development Kit **JDK** from the Oracle Java website. Currently, CoreNLP requires a Java release at least 
-  8 or above.  
+  8 or above, although Stanford CoreNLP seems to work best with JAVE JDK 8).  
   JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA1.png?raw=true)  
