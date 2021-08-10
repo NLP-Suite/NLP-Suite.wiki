@@ -14,13 +14,19 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
   and install the Java Standard Edition (SE) Development Kit **JDK** from the Oracle Java website. Currently, CoreNLP requires a Java release at least 
   8 or above.  
-  **You will be required to create a free account.**  
-  Make sure to download a Java JDK version appropriate for your machine (Windows or Mac).  
   JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA1.png?raw=true)  
-  scroll down to JAVA SE 8. **Java 8 seems to work best with Stanford CoreNLP.**  
+  scroll down to JAVA SE 8 and click on JDK Download (item circled in the picture). **Java 8 seems to work best with Stanford CoreNLP.**  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA2.png?raw=true)  
+  When the new JAVA JDK opens, you will need to scroll down and select the Java JDK version appropriate for your machine (Windows or Mac).  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA3.png?raw=true)  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
+  ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
+  **You will be required to create a free account.**  
 
 ### Stanford CoreNLP
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
