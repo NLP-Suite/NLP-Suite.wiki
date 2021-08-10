@@ -25,8 +25,8 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Mac.png?raw=true)  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA4_Windows.png?raw=true)  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA5_Accept.png?raw=true)  
+  You will be required to create a **free** account.  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA6_Sign_in.png?raw=true)  
-  **You will be required to create a free account.**  
 
 ### Stanford CoreNLP
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
