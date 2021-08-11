@@ -38,23 +38,23 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   **STEP 11** The downloaded file is an executable file, of type exe. Just click on it to install JAVA JDK.  
 
 ### Stanford CoreNLP
-- **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
+  **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
 
-**WARNING!!!**  
+  **WARNING!!!**  
 
-Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchive the file, you do not end up creating the same folder inside a folder. If your unarchived Stanford CoreNLP file looks like this, for instance, you will have a problem running the Stanford CoreNLP algorithms. The NLP Suite does check such incorrect installation, warning the user, but... you must as well make sure you have installed these archives correctly.  
+  Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchive the file, you do not end up creating the same folder inside a folder. If your unarchived Stanford CoreNLP file looks like this, for instance, you will have a problem running the Stanford CoreNLP algorithms. The NLP Suite does check such incorrect installation, warning the user, but... you must as well make sure you have installed these archives correctly.  
 
-**Incorrect installation** of the Stanford CoreNLP archive (item circled in the picture)  
-![unzip incorrect](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_incorrect.png?raw=true)  
+  **Incorrect installation** of the Stanford CoreNLP archive (item circled in the picture)  
+  ![unzip incorrect](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_incorrect.png?raw=true)  
 
-**Correct installation** of the Stanford CoreNLP archive.  
-![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
+  **Correct installation** of the Stanford CoreNLP archive.  
+  ![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
 
 ### SENNA
 
-- **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)  
+  **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)  
   When the SENNA webpage opens, click on download page (item circled in the picture, last line in the picture)  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA1.png?raw=true)  
   Scroll all the way down and click on I AGREE  
@@ -67,7 +67,7 @@ Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchi
 
 ### WordNet
 
-- **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
+  **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
   WordNet provides separate download archives for Windows and Mac. When the WordNet webpage opens, scroll down and click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
   ![WordNet_Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Windows.png?raw=true)  
   click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
@@ -77,7 +77,7 @@ Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchi
 
 ### MALLET
 
-- **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
+  **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
   The Mallet download page gives the following advise for Windows users:  
@@ -87,7 +87,7 @@ Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchi
 
 ### GEPHI
 
-- **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
+  **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
   When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
   ![Gephi](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
   The downloaded file is an executable file, of type exe. Just click on it to install Gephi.  
