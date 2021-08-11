@@ -48,10 +48,10 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   Scroll all the way down and click on I AGREE  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA2.png?raw=true)  
   At this point the SENNA archive will start downloading  
-  ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA3.png?raw=true)
+  ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA3.png?raw=true)  
   SENNA downloads the file as a tgz archive (rather than zip). How do you unzip such archive? 
-  ![SENNA tgz](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_tgz_mac.png?raw=true)
-  ![SENNA tgz](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_tgz_windows.png?raw=true)
+  ![SENNA tgz](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_tgz_mac.png?raw=true)  
+  ![SENNA tgz](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_tgz_windows.png?raw=true)  
 
 ### WordNet
 
