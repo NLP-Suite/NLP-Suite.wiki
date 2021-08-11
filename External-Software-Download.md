@@ -39,6 +39,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 
 ### Stanford CoreNLP
   **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
+
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
 
@@ -55,6 +56,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### SENNA
 
   **SENNA** SVO extractor (Subject-Verb-Object) [Download here](https://ronan.collobert.com/senna/)  
+
   When the SENNA webpage opens, click on download page (item circled in the picture, last line in the picture)  
   ![SENNA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA1.png?raw=true)  
   Scroll all the way down and click on I AGREE  
@@ -68,6 +70,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### WordNet
 
   **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
+
   WordNet provides separate download archives for Windows and Mac. When the WordNet webpage opens, scroll down and click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
   ![WordNet_Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Windows.png?raw=true)  
   click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
@@ -78,6 +81,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### MALLET
 
   **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
+
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
   The Mallet download page gives the following advise for Windows users:  
@@ -88,6 +92,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### GEPHI
 
   **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
+
   When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
   ![Gephi](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
   The downloaded file is an executable file, of type exe. Just click on it to install Gephi.  
@@ -95,6 +100,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ### Google Earth Pro
 
   Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)  
+
   When the Google Earth Pro webpage opens, scroll down then click on the blue button Agree and Download (item circled in the picture)  
   ![Google Earth Pro](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Google_Earth_Pro.png?raw=true)
   The downloaded file is an executable file, of type exe. Just click on it to install Google Earth Pro.  
