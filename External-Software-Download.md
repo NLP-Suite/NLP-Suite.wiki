@@ -1,4 +1,3 @@
-## External Software Download
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms. You will need to download and install each package, as shown below. The NLP_menu_main will let you setup each package letting the NLP Suite know where each package is saved on your machine.   
 ![NLP Suite software check](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/external_software_check.png?raw=true)  
 
