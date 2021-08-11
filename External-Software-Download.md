@@ -3,7 +3,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 ![NLP Suite software check](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/external_software_check.png?raw=true)  
 
 - [JAVA JDK](#JAVA-JDK)
-- [Stanford CoreNLP](#CoreNLP)
+- [Stanford CoreNLP](#Stanford-CoreNLP)
 - [SENNA](#SENNA)
 - [MALLET](#MALLET)
 - [WordNet](#WordNet)
