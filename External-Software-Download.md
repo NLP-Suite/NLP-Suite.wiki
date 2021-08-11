@@ -10,7 +10,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
 
-** WHERE TO INSTALL THE SOFTWARE**  
+**WHERE TO INSTALL THE SOFTWARE**  
 
 In a Windows machine, I would install Stanford CoreNLP, SENNA, WordNet, Gephi in C:\Program Files or C:\Program Files (x86). For Mallet installation location, see the warning instruction below under MALLET.
 
