@@ -98,6 +98,9 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet_HOME.png?raw=true)  
   You can safely ignore the instruction, if you wish. The NLP Suite Mallet implementation will automatically set the HOME environment variable programmatically, albeit temporarily for the Mallet run.
 
+  **WARNING!!!**  
+
+The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in a Windows machine, installing Mallet under **C:\Program Files (x86)\Mallet** will result in errors since the path contains a blank. In a Windows machine, the safest approach would be to install Mallet directly under C: **C:\Mallet**  
 
 ### GEPHI
 
