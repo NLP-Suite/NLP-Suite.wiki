@@ -40,6 +40,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
+  **WARNING!!!** The downloaded file is an archive file, of type zip.
 
 ### SENNA
 
