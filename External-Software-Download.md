@@ -67,6 +67,10 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - **Mallet** LDA topic modeling [Download here](http://mallet.cs.umass.edu/download.php)  
   When the Mallet webpage opens, scroll down and click on either the tar.gz or zip archives (items circled in the picture, last line in the picture)  
   ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet.png?raw=true)  
+  The download page gives the following advise for Windows users  
+  ![Mallet](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mallet_HOME.png?raw=true)  
+  You can safely ignore the instruction, if you wish. The NLP Suite Mallet implementation will automatically set the HOME environment variable programmatically, albeit temporarily for the Mallet run.
+
 
 ### GEPHI
 
