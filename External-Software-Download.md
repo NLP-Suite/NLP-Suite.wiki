@@ -2,17 +2,6 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 
 ![NLP Suite software check](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/external_software_check.png?raw=true)  
 
-**WARNING!!!**  
-
-Most downloaded external software files are of type .exe. You just click on them to install them.  
-SENNA & Stanford CoreNLP download archived files (tgz & zip, respectively). Make sure that when you unarchive these files, you do not end up creating the same folder inside a folder. If your unarchived Stanford CoreNLP file looks like this, for instance, you will have a problem running the Stanford CoreNLP algorithms. The NLP Suite does check such incorrect installation, warning the user, but... you must as well make sure you have installed these archives correctly.  
-
-**Incorrect installation** of the Stanford CoreNLP archive (item circled in the picture)  
-![unzip incorrect](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_incorrect.png?raw=true)  
-
-**Correct installation** of the Stanford CoreNLP archive.  
-![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
-
 - [JAVA JDK](#JAVA-JDK)
 - [Stanford CoreNLP](#CoreNLP)
 - [SENNA](#SENNA)
@@ -52,7 +41,16 @@ SENNA & Stanford CoreNLP download archived files (tgz & zip, respectively). Make
 - **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
   ![CoreNLP](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP.png?raw=true)  
-  **WARNING!!!** The downloaded file is an archive file, of type zip.
+
+**WARNING!!!**  
+
+Stanford CoreNLP downloads an archived zip file. Make sure that when you unarchive the file, you do not end up creating the same folder inside a folder. If your unarchived Stanford CoreNLP file looks like this, for instance, you will have a problem running the Stanford CoreNLP algorithms. The NLP Suite does check such incorrect installation, warning the user, but... you must as well make sure you have installed these archives correctly.  
+
+**Incorrect installation** of the Stanford CoreNLP archive (item circled in the picture)  
+![unzip incorrect](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_incorrect.png?raw=true)  
+
+**Correct installation** of the Stanford CoreNLP archive.  
+![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
 
 ### SENNA
 
