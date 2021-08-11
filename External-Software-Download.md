@@ -12,7 +12,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 
 **WHERE TO INSTALL THE SOFTWARE**  
 
-In a Windows machine, I would install Stanford CoreNLP, SENNA, WordNet, Gephi in C:\Program Files or C:\Program Files (x86). For Mallet installation location, see the warning instruction below under MALLET.
+In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in C:\Program Files or C:\Program Files (x86) or desktop. **Do not install external software inside the NLP Suite folder.** For Mallet installation location, see the warning instruction below under MALLET.
 
 ### JAVA JDK
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
