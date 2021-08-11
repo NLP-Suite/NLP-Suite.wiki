@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
-![image]()
+![image](https://i.imgur.com/Z2WtX8S.jpg)
 (The NLP Suite main menu after clicking the Enter NLP Suite button)
 
 ## What is NLP Suite
