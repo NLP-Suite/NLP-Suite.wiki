@@ -6,7 +6,6 @@
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
-- [All software downloaded... Now what?](#All-software-downloaded-Now-what)  
 
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.
 
@@ -77,6 +76,3 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
   Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)  
   When the Google Earth Pro webpage opens, scroll down then click on the blue button Agree and Download (item circled in the picture)  
   ![Google Earth Pro](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Google_Earth_Pro.png?raw=true)
-
-### All software downloaded... Now what?
-  **PAGE UNDER CONSTRUCTION**  
