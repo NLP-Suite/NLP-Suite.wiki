@@ -6,7 +6,7 @@
 
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)
 
-[**External Software Installation**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Download)
+[**External Software Installation**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)
 
 [**Installing, Updating, & Running the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installing,-Updating,-&-Running-the-NLP-Suite)
 
