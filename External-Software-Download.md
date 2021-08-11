@@ -7,7 +7,8 @@
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
 
-The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.
+The NLP Suite relies on a set of **external freeware software** to run specialized algorithms.  
+NLP Suite software check [software check](https://www.oracle.com/java/technologies/external_software_check.png)  
 
 ### JAVA JDK
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
