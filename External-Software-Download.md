@@ -1,8 +1,13 @@
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms. You will need to download and install each package, as shown below. Once installed, in the NLP_menu_main GUI you can setup each package to let the NLP Suite know where each package is saved on your machine (you will only need to do this once).   
 
 ![NLP Suite software check](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/external_software_check.png?raw=true)  
-![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
+
+**WARNING!!!**  
+Most downloaded external software files are of type .exe. You just click on install them.  
+SENNA & Stanford CoreNLP download archived files ( & zip, respectively). Make sure that when you unarchive these files, you do not end up creating the same folder inside a folder. If your unarchived Stanford CoreNLP file looks like this, you will have a problem running the Stanford CoreNLP algorithms. The NLP Suite algorithms do check such incorrect installation, warning the user, but... you must as well make sure you have installed the archives correctly.  
 ![unzip incorrect](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_incorrect.png?raw=true)  
+This would be the correct installation of the Stanford CoreNLP archive.  
+![unzip correct](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/unzip_correct.png?raw=true)  
 
 - [JAVA JDK](#JAVA-JDK)
 - [Stanford CoreNLP](#CoreNLP)
