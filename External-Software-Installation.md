@@ -12,7 +12,9 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 
 **WHERE TO INSTALL THE SOFTWARE**  
 
-In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in C:\Program Files or C:\Program Files (x86) or desktop. **Do not install external software inside the NLP Suite folder.** For Mallet installation location, see the warning instruction below under MALLET.
+In a Windows machine, you can install Stanford CoreNLP, SENNA, WordNet, Gephi in C:\Program Files or C:\Program Files (x86) or desktop. **Do not install external software inside the NLP Suite folder.** For Mallet installation location, see the warning instruction below under MALLET.
+
+---
 
 ### JAVA JDK
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
@@ -41,6 +43,8 @@ In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in 
   ![JAVA download](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/JAVA7_download.png?raw=true)  
   **STEP 11** The downloaded file is an executable file, of type exe. Just click on it to install JAVA JDK.  
 
+---
+
 ### Stanford CoreNLP
   **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
 
@@ -56,6 +60,8 @@ In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in 
 
   **Correct installation** of the Stanford CoreNLP archive.  
   ![CoreNLP correct folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/CoreNLP_correct_folder.png?raw=true)  
+
+---
 
 ### SENNA
 
@@ -81,6 +87,8 @@ In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in 
   **Correct installation** of the SENNA archive.  
   ![SENNA correct folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/SENNA_correct_folder.png?raw=true)  
 
+---
+
 ### WordNet
 
   **WordNet** Lexical database [Download here](https://wordnet.princeton.edu/download/current-version)  
@@ -91,6 +99,8 @@ In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in 
   Scroll further down and click on Download tar-gzipped: WordNet-3.0.tar.gz if you have a Mac machine (item circled in the picture)  
   ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
   The downloaded file is an executable file, of type exe. Just click on it to install WordNet.  
+
+---
 
 ### MALLET
 
@@ -106,6 +116,8 @@ In a Windows machine, you an install Stanford CoreNLP, SENNA, WordNet, Gephi in 
 
 The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in a Windows machine, installing Mallet under **C:\Program Files (x86)\Mallet** will result in errors since the path contains a blank. In a Windows machine, the safest approach would be to install Mallet directly under C: **C:\Mallet**  
 
+---
+
 ### GEPHI
 
   **Gephi** Network visualization [Download here](https://gephi.org/users/download/)  
@@ -113,6 +125,8 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
   When the Gephi webpage opens, click on the main green button Download Gephi for Windows, if you have a Windows machine, otherwise scroll further down to Download Gephi for Mac OS, if you have a Mac machine (item circled in the picture)  
   ![Gephi](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Gephi.png?raw=true)  
   The downloaded file is an executable file, of type exe. Just click on it to install Gephi.  
+
+---
 
 ### Google Earth Pro
 
