@@ -106,7 +106,7 @@ For Mallet installation location, see the warning instruction below under MALLET
   Scroll further down and click on Download tar-gzipped: WordNet-3.0.tar.gz if you have a Mac machine (item circled in the picture)  
   ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
 
-  **If nothing happens when you try to download from the WordNet page, the web browser (e.g., Chrome) will have blocked the download.** [Mac download here instead.](http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz)  
+  **If nothing happens when you try to download from the WordNet page, the web browser (e.g., Chrome) will have blocked the download. Copy this link into a browser new tab to download** http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz  
 
   The downloaded file is an executable file, of type exe. Just click on it to install WordNet.  
 
