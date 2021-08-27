@@ -19,9 +19,9 @@
 
 ### Common Errors
 
-#### Rushed Installation
+#### Corrupt/Rushed Installation
 
-When installing, there are various softwares that are being downloaded in the background and may take time to install properly. You must wait before moving on to the next step/script until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
+When installing, there are various softwares that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
 
 ![mac](https://code2care.org/zsh/move-from-zsh-to-bash-shell-macos/images/Move%20from%20Zsh%20to%20Bash%20Shell%20macOS%20Terminal%20Example.png)
 
