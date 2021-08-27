@@ -8,7 +8,7 @@
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image008.png?raw=true)
   
-2.	Enter the setup_Mac folder. Run "STEP1-install_anaconda" by double-clicking on it. Click "install" if prompted.
+2.	Enter the setup_Mac folder. Run "STEP1-install_anaconda" by right-clicking on it and select "open." Click "install" if prompted.
 - SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image009.png?raw=true)
@@ -19,7 +19,7 @@ Example of properly installed Anaconda in PATH
 
 Example of missing Anaconda in PATH
  
-3. Run "STEP2-install_components" by double-clicking on it
+3. Run "STEP2-install_components" by right-clicking on it and select "open."
 
 ## Shortcut
 
