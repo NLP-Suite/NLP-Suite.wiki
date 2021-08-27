@@ -13,7 +13,7 @@
   - In the same command prompt/terminal, type `conda activate NLP`
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors
 2. Verifying NLP Startup
-  - Double click you appropriate "run" script and ensure you are able to see the following welcome message:
+  - Double click your appropriate "run" script and ensure you are able to see the following welcome message:
 ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
