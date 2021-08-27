@@ -2,6 +2,8 @@
 
 - [Verifying Installation](#verifying-installation)
 - [Common Errors](#common-errors)
+  - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
+  - [Missing Package](#missing-package)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
 
@@ -19,7 +21,7 @@
 
 ### Common Errors
 
-#### Corrupt/Rushed Installation
+#### Corrupt or Rushed Installation
 
 When installing, there are various softwares that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
 
