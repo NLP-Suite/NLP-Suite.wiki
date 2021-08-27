@@ -101,7 +101,7 @@ For Mallet installation location, see the warning instruction below under MALLET
   ![WordNet_Windows](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Windows.png?raw=true)  
   click on Download: WordNet-2.1.exe if you have a Windows machine (item circled in the picture)  
 
-  **If nothing happens when you try to download from the WordNet page, the web browser (e.g., Chrome) will have blocked the download.** [Windows download here instead.](http://wordnetcode.princeton.edu/2.1/WordNet-2.1.exe)  
+  **If nothing happens when you try to download from the WordNet page, the web browser (e.g., Chrome) will have blocked the download.** [Windows download here instead.]http://wordnetcode.princeton.edu/2.1/WordNet-2.1.exe  
 
   Scroll further down and click on Download tar-gzipped: WordNet-3.0.tar.gz if you have a Mac machine (item circled in the picture)  
   ![WordNet_Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/WordNet_Mac.png?raw=true)  
