@@ -4,6 +4,7 @@
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
   - [Missing Package](#missing-package)
+  - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
 
@@ -29,7 +30,7 @@ When installing, there are various softwares that are being downloaded in the ba
 
 ![windows](https://upload.wikimedia.org/wikipedia/commons/b/b3/Command_Prompt_on_Windows_10_RTM.png)
 
-### Anaconda Directory Already Exists
+#### Anaconda Directory Already Exists
 
 While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH>`:
 1. Vist that path by opening a terminal and paste `open <PATH>`
