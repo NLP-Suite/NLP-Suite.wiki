@@ -41,7 +41,7 @@ When running the NLP Suite, you may run into "package does not exist" errors or 
 
 Please review the [verifying installation section](#verifying-installation) to better diagnose which steps may be prompting an error. Some common solutions that have fixed other extraneous errors:
 
-- Ensure you are running [ZSH](https://en.wikipedia.org/wiki/Z_shell)
+- Ensure you are running ZSH([What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell))
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`
 - Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:
 ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
