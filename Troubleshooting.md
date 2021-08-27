@@ -19,6 +19,14 @@
 
 ### Common Errors
 
+#### Rushed Installation
+
+When installing, there are various softwares that are being downloaded in the background and may take time to install properly. You must wait before moving on to the next step/script until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
+
+![mac](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcode2care.org%2Fzsh%2Fmove-from-zsh-to-bash-shell-macos&psig=AOvVaw3AIE1rRcqgS14QXA_ZAnLA&ust=1630163446285000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCLD-8Jy-0fICFQAAAAAdAAAAABAP)
+
+![windows](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCmd.exe&psig=AOvVaw1vgEPIIVVtUXizHDP0fV_o&ust=1630163497966000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMjrgrS-0fICFQAAAAAdAAAAABAD)
+
 #### Missing package
 
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. This usually means that you are missing a dependency in your Anaconda environment. To fix this:
