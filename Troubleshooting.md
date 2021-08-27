@@ -25,7 +25,7 @@ When installing, there are various softwares that are being downloaded in the ba
 
 ![mac](https://code2care.org/zsh/move-from-zsh-to-bash-shell-macos/images/Move%20from%20Zsh%20to%20Bash%20Shell%20macOS%20Terminal%20Example.png)
 
-![windows](https://en.wikipedia.org/wiki/Cmd.exe#/media/File:Command_Prompt_on_Windows_10_RTM.png)
+![windows](https://upload.wikimedia.org/wikipedia/commons/b/b3/Command_Prompt_on_Windows_10_RTM.png)
 
 #### Missing package
 
