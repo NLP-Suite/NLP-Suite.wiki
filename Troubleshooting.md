@@ -1,5 +1,40 @@
 # Troubleshooting NLP Installation
 
-- [Verifying Installation]()
-- [Troubleshooting Mac]()
-- [Troubleshooting Windows]()
+- [Verifying Installation](#verifying-installation)
+- [Common Errors](#common-errors)
+- [Troubleshooting Mac](#troubleshooting-mac)
+- [Troubleshooting Windows](#troubleshooting-windows)
+
+### Verifying Installation
+
+1. Verifying Anaconda Installation
+  - Open a command prompt/terminal and type `conda activate`
+    - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
+  - In the same command prompt/terminal, type `conda activate NLP`
+    - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors
+2. Verifying NLP Startup
+  - Double click you appropriate "run" script and ensure you are able to see the following welcome message:
+![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
+(The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
+
+### Common Errors
+
+#### Missing package
+
+When running the NLP Suite, you may run into "package does not exist" errors or something similar. This usually means that you are missing a dependency in your Anaconda environment. To fix this:
+
+1. Open your terminal/command prompt
+2. Type `conda activate NLP`
+3. Type `pip install <PACKAGE_NAME>` or `pip3 install <PACKAGE_NAME>` where `<PACKAGE_NAME>` is the name of the package that prompted the error. 
+
+### Troubleshooting Mac
+
+Please review the [verifying installation section](#verifying-section) to better diagnose which steps may be prompting an error. Some common solutions that have fixed other extraneous errors:
+
+- Ensure you are running [ZSH](https://en.wikipedia.org/wiki/Z_shell)
+  - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`
+
+### Troubleshooting Windows
+
+There are no extraneous errors encountered on Windows so far. If you encounter any issues, please [raise an issue](https://github.com/NLP-Suite/NLP-Suite/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D%3A+Title).
+
