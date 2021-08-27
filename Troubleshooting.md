@@ -25,7 +25,7 @@ When installing, there are various softwares that are being downloaded in the ba
 
 ![mac](https://code2care.org/zsh/move-from-zsh-to-bash-shell-macos/images/Move%20from%20Zsh%20to%20Bash%20Shell%20macOS%20Terminal%20Example.png)
 
-![windows](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCmd.exe&psig=AOvVaw1vgEPIIVVtUXizHDP0fV_o&ust=1630163497966000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCMjrgrS-0fICFQAAAAAdAAAAABAD)
+![windows](https://en.wikipedia.org/wiki/Cmd.exe#/media/File:Command_Prompt_on_Windows_10_RTM.png)
 
 #### Missing package
 
@@ -41,6 +41,9 @@ Please review the [verifying installation section](#verifying-installation) to b
 
 - Ensure you are running [ZSH](https://en.wikipedia.org/wiki/Z_shell)
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`
+- Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:
+![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
+
 
 ### Troubleshooting Windows
 
