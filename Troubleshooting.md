@@ -29,7 +29,7 @@ When running the NLP Suite, you may run into "package does not exist" errors or 
 
 ### Troubleshooting Mac
 
-Please review the [verifying installation section](#verifying-section) to better diagnose which steps may be prompting an error. Some common solutions that have fixed other extraneous errors:
+Please review the [verifying installation section](#verifying-installation) to better diagnose which steps may be prompting an error. Some common solutions that have fixed other extraneous errors:
 
 - Ensure you are running [ZSH](https://en.wikipedia.org/wiki/Z_shell)
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`
