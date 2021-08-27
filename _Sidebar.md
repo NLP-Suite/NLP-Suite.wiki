@@ -10,6 +10,8 @@
 
 [**Installing, Updating, & Running the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installing,-Updating,-&-Running-the-NLP-Suite)
 
+[**Trouble Shooting**]()
+
 ## Windows
 
 - [**Installation on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
