@@ -29,6 +29,15 @@ When installing, there are various softwares that are being downloaded in the ba
 
 ![windows](https://upload.wikimedia.org/wikipedia/commons/b/b3/Command_Prompt_on_Windows_10_RTM.png)
 
+### Anaconda Directory Already Exists
+
+While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH>`:
+1. Vist that path by opening a terminal and paste `open <PATH>`
+2. Delete that main folder
+
+EX: So if I get the error: `ERROR: File or Directory already exists: /Users/NLP-Suite/anaconda`
+Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
+
 #### Missing package
 
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. This usually means that you are missing a dependency in your Anaconda environment. To fix this:
