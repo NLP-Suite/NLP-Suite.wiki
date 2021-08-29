@@ -2,7 +2,7 @@
 
 - [Verifying Installation](#verifying-installation): **MUST READ IF ERROR**
 - [Common Errors](#common-errors)
-  - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
+  - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation): e.g., 
   - [Missing Package](#missing-package)
   - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
