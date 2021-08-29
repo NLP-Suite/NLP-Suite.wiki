@@ -1,6 +1,6 @@
 # Troubleshooting NLP Installation
 
-- [Verifying Installation](#verifying-installation)
+- [Verifying Installation](#verifying-installation): **MUST READ IF ERROR**
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
   - [Missing Package](#missing-package)
