@@ -19,6 +19,8 @@ Example of properly installed Anaconda in PATH
 Example of missing Anaconda in PATH
  
 3.	Run "STEP2-install_components" through right-click -> run using Powershell 
+
+    **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
