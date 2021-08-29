@@ -7,6 +7,7 @@
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
+  - [Microsoft Visual C++ Required](#microsoft-visual-c++-required)
 
 ### Verifying Installation
 
@@ -62,5 +63,6 @@ Please review the [verifying installation section](#verifying-installation) to b
 
 ### Troubleshooting Windows
 
-There are no extraneous errors encountered on Windows so far. If you encounter any issues, please [raise an issue](https://github.com/NLP-Suite/NLP-Suite/issues/new?assignees=&labels=bug&template=bug_report.md&title=%5BBUG%5D%3A+Title).
+#### Microsoft Visual C++ Required
 
+In order to correctly install some of the dependencies, you may be required to install Microsoft Visual C++ 14.0 or greater. You can install C++ through the [Microsoft Visual Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019). Follow the Build Tools instructions to install `C++ Version 14.0` or greater.
