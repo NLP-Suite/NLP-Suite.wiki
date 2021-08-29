@@ -7,7 +7,7 @@
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
-  - [Microsoft Visual C++ Required](#microsoft-visual-c++-required)
+  - [Microsoft Visual C++ Required](#microsoft-visual-c-plus-plus-required)
 
 ### Verifying Installation
 
@@ -63,6 +63,6 @@ Please review the [verifying installation section](#verifying-installation) to b
 
 ### Troubleshooting Windows
 
-#### Microsoft Visual C++ Required
+#### Microsoft Visual C Plus Plus Required
 
 In order to correctly install some of the dependencies, you may be required to install Microsoft Visual C++ 14.0 or greater. You can install C++ through the [Microsoft Visual Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019). Follow the Build Tools instructions to install `C++ Version 14.0` or greater.
