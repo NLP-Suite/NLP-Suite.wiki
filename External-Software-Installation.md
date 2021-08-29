@@ -12,8 +12,8 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 
 #### Where To Install External Software:
 
-In a Windows machine, you can install Stanford CoreNLP, SENNA, WordNet, Gephi in `C:\Program Files` or `C:\Program Files (x86)` or `Desktop`.
-On a Mac, you can install the external software in `Applications` or `/opt`.
+In a **Windows machine**, you can install Stanford CoreNLP, SENNA, WordNet, Gephi in `C:\Program Files` or `C:\Program Files (x86)` or `Desktop`.
+On a **Mac**, you can install the external software in `Applications` or `/opt`.
 
 **WARNING: Do not install external software inside the NLP Suite folder.**
 For Mallet installation location, see the warning instruction below under MALLET.
