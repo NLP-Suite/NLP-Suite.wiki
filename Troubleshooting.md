@@ -3,7 +3,7 @@
 - [Verifying Installation](#verifying-installation): **MUST READ IF ERROR**
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
-    - [Missing Package](#missing-package)
+    - [Missing Python Module or Package](#missing-python-module-or-package)
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
@@ -41,7 +41,7 @@ While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH
 EX: So if I get the error: `ERROR: File or Directory already exists: /Users/NLP-Suite/anaconda`
 Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
 
-#### Missing Python Module/Package
+#### Missing Python Module or Package
 
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. This usually means that you are missing a dependency in your Anaconda environment. To fix this:
 
