@@ -10,6 +10,8 @@
 
 ### Verifying Installation
 
+Use these steps to see which script may have caused an error during your installation.
+
 1. Verifying Anaconda Installation
   - Open a command prompt/terminal and type `conda activate`
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
