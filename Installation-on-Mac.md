@@ -20,6 +20,7 @@ Example of properly installed Anaconda in PATH
 Example of missing Anaconda in PATH
  
 3. Run "STEP2-install_components" by right-clicking on it and select "open."
+  **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
 
 ## Shortcut
 
