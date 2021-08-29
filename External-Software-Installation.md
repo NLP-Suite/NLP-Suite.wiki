@@ -124,7 +124,7 @@ For Mallet installation location, see the warning instruction below under MALLET
 
   **WARNING!!!**  
 
-The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in a Windows machine, installing Mallet under **C:\Program Files (x86)\Mallet** will result in errors since the path contains a blank. In a Windows machine, the safest approach would be to install Mallet directly under C: **C:\Mallet**  
+The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in a Windows machine, installing Mallet under **C:\Program Files (x86)\Mallet** will result in errors since the path contains a blank. In a **Windows machine**, the safest approach would be to install Mallet directly under C: **C:\Mallet**. On a **Mac** you can install it in `/opt`.
 
 ---
 
