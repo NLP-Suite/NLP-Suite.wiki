@@ -22,7 +22,7 @@ Example of missing Anaconda in PATH
 
     **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**  
 
-    **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on installing external software.**
+    **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
