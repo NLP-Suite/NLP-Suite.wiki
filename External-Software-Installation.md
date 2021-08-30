@@ -159,4 +159,4 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
   
   ![Visual Studio](https://i.imgur.com/pb5J0rv.png)  
 
-  The downloaded file is an executable file, of type exe. Just click on it to install Visual Studio and, with it, C++.
+  The downloaded file is an executable file that opens an installer. Open the Build Tools and proceed by installing C++ 14.0 or greater.
