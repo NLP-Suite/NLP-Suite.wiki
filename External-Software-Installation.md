@@ -22,6 +22,7 @@ For Mallet installation location, see the warning instruction below under MALLET
 ---
 
 ### JAVA JDK
+
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
   and install the Java Standard Edition (SE) Development Kit **JDK** from the Oracle Java website. Currently, CoreNLP requires a Java release at least 
   8 or above, although Stanford CoreNLP seems to work best with JAVE JDK 8).  
@@ -51,6 +52,7 @@ For Mallet installation location, see the warning instruction below under MALLET
 ---
 
 ### Stanford CoreNLP
+
   **Stanford CoreNLP** The main NLP parser and annotator [Download here](https://stanfordnlp.github.io/CoreNLP/download.html)  
 
   When the Stanford CoreNLP webpage opens, scroll down and click on Download CoreNLP 4.2.2 (item circled in the picture, last line in the picture)  
@@ -139,7 +141,7 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
 
 ---
 
-### Google Earth Pro  
+### Google Earth Pro
 
   Geographic Information System (GIS) maps [Download here](https://www.google.com/earth/download/gep/agree.html?hl=en-GB)  
 
