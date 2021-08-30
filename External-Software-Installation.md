@@ -9,6 +9,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
+- [C++](#C++)
 
 #### Where To Install External Software:
 
@@ -145,3 +146,6 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
   When the Google Earth Pro webpage opens, scroll down then click on the blue button Agree and Download (item circled in the picture)  
   ![Google Earth Pro](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Google_Earth_Pro.png?raw=true)
   The downloaded file is an executable file, of type exe. Just click on it to install Google Earth Pro.  
+
+### C++
+    **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
