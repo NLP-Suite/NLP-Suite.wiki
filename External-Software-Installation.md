@@ -153,6 +153,6 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
 
 ### C++
 
-The Python package **wordcloud** requires the **freeware** computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. To get a free copy of C++ you will need to download the free edition of Visual Studio (item circled in the picture).  
-Visual Studio [Download here]((https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)  
-![Visual Studio](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Visual_Studio.png?raw=true)
+  The Python package **wordcloud** requires the **freeware** computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. To get a free copy of C++ you will need to download the free edition of Visual Studio (item circled in the picture).  
+  Visual Studio [Download here]((https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)  
+  ![Visual Studio](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Visual_Studio.png?raw=true)
