@@ -1,5 +1,6 @@
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+{ 1.3.4 | 9/3/2021 | Improved the NLP_menu_main, displaying a checkbox to visualize whether all I/O options and external software have been setup.| 
 | 1.5.3 | 9/2/2021 | 1. Further improved the handling of I/O configurations and related user messages. 2. Improved ?HELP commands for the DB_SQL_main GUI.|
 |1.5.2 | 9/1/2021 | Further improved the handling of I/O configurations and related user messages.|
 |1.5.1 | 8/30/2021 | 1. Improved the user interface of I/O configuration options for first-time users; added new reminders for all GUIs and for IO_setup_util. 2.  Fixed a bug in saving the Stanford CoreNLP coreferenced files.|
