@@ -1,7 +1,7 @@
 ## Installation  
 
 - [Unzip the downloaded file](#Unzip)
-- [Run STEP1-install_anaconda](#STEP1-install_anaconda.bat)
+- [Run STEP1-install_anaconda.bat](#STEP1-install_anaconda.bat)
 - [Run STEP2-install_components.ps1](#STEP2-install_components.ps1)
 - [Run setup_auto_update.bat](#Run-update)
 - [Run add_shortcut.bat](#Run-add-shortcut)
@@ -17,7 +17,7 @@
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
 
-### Run STEP1-install_anaconda.bat  
+### Run STEP1-install_anaconda  
 
 2. Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
 
