@@ -7,7 +7,7 @@
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
-  - [Microsoft C++ Required] Required](#Microsoft-C)
+  - [Microsoft C++ Required](Required](#Microsoft-C)
 
 ### Verify Installation
 
