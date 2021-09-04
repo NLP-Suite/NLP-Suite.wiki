@@ -15,15 +15,15 @@
 
 - The folder should be called NLP-Suite followed by the version number. The extracted content should be like this:
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
 
 ### Run STEP1  
 
-2. Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
+Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
 
 ### Run STEP2-install_components.ps1  
  
-3.	Run "STEP2-install_components" through right-click -> run using Powershell 
+Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
 
     STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
       STEP2 will end printing 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
