@@ -9,7 +9,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
-- [C++](#C)
+- [Microsoft C++](#C)
 
 #### Where To Install External Software
 
@@ -151,7 +151,7 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
 
 ---
 
-### C++  
+### Microsoft C++  
 
   The Python package **wordcloud** requires the **freeware** computer language C++ installed on your machine. A compiler for C++ is already built into Mac. But not all Windows machines will have C++ installed. If you do not have C++ already installed, the installation of the wordcloud package will fail, with errors. C++ is installed via the **freeware Visual Studio**.  
 
