@@ -15,7 +15,7 @@
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
 
-### Run STEP1  
+### STEP1  
 
 2. Enter the setup_Windows folder. Run "STEP1-install_anaconda" by double-clicking on it.
 - **SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE** 
@@ -27,7 +27,7 @@ Example of properly installed Anaconda in PATH
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image004.png?raw=true)
 Example of missing Anaconda in PATH  
 
-### Run STEP2  
+### STEP2  
  
 3.	Run "STEP2-install_components" through right-click -> run using Powershell 
 
