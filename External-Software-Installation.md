@@ -153,7 +153,7 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
 
 ### Microsoft C++  
 
-  The Python package **wordcloud** requires the **freeware** computer language C++ installed on your machine. A compiler for C++ is already built into Mac. But not all Windows machines will have C++ installed. If you do not have C++ already installed, the installation of the wordcloud package will fail, with errors. C++ is installed via the **freeware Visual Studio**.  
+  Some Python packages in he NLP Suite (e.g., SENNA or **wordcloud**) require the **freeware** computer language C++ installed on your machine. A compiler for C++ is already built into Mac. But not all Windows machines will have C++ installed. If you do not have C++ already installed, the installation of the wordcloud package will fail, with errors. C++ is installed via the **freeware Visual Studio**.  
 
   Visual Studio [Download here](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019). You need to download **Build Tools for Visual Studio 2019** as shown in the image below. 
   
