@@ -7,7 +7,7 @@
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
-  - [Microsoft C](#microsoft-visual-c-plus-plus)
+  - [Microsoft C++ Required](#microsoft-visual-c-plus-plus)
 
 ### Verify Installation
 
@@ -71,7 +71,7 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 ### Troubleshooting Windows
 
-#### Microsoft C  
+#### Microsoft C++ Required  
 
 In order to correctly install some of the Python packages (e.g. SENNA or wordclouds), you may be required to install Microsoft Visual C++ 14.0 or greater. Please, read the **Installation instructions** section for C++ [Microsoft C+](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)#Microsoft-C).
 
