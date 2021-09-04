@@ -7,7 +7,7 @@
     - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
-  - [Microsoft Visual C++ Required](#microsoft-visual-c-plus-plus-required)
+  - [Microsoft C++ Required](#microsoft-visual-c-plus-plus-required)
 
 ### Verify Installation
 
@@ -71,8 +71,10 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 ### Troubleshooting Windows
 
-#### Microsoft  
+#### Microsoft C++ 
 
-In order to correctly install some of the Python packages (e.g. SENNA or wordclouds), you may be required to install Microsoft Visual C++ 14.0 or greater. You can install C++ through the [Microsoft Visual Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019).
+In order to correctly install some of the Python packages (e.g. SENNA or wordclouds), you may be required to install Microsoft Visual C++ 14.0 or greater. Please, read the **Installation instructions** section for C++ [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)#Microsoft-C).
+
+the You can install C++ through the [Microsoft Visual Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019).
 ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
 
