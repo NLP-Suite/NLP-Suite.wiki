@@ -35,6 +35,8 @@ Run "STEP2-install_components.ps1" through right-click -> run using Powershell
 
 ### Verify installation  
 
+  The installation of all Python packages will end with Process complete. That is true whether some packages failed to install. **Make sure to verify that installation completed with no errors.** Please, read the **Troubleshooting** section https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation  
+
 ### Run setup_auto_update.bat  
 
 Run the setup_auto_update.bat by Double clicking on it.  Running this command will ensure that you are always running the latest release of the NLP Suite available on GitHub. The latest release will be checked and updated automatically every time you exit the NLP Suite.
