@@ -1,6 +1,6 @@
 # Troubleshooting NLP Installation
 
-- [Verifying Installation](#verifying-installation): **MUST READ**
+- [Verify Installation](#verify-installation): **MUST READ**
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
     - [Missing Python Module or Package](#missing-python-module-or-package)
@@ -9,22 +9,22 @@
 - [Troubleshooting Windows](#troubleshooting-windows)
   - [Microsoft Visual C++ Required](#microsoft-visual-c-plus-plus-required)
 
-### Verifying Installation
+### Verify Installation
 
-Use these steps to see which script may have caused an error during your installation.
+Use these steps to see which Python script may have caused an error during your installation.
 
-1. **Verifying Python package installation**  
+1. **Verify Python package installation**  
 
     STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
-2. **Verifying Anaconda Installation**  
+2. **Verify Anaconda Installation**  
 
-   - Open a command prompt/terminal and type `conda activate`
-     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
-   - In the same command prompt/terminal, type `conda activate NLP`
+  - Open a command prompt/terminal and type `conda activate`
+    - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
+  - In the same command prompt/terminal, type `conda activate NLP`
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
-3. **Verifying NLP Startup**  
+3. **Verify NLP Startup**  
 
    Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
 
@@ -35,7 +35,7 @@ Use these steps to see which script may have caused an error during your install
 
 #### Corrupt or Rushed Installation
 
-When installing, there are various softwares that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
+When installing, there are various software programs that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
 
 ![mac](https://code2care.org/zsh/move-from-zsh-to-bash-shell-macos/images/Move%20from%20Zsh%20to%20Bash%20Shell%20macOS%20Terminal%20Example.png)
 
