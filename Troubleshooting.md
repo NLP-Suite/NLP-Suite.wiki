@@ -13,15 +13,15 @@
 
 Use these steps to see which script may have caused an error during your installation.
 
-1. **Verifying Python package installation errors**  
+1. **Verifying Python package installation**  
 
-    STEP2 will end the installation by printing 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
+    STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
 2. **Verifying Anaconda Installation**  
 
-  - Open a command prompt/terminal and type `conda activate`
-    - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
-  - In the same command prompt/terminal, type `conda activate NLP`
+   - Open a command prompt/terminal and type `conda activate`
+     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
+   - In the same command prompt/terminal, type `conda activate NLP`
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
 3. **Verifying NLP Startup**  
