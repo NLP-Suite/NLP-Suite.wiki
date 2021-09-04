@@ -1,6 +1,10 @@
-## Installation
+## Installation  
 
-1. Unzip the downloaded file and enter the extracted folder
+- [Unzip the downloaded file](#Unzip)
+
+### Unzip the downloaded file  
+
+ and enter the extracted folder
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image001.png?raw=true)
 
