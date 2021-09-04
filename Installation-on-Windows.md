@@ -6,7 +6,7 @@
   - [Verify installation](#verify)
 - [Run setup_auto_update.bat](#Run-update)
 - [Run add_shortcut.bat](#Run-add-shortcut)
-- [Run remove_shortcut.bat](#Run-remove-shortcut)
+  - [Run remove_shortcut.bat](#Run-add-shortcut)
 
 ### Unzip the downloaded file  
 
