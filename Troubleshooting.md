@@ -21,7 +21,7 @@ Use these steps to see which Python script may have caused an error during your 
 
   - Open a command prompt/terminal and type `conda activate`
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
-  - In the same command prompt/terminal, type `conda activate NLP`
+  - In the same command prompt/terminal, type `conda activate NLP` NLP must be in caps since the conda activate command is **case sensitive**. 
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
 3. **Verify NLP Startup**  
@@ -55,7 +55,7 @@ Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. To fix this problem open your terminal/command prompt and type the following (each line followed by a RETURN):  
 
    **CD C:\Program Files (x86)\NLP** - to change directory (CD) to the directory where you installed the NLP Suite  
-   **conda activate NLP** - to activate the right NLP environment  
+   **conda activate NLP** - to activate the right NLP environment; NLP must be in caps since the conda activate command is **case sensitive**.  
    **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the package that prompted the error. 
 
 ### Troubleshooting Mac
