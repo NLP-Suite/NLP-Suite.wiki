@@ -27,15 +27,14 @@ Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to 
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
 
     STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
-      STEP2 will end printing 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
-
+      
     **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
 ### Verify installation  
 
-  The installation of all Python packages will end with Process complete. That is true whether some packages failed to install. **Make sure to verify that installation completed with no errors.** Please, read the **Troubleshooting** section https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation  
+The installation of all Python packages in STEP2 will end printing 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
 
 ### Run setup_auto_update.bat  
 
