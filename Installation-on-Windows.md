@@ -3,7 +3,7 @@
 - [Unzip the downloaded file](#Unzip)
 - [Run STEP1](#Run-STEP1)
 - [Run STEP2](#Run-STEP2)
-- [Run batch files](#Run-batch)
+- [Run UPDATE file](#Run-update)
 
 ### Unzip the downloaded file  
 
@@ -42,7 +42,7 @@ Example of missing Anaconda in PATH
 
 - The auto-update feature relies on Git. Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t been installed.
 
-## Shortcuts
+## Run update
 Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. You can remove the alias this script creates by running the remove_shortcut.bat.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
