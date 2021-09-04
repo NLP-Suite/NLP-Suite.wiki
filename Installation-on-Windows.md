@@ -9,7 +9,7 @@
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
  
 2. Enter the setup_Windows folder. Run "STEP1-install_anaconda" by double-clicking on it.
-- SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE 
+- **SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE** 
 - If you would like to skip this step, make sure you have Anaconda in $PATH. One way to check if you do is to type conda in a command-line window, press enter, and see if there is an error.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image003.png?raw=true)
