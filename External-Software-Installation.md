@@ -9,7 +9,7 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
-- [Microsoft C++](#Microsoft-C++)
+- [Microsoft C++](#Microsoft-C)
 
 #### Where To Install External Software
 
