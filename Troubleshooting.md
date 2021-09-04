@@ -72,4 +72,4 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 #### Microsoft C++  
 
-Some of the Python packages (e.g. SENNA or wordclouds) require Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the **Installation instructions** section for C++ [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation#Microsoft-C).
+Some of the Python packages (e.g. SENNA or wordclouds) require Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the **Installation on Windows"** section for [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation#Microsoft-C).
