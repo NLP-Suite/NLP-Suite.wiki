@@ -3,7 +3,8 @@
 - [Unzip the downloaded file](#Unzip)
 - [Run STEP1-install_anaconda.bat](#STEP1)
 - [Run STEP2-install_components.ps1](#STEP2-install_components.ps1)
-- [Run setup_auto_update.bat](#Run-update)
+- [Verify installation](#verify)
+  - [Run setup_auto_update.bat](#Run-update)
 - [Run add_shortcut.bat](#Run-add-shortcut)
 - [Run remove_shortcut.bat](#Run-remove-shortcut)
 
@@ -32,7 +33,9 @@ Run "STEP2-install_components.ps1" through right-click -> run using Powershell
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
-## Run setup_auto_update.bat  
+## Verify installation
+
+### Run setup_auto_update.bat  
 
 Run the setup_auto_update.bat by Double clicking on it.  Running this command will ensure that you are always running the latest release of the NLP Suite available on GitHub. The latest release will be checked and updated automatically every time you exit the NLP Suite.
 
