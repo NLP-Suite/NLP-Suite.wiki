@@ -3,8 +3,8 @@
 - [Unzip the downloaded file](#Unzip)
 - [Run STEP1](#Run-STEP1)
 - [Run STEP2](#Run-STEP2)
-- [Run UPDATE file](#Run-update)
-- [Run ADD SHORTCUT file](#Run-add-shortcut)
+- [Run setup_auto_update.bat](#Run-update)
+- [Run add_shortcut.bat](#Run-add-shortcut)
 
 ### Unzip the downloaded file  
 
