@@ -13,7 +13,7 @@
 
 Use these steps to see which script may have caused an error during your installation.
 
-1. STEP2 will end printing Process completed or Installation complete. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
+1. STEP2 will end the installation by printing 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
 1. Verifying Anaconda Installation
   - Open a command prompt/terminal and type `conda activate`
