@@ -8,7 +8,7 @@
 
 ### Unzip the downloaded file  
 
- and enter the extracted folder
+ Once you download the zipped NLP Suite file, unzip it and enter the extracted folder
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image001.png?raw=true)
 
@@ -16,19 +16,11 @@
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
 
-### Run STEP1  
+### Run STEP1-install_anaconda.bat  
 
-2. Enter the setup_Windows folder. Run "STEP1-install_anaconda" by double-clicking on it. **This will install Anaconda (and only Anaconda).**
-- **SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE** 
-- If you would like to skip this step, make sure you have Anaconda in $PATH. One way to check if you do is to type conda in a command-line window, press enter, and see if there is an error.
+2. Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image003.png?raw=true)
-Example of properly installed Anaconda in PATH
- 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image004.png?raw=true)
-Example of missing Anaconda in PATH  
-
-### Run STEP2  
+### Run STEP2-install_components.ps1  
  
 3.	Run "STEP2-install_components" through right-click -> run using Powershell 
 
