@@ -17,7 +17,7 @@
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)
 
-### Run STEP1-install_anaconda  
+### Run STEP1  
 
 2. Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
 
