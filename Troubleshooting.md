@@ -27,6 +27,7 @@ Use these steps to see which script may have caused an error during your install
 3. **Verifying NLP Startup**  
 
    Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
+
    ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)  
    (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
