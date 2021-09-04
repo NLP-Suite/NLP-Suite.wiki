@@ -6,7 +6,7 @@
   - [Verify installation](#verify)
 - [Run setup_auto_update.bat](#Run-update)
 - [Run add_shortcut.bat](#Run-add-shortcut)
-  - [Run remove_shortcut.bat](#Run-add-shortcut)
+  - [Remove shortcut](#Run-remove-shortcut)
 
 ### Unzip the downloaded file  
 
@@ -46,8 +46,8 @@ Run the setup_auto_update.bat by Double clicking on it.  Running this command wi
 
 Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. 
 
-### Run remove_shortcut.bat
+### Remove shortcut
 
-Enter the setup_Windows folder. You can remove the alias that the add_shortcut.bat script creates. Run the remove_shortcut.bat file by double-clicking it. 
+If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
