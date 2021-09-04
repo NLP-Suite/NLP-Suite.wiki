@@ -15,12 +15,12 @@ Use these steps to see which script may have caused an error during your install
 
 1. STEP2 will end the installation by printing 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
-1. Verifying Anaconda Installation
+2. Verifying Anaconda Installation
   - Open a command prompt/terminal and type `conda activate`
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
   - In the same command prompt/terminal, type `conda activate NLP`
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors
-2. Verifying NLP Startup
+3. Verifying NLP Startup
   - Double click your appropriate "run" script and ensure you are able to see the following welcome message:
 ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
