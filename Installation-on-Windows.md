@@ -2,8 +2,8 @@
 
 - [Unzip the downloaded file](#Unzip)
 - [Run STEP1](#Run-STEP1)
-- [Run STEP2](#STEP2)
-- [Run batch files](#Batch)
+- [Run STEP2](#Run-STEP2)
+- [Run batch files](#Run-batch)
 
 ### Unzip the downloaded file  
 
