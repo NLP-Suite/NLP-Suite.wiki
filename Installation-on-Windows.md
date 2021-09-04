@@ -9,11 +9,11 @@
 
 ### Unzip the downloaded file  
 
- Once you download the zipped NLP Suite file, unzip it and enter the extracted folder
+ Once you download the zipped NLP Suite file, unzip it. The folder should be called NLP-Suite followed by the version number. 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image001.png?raw=true)
 
-- The folder should be called NLP-Suite followed by the version number. The extracted content should be like this:
+The extracted content should be like this:
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
 
@@ -40,10 +40,10 @@ Run the setup_auto_update.bat by Double clicking on it.  Running this command wi
 
 ## Run add_shortcut.bat  
 
-Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. 
+Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. 
 
 ## Run remove_shortcut.bat
 
-You can remove the alias this script creates by running the remove_shortcut.bat.
+Enter the setup_Windows folder. You can remove the alias that the add_shortcut.bat script creates. Run the remove_shortcut.bat file by double-clicking it. 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
