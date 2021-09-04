@@ -1,6 +1,6 @@
 ## Installation  
 
-- [Unzip the downloaded file](#Unzip)
+- [Unzip the downloaded file](#Unzip-the-downloaded-file)
 - [Run STEP1-install_anaconda.bat](#STEP1)
 - [Run STEP2-install_components.ps1](#STEP2-install_components.ps1)
   - [Verify installation](#verify)
