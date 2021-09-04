@@ -155,8 +155,8 @@ The Mallet code will break if there blanks (i.e., spaces) in its path. Thus, in 
 
   The Python package **wordcloud** requires the **freeware** computer language C++ installed on your machine. A compiler for C++ is already built into Mac. But not all Windows machines will have C++ installed. If you do not have C++ already installed, the installation of the wordcloud package will fail, with errors. C++ is installed via the **freeware Visual Studio**.  
 
-  Visual Studio [Download here](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)  
+  Visual Studio [Download here](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019). You need to download **Build Tools for Visual Studio 2019** as shown in the image below. 
   
   ![Visual Studio](https://i.imgur.com/pb5J0rv.png)  
 
-  The downloaded file is an executable file that opens an installer. Open the Build Tools and proceed by installing C++ 14.0 or greater.
+  The downloaded file is an executable file that opens an installer.
