@@ -1,8 +1,8 @@
 ## Installation  
 
 - [Unzip the downloaded file](#Unzip)
-- [Run STEP1](#STEP1-install_anaconda.bat)
-- [Run STEP2](#Run-STEP2)
+- [Run STEP1-install_anaconda.bat](#STEP1-install_anaconda.bat)
+- [Run STEP2-install_components.ps1](#STEP2-install_components.ps1)
 - [Run setup_auto_update.bat](#Run-update)
 - [Run add_shortcut.bat](#Run-add-shortcut)
 
