@@ -38,6 +38,10 @@ Run the add_terminal_shortcut.command file by right-clicking it and select "open
 
 ## Update NLP Suite
 
+Section under construction.  
+
 ---
 
 ## Run NLP Suite
+
+Section under construction.  
