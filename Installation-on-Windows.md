@@ -4,7 +4,7 @@
 - [Run STEP1-install_anaconda.bat](#Run-STEP1-install_anacondabat)
 - [Run STEP2-install_components.ps1](#Run-STEP2-install_componentsps1)
   - [Verify installation](#Verify-installation)
-- [Run setup_auto_update.bat](#Run-setup_auto_updatebat)
+- [Run setup_auto_update.bat or update.bat](#Run-updatebat)
 - [Run add_shortcut.bat](#Run-add_shortcutbat)
   - [Remove shortcut](#Remove-shortcut)
 
@@ -28,21 +28,25 @@ Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to 
 
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
 
-    STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
+  STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
       
-    **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
+  **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
 ### Verify installation  
 
-The installation of all Python packages in STEP2 will end printing 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
+The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
 
-### Run setup_auto_update.bat  
+### Run setup_auto_update.bat or update.bat  
 
-Run the setup_auto_update.bat by Double clicking on it.  Running this command will ensure that you are always running the latest release of the NLP Suite available on GitHub. The latest release will be checked and updated automatically every time you exit the NLP Suite.
+The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the setup_auto_update.bat or update.bat. The two commands are mutually exclusive. Run one or the other.  
+- setup_auto_update.bat  
+  You will need to run this command only once. **The latest release will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
+- update.bat  
+  Run this command if you do not want to check for updates automatically. update.bat will check and update the NLP Suite only when you run it. But... you will need to remember to run it!
 
-- **The auto-update feature relies on Git.** Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t been installed.
+- **The auto-update feature relies on Git.** Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.
 
 ### Run add_shortcut.bat  
 
