@@ -1,8 +1,14 @@
-A conda environment is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
+Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right NLP environment. 
 
-Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.  
+**What are pip install and environment?**
 
-**Two easy ways to be in the right environment.**
+- **pip** is a package-management system written in Python used to install and manage software packages.
+
+- A **conda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
+
+  Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.  
+
+**Two ways to be in the right NLP environment.**
 
 - conda activate
 
@@ -17,6 +23,8 @@ Environments are unique to a specific project, such as the NLP Suite. When you i
   Enter the setup_Windows folder. Run the *add_shortcut.bat* by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
   - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
+
+**After being in the proper NLP environment you can use the *pip install* command.**  
 
 - Remove environment shortcut
 
