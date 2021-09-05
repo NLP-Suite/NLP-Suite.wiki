@@ -25,11 +25,12 @@ The extracted content should be like this:
 
 Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
   **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
+
+---
+
 ### Run STEP2-install_components.ps1  
 
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
-
----
 
   STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
       
