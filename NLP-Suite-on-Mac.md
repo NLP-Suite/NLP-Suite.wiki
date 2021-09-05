@@ -38,10 +38,14 @@ Run the add_terminal_shortcut.command file by right-clicking it and select "open
 
 ## Update NLP Suite
 
-Section under construction.  
+There are two ways of updating to the newest NLP Suite version.
+1.	Double click update.command on your local machine every time you want to get new/changed files from GitHub.
+2.	Double click on setup_auto_update.command and, from then on, when exiting the NLP Suite new/changed files will be automatically pulled from GitHub. You only need to click on setup_auto_update.command once.
 
 ---
 
 ## Run NLP Suite
 
-Section under construction.  
+To run the NLP Suite, once installed or updated, please double click the Mac_run.command under setup_Mac folder. 
+
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image011.png?raw=true)
