@@ -1,7 +1,6 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
-- Update NLP Suite  
-- Run NLP Suite  
-
+- [Update NLP Suite](#Update-NLP-Suite)  
+- [Run NLP Suite](#Run-NLP-Suite)  
 
 ---
 
