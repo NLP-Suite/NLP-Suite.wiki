@@ -73,6 +73,17 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 ---
 
+## Run NLP Suite    
+
+There are wo ways of running the NLP Suite.  
+- Double click the **NLP_Suite icon** created by the Windows STEP2-install_components.ps1 installation script on your desktop.
+
+  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
+
+- Enter the setup_Windows folder. Double click on the **run.bat** file.
+
+---
+
 ## Run add_shortcut.bat/remove_shortcut.bat
 
 - Add shortcut
@@ -85,14 +96,3 @@ Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking
 - Remove shortcut  
 
 If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
-
----
-
-## Run NLP Suite    
-
-There are wo ways of running the NLP Suite.  
-- Double click the **NLP_Suite icon** created by the Windows STEP2-install_components.ps1 installation script on your desktop.
-
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
-
-- Enter the setup_Windows folder. Double click on the **run.bat** file.
