@@ -15,21 +15,12 @@
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image008.png?raw=true)
   
 2.	Enter the setup_Mac folder. Run "STEP1-install_anaconda" by right-clicking on it and select "open." Click "install" if prompted.
-- SKIP THIS STEP IF YOU ALREADY HAVE ANACONDA INSTALLED ON YOUR MACHINE.
-
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image009.png?raw=true)
-
-Example of properly installed Anaconda in PATH
- 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image010.png?raw=true)
-
-Example of missing Anaconda in PATH
  
 3. Run "STEP2-install_components" by right-clicking on it and select "open."
 
     **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
       STEP2 will end printing Process completed or Installation complete. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the Troubleshooting page and raise an Issue.**
-.
+
 ## Shortcut
 
 Run the add_terminal_shortcut.command file by right-clicking it and select "open." This will add a shortcut to your terminal that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. You can remove the alias this script creates by running the remove_terminal_shortcut.command.
