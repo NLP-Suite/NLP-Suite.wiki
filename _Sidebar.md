@@ -8,11 +8,10 @@
 
 [**Installing External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)
 
-[**Installing, Updating, & Running the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installing,-Updating,-&-Running-the-NLP-Suite)
+[**Install, Update, & Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install,-Update,-&-Run-the-NLP-Suite)
 
 - [**Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)
-- Windows - [**Installation on Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
-
+- [**Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
 
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
