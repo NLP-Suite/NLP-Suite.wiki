@@ -10,8 +10,5 @@
 
 [**Install, Update, & Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install,-Update,-&-Run-the-NLP-Suite)
 
-- [**Mac**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)
-- [**Windows**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
-
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
