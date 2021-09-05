@@ -3,6 +3,8 @@
 - Run NLP Suite  
 
 
+---
+
 ## Install NLP Suite    
 
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)
@@ -53,6 +55,8 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ---
 
+## Update NLP Suite    
+
 ### Run setup_auto_update.bat/update.bat  
 
 The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the setup_auto_update.bat or update.bat. The two commands are **mutually exclusive**. Run one or the other.  
@@ -79,3 +83,4 @@ Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking
 
 If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
 
+## Run NLP Suite    
