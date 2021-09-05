@@ -69,6 +69,8 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 ---
 
+## Run NLP Suite
+
 ### Run add_shortcut.bat/remove_shortcut.bat
 
 You can create or remove a shortcut to the NLP Suite.
