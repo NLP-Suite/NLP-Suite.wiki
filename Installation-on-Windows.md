@@ -5,8 +5,8 @@
 - [Run STEP2-install_components.ps1](#Run-STEP2-install_componentsps1)
   - [Verify installation](#Verify-installation)
 - [Run setup_auto_update.bat/update.bat](#Run-setup_auto_updatebatupdatebat)
-- [Run add_shortcut.bat](#Run-add_shortcutbat)
-  - [Remove shortcut](#Remove-shortcut)
+- [Run add_shortcut.bat/remove_shortcut.bat](#Run-add_shortcutbatremove_shortcutbat)  
+
 ### Unzip the downloaded file  
 
  Once you download the zipped NLP Suite file, unzip it. 
@@ -19,6 +19,8 @@ The extracted content should be like this:
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
 
+---
+
 ### Run STEP1-install_anaconda.bat  
 
 Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
@@ -27,15 +29,21 @@ Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to 
 
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
 
+---
+
   STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
       
   **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
+---
+
 ### Verify installation  
 
 The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES. Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
+
+---
 
 ### Run setup_auto_update.bat/update.bat  
 
@@ -47,7 +55,9 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 **The auto-update feature relies on Git.** Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.
 
-### Run add_shortcut.bat  
+---
+
+### Run add_shortcut.bat/remove_shortcut.bat
 
 Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. 
 
