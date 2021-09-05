@@ -8,7 +8,7 @@
 
 [**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)
 
-[**Install, Update, & Run NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install,-Update,-&-Run-NLP-Suite)
+[**Install, Update, & Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install,-Update,-&-Run-the-NLP-Suite)
 
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
