@@ -13,8 +13,6 @@
 
 ---
 
----
-
 ### Unzip the downloaded file  
 
 1. Double click to unzip the downloaded file and enter the extracted folder
@@ -37,9 +35,9 @@ Enter the setup_Mac folder. Run "STEP1-install_anaconda" by right-clicking on it
  
 Run "STEP2-install_components" by right-clicking on it and select "open."
 
-    **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**  
+**STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**  
 
-    STEP2 will end printing Process completed or Installation complete. HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES.** CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the Troubleshooting page and raise an Issue.
+  STEP2 will end printing Process completed or Installation complete. HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES.** CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the Troubleshooting page and raise an Issue.
 
 ---
 
