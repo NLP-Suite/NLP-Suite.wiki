@@ -1,9 +1,9 @@
 Depending upon your machine, click on the appropriate entry.  
 
 - Mac  
-  [Mac](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)  
+- [Mac](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Mac)  
 - Windows  
-  [Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
+- [Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows)
 
 ## To **update** the NLP Suite to the latest release
 
