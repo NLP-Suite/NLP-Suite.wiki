@@ -9,6 +9,8 @@
 - [Troubleshooting Windows](#troubleshooting-windows)
   - [Microsoft C++ Required](#Microsoft-C)
 
+---
+
 ### Verify Installation
 
 Use these steps to see which Python script may have caused an error during your installation.
@@ -31,6 +33,8 @@ Use these steps to see which Python script may have caused an error during your 
    ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)  
    (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
+---
+
 ### Common Errors
 
 #### Corrupt or Rushed Installation
@@ -41,14 +45,18 @@ When installing, there are various software programs that are being downloaded i
 
 ![windows](https://upload.wikimedia.org/wikipedia/commons/b/b3/Command_Prompt_on_Windows_10_RTM.png)
 
+---
+
 #### Anaconda Directory Already Exists
 
 While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH>`:
-1. Vist that path by opening a terminal and paste `open <PATH>`
+1. Visit that path by opening a terminal and paste `open <PATH>`
 2. Delete that main folder
 
 EX: So if I get the error: `ERROR: File or Directory already exists: /Users/NLP-Suite/anaconda`
 Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
+
+---
 
 #### Missing Python Module or Package
 
@@ -57,6 +65,8 @@ When running the NLP Suite, you may run into "package does not exist" errors or 
    **CD C:\Program Files (x86)\NLP** - to change directory (CD) to the directory where you installed the NLP Suite  
    **conda activate NLP** - to activate the right NLP environment; NLP must be in caps since the conda activate command is **case sensitive**.  
    **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the package that prompted the error. 
+
+---
 
 ### Troubleshooting Mac
 
@@ -67,6 +77,8 @@ Please review the [Verify Installation](#verify-installation) section to better 
 ![mac](https://i.imgur.com/PCyT9Af.png)
 - Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:
 ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
+
+---
 
 ### Troubleshooting Windows
 
