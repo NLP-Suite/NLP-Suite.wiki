@@ -18,12 +18,12 @@ The extracted content should be like this:
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
 
-### Run STEP1-install_anaconda.bat
+### Run STEP1-install_anaconda.bat  
 
 Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
 
 ### Run STEP2-install_components.ps1  
- 
+
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
 
     STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
