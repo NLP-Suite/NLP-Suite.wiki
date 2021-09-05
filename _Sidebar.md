@@ -14,7 +14,7 @@
 
 - [Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-on-Windows)
 
-[**pip install & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install--NLP-environment)  
+[**pip install & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-&-NLP-environment)  
 
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
