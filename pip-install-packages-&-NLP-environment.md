@@ -9,7 +9,7 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
   **Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.**  
 
 **Two ways to be in the right NLP environment.**  
-**Only after being in the proper NLP environment you should use the *pip install* command.**  
+**Only after being in the proper NLP environment you should use the *pip install* command to avoid an error when using these packages within the NLP Suite.**  
 
 - conda activate
 
