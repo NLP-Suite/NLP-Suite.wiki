@@ -101,11 +101,10 @@ Environments are unique to a specific project, such as the NLP Suite. When you i
 
 - add environment shortcut
 
-  Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
-  - be placed in your NLP Suite Directory (the equivalent of CD <NLP Suite directory>)
+  Enter the setup_Windows folder. Run the *add_shortcut.bat* by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
+  - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
-**You need to run this command only once.** 
 
 - Remove environment shortcut
 
-  If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
+  If you wish to remove the alias that the add_shortcut.bat script has created, run the *remove_shortcut.bat* by double-clicking it. 
