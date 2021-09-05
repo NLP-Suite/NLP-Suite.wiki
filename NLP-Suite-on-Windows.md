@@ -79,7 +79,10 @@ You can create or remove a shortcut to the NLP Suite.
 
 - Add shortcut
 
-Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. 
+Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically 
+  - be placed in your NLP Suite Directory (the equivalent of CD <NLP Suite directory>)
+  - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
+**You only need to run this command once** 
 
 - Remove shortcut  
 
