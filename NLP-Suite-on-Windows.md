@@ -46,6 +46,10 @@ Run "STEP2-install_components.ps1" through right-click -> run using Powershell
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
+Step2 will also create the NLP Suite icon on desktop for easy running of the NLP Suite.  
+
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
+
 ---
 
 ### Verify installation  
