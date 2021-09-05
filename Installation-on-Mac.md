@@ -1,4 +1,9 @@
-## Installation
+- [Install NLP Suite](#Install-NLP-Suite)  
+- [Update NLP Suite](#Update-NLP-Suite)  
+- [Run NLP Suite](#Run-NLP-Suite)  
+
+---
+## Install NLP Suite
 
 1. Double click to unzip the downloaded file and enter the extracted folder
 
