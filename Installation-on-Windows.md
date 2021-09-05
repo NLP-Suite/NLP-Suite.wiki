@@ -83,3 +83,7 @@ Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking
 If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
 
 ## Run NLP Suite    
+
+The Windows installation script creates an NLP Suite desktop icon. Double click the NLP_Suite icon on your desktop to run the Suite.
+
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
