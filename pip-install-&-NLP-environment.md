@@ -1,7 +1,3 @@
----
-
-## pip install & NLP environment
-
 A conda environment is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
 
 Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.  
