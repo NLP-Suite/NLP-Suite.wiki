@@ -1,6 +1,7 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
+- [conda activate NLP](#conda-activate-NLP)  
 
 ---
 
@@ -82,7 +83,7 @@ There are wo ways of running the NLP Suite. You can do one or the other to get t
 
 ---
 
-## Run add_shortcut.bat/remove_shortcut.bat
+## conda activate NLP
 
 There may times when you need to in the right Anaconda NLP environment and in the right directory where you put your NLP Suite. This will be particularly useful if you need to pip install new Python packages, since these will need to be installed in the correct NLP environment or they will not be recognized by the NLP Suite. 
 
