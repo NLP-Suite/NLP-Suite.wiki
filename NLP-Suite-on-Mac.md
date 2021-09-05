@@ -1,7 +1,6 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
-- [pip install & NLP environment](#pip-install--NLP-environment)  
 
 ---
 
@@ -64,8 +63,3 @@ To run the NLP Suite, once installed or updated, please double click the Mac_run
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image011.png?raw=true)
 
----
-
-## pip install & NLP environment
-
-Run the add_terminal_shortcut.command file by right-clicking it and select "open." This will add a shortcut to your terminal that will allow you to type nlp and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. You can remove the alias this script creates by running the remove_terminal_shortcut.command.
