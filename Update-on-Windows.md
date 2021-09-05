@@ -1,1 +1,1 @@
-There are two ways of updating to the newest NLP Suite version. Read the **Installation on Windows** section [Installation on Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows#Run-setup_auto_updatebatupdatebat]).
+There are two ways of updating to the newest NLP Suite version. Read the **Run setup_auto_update.bat/update.bat** section in [Installation on Windows](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-on-Windows#Run-setup_auto_updatebatupdatebat]).
