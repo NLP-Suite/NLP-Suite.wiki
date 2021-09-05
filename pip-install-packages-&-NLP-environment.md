@@ -24,7 +24,7 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
   - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
-**After being in the proper NLP environment you can use the *pip install* command.**  
+  **After being in the proper NLP environment you can use the *pip install* command.**  
 
 - Remove environment shortcut
 
