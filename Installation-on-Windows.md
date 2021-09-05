@@ -1,4 +1,4 @@
-- Install NLP Suite  
+- [Install NLP Suite](#Install-NLP-Suite)  
 - Update NLP Suite  
 - Run NLP Suite  
 
