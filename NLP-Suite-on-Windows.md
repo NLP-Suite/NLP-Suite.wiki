@@ -85,15 +85,27 @@ There are wo ways of running the NLP Suite. You can do one or the other to get t
 
 ## pip install & NLP environment
 
-There may times when you need to in the right Anaconda NLP environment and in the right directory where you put your NLP Suite. This will be particularly useful if you need to pip install new Python packages, since these will need to be installed in the correct NLP environment or they will not be recognized by the NLP Suite. 
+A conda environment is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
 
-- Add shortcut
+Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.  
+
+**Two easy ways to be in the right environment.**
+
+- conda activate
+
+Open terminal/command prompt and type 
+
+conda activate NLP 
+
+and return. **conda environments are case sensitive. Make sure NLP is in caps.**
+
+- add environment shortcut
 
 Enter the setup_Windows folder. Run the add_shortcut.bat file by double-clicking it. This will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
   - be placed in your NLP Suite Directory (the equivalent of CD <NLP Suite directory>)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 **You need to run this command only once.** 
 
-- Remove shortcut  
+- Remove environment shortcut
 
 If you wish to remove the alias that the add_shortcut.bat script has created, run the remove_shortcut.bat file by double-clicking it. 
