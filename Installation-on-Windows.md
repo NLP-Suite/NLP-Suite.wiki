@@ -12,7 +12,7 @@
 
  Once you download the zipped NLP Suite file, unzip it. 
 1. The folder should be called NLP-Suite followed by the version number. 
-2. You can place the NLP-Suite folder anywhere you want (e.g., C:\Program Files (x86) or Desktop).
+2. You can place the NLP-Suite folder anywhere you want on your laptop (e.g., C:\Program Files (x86) or Desktop).
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image001.png?raw=true)
 
@@ -23,7 +23,7 @@ The extracted content should be like this:
 ### Run STEP1-install_anaconda.bat  
 
 Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
-
+  **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
 ### Run STEP2-install_components.ps1  
 
 Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
