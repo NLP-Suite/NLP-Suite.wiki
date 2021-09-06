@@ -1,5 +1,6 @@
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)  
- [Mac/Windows executable files](#MacWindows-executable-files)  
+  [setup Mac/setup Windows folders](#Msetup-Macsetup-Windows-folders)  
+  [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
 - [Install NLP Suite](#Install-NLP-Suite)  
   [Verify installation](#Verify-installation)    
@@ -17,6 +18,10 @@
 The extracted content should be like this.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
+
+---
+
+   [setup Mac/setup Windows folders](#Msetup-Macsetup-Windows-folders)  
 
 ---
 
