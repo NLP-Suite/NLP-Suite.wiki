@@ -26,15 +26,16 @@ The extracted content should be like this.
 Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this.  
   - Mac  
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mac_setup_folder.png?raw=true)  
-
-  - Windows
+  - Windows  
    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Windows_setup_folder.png?raw=true)  
+
+The two folders contains a handful of **executable files** that you will need to run to setup the NLP Suite. 
 
 ---
 
 #### Mac/Windows executable files  
 
-Now, you need to run a handful of **executable files** to setup the NLP Suite. Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
+Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
 
 #### Run executable files
 
