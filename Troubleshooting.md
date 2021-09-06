@@ -76,13 +76,14 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 #### zsh vs bash
 
-  Ensure you are running ZSH([What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell))
+  Ensure you are running ZSH [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`  
   ![mac](https://i.imgur.com/PCyT9Af.png)
 
 #### Developer cannot be verified warning  
 
-  Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:  
+  Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix the problem:  
+
   ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
 
 ---
