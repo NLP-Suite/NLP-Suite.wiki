@@ -1,6 +1,7 @@
 [What is an environment?](#What-is-an-environment)  
-[What is pip?](#What-is-pip)
-- [pip install](#pip-install)  
+[Useful conda commands](#Useful-conda-commands)  
+[What is pip?](#What-is-pip)  
+[pip install](#pip-install)  
 
 Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
 
@@ -25,6 +26,8 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
     Enter the set up_Mac or setup_Windows folder. Run the *add_shortcut.command* (Mac) or *add_shortcut.bat* (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
     - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
     - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
+
+#### Useful conda commands
 
   - **Remove environment shortcut**
 
