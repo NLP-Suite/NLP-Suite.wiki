@@ -75,10 +75,10 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 **Both update features rely on Git. Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
-- setup_auto_update  
+- setup_auto_update.command (Mac) or setup_auto_update.bat (Windows)   
   You need to run this command only once. **The latest release of NLP Suite will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
 - update.command (Mac) or update.bat (Windows) 
-  Run this command if you do not want to check for updates automatically. update.command (Mac) or update.bat (Windows) will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
+  Run this command if you do not want to check for updates automatically. The command will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
 
 ---
 
