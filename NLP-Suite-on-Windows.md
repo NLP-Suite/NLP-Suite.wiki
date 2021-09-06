@@ -25,11 +25,13 @@ The extracted content should be like this.
 
 ---
 
-**Executable files, i.e., files that can run in command prompt/terminal, have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.
+**Executable files**, i.e., files that can run in command prompt/terminal, have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.  
+- Mac .command You execute this file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
+- Windows .bat You execute this file by *double clicking* on it.
 
 ### Run STEP1-install_anaconda  
 
-Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. Double click on *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
+Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder and run *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
 *STEP1-install_anaconda.bat* (Windows) to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
   **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
 
@@ -37,7 +39,7 @@ Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Win
 
 ### Run STEP2-install_components   
 
-Depending upon your machine, Mac or Windows, double click on *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
+Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
   **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
       
@@ -59,24 +61,28 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ## Update NLP Suite    
 
-### Run setup_auto_update.bat/update.bat  
+### Run setup_auto_update.bat/update  
 
-The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the setup_auto_update.bat or update.bat. The two commands are **mutually exclusive**. Run one or the other.  
+The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the *setup_auto_update.command* (Mac) or update.command* (Mac) or *setup_auto_update.bat* (Windows) or update.bat* (Windows). The two commands are **mutually exclusive**. Run one or the other.  
 
 **Both update features rely on Git. Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
-- setup_auto_update.bat  
+- setup_auto_update  
   You need to run this command only once. **The latest release of NLP Suite will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
-- update.bat  
-  Run this command if you do not want to check for updates automatically. update.bat will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
+- update.command (Mac) or update.bat (Windows) 
+  Run this command if you do not want to check for updates automatically. update.command (Mac) or update.bat (Windows) will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
 
 ---
 
 ## Run NLP Suite    
 
 There are wo ways of running the NLP Suite. You can do one or the other to get the same result.  
-- Double click the **NLP_Suite icon** created by the Windows STEP2-install_components.ps1 installation script on your desktop.
+- **Windows**  
+  - double click the **NLP_Suite** icon created by the Windows STEP2-install_components.ps1 installation script on your desktop.
 
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
 
-- Enter the setup_Windows folder. Double click on the **run.bat** file.
+  - Enter the setup_Windows folder. Double click on the **run.bat** file.
+
+- **Mac**  
+  Run the **run.command** file.
