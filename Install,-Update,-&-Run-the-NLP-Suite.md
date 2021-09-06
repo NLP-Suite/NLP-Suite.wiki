@@ -1,5 +1,5 @@
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)  
-  [setup Mac/setup Windows folders](#Msetup-Macsetup-Windows-folders)  
+  [setup Mac/setup Windows folders](#Msetup-Mac/setup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
 - [Install NLP Suite](#Install-NLP-Suite)  
