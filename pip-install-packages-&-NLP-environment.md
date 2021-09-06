@@ -31,7 +31,7 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
     If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
 
-#### Useful conda commands
+### Useful conda commands
 
 Besides the *conda activate NLP* command, conda has several other commands you may find useful.
 
@@ -46,7 +46,7 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 
     pip is a package-management system written in Python used to install and manage software packages. 
 
-#### pip install  
+### pip install  
 
      To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type:
 
