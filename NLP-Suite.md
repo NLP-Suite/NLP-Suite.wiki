@@ -28,7 +28,7 @@ The extracted content should be like this.
 
 #### Mac/Windows executable files  
 
-Now, you need to run a handful of **executable files** to setup the NLP Suite. Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.  
+Now, you need to run a handful of **executable files** to setup the NLP Suite. Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
 - **Mac** You execute a .command file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
 - **Windows** You execute a .bat file by *double clicking* on it.
 
