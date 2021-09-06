@@ -16,36 +16,32 @@
 ### Unzip the downloaded file  
 
  Once you download the zipped NLP Suite file, unzip it. 
-1. The folder should be called NLP-Suite. 
-2. You can place the NLP-Suite folder anywhere you want on your laptop (e.g., C:\Program Files (x86) or Desktop).
+1. The folder should be called **NLP-Suite**. 
+2. You can place the NLP-Suite folder **anywhere you want on your laptop** (e.g., C:\Program Files (x86) or Desktop).
 
 The extracted content should be like this.
 
-- Mac
-
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image008.png?raw=true)
-
-- Windows
-
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
-
 
 ---
 
-### Run STEP1-install_anaconda.bat  
+**Executable files, i.e., files that can run in command prompt/terminal, have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.
 
-Enter the setup_Windows folder. Double click on "STEP1-install_anaconda.bat" to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
+### Run STEP1-install_anaconda  
+
+Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. Double click on *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
+*STEP1-install_anaconda.bat* (Windows) to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
   **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
 
 ---
 
-### Run STEP2-install_components.ps1  
+### Run STEP2-install_components   
 
-Run "STEP2-install_components.ps1" through right-click -> run using Powershell 
+Depending upon your machine, Mac or Windows, double click on *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
-  STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.
+  **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
       
-  **The Python package wordcloud requires the freeware computer language C++ installed on your machine. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
+  **The Python packages SENNA and wordcloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Wondows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
 
