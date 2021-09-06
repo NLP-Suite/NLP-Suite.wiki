@@ -40,8 +40,11 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 - *conda list*  
   will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate).  
 - *conda env remove --name nlp*  
-  will delete an environment wrongly created or no longer necessary.  
-
+  will delete an environment wrongly created or no longer necessary. 
+- *conda create -n NLP -y*  
+  will re-create the NLP environment that you may have accidentally deleted. You will then need to run *conda activate NLP* then  
+- python -m pip install -r requirements.txt or python3 -m pip install -r requirements.txt  
+ 
 ### What is pip?  
 
     pip is a package-management system written in Python used to install and manage software packages. 
