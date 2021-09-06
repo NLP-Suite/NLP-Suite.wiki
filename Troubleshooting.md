@@ -1,7 +1,7 @@
 # Troubleshooting NLP Installation
 - [Verify Installation](#verify-installation): **MUST READ**
-  - [Verify Anaconda Installation](#Verify-Anaconda-Installation)
-  - [Verify Python Package Installation](#Verify-Python-Package-Installation)
+  - [Verify Anaconda Installation (STEP1)](#Verify-Anaconda-Installation-(STEP1))
+  - [Verify Python Package Installation (STEP12)](#Verify-Python-Package-Installation-(STEP2))
   - [Verify NLP Startup](#Verify-NLP-Startup)
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
@@ -17,14 +17,14 @@
 
 Use these steps to see which Python script may have caused an error during your installation.
 
-#### Verify Anaconda Installation**  
+#### Verify Anaconda Installation (STEP1)**  
 
   - Open a command prompt/terminal and type `conda activate`
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
   - In the same command prompt/terminal, type `conda activate NLP` NLP must be in caps since the conda activate command is **case sensitive**. 
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
-#### **Verify Python Package Installation**  
+#### **Verify Python Package Installation (STEP2)**  
 
     STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
