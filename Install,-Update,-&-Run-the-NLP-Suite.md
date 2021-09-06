@@ -29,8 +29,6 @@ Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Win
   - **Windows**  
    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Windows_setup_folder.png?raw=true)  
 
----
-
 ### Mac/Windows executable files  
 
 Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
