@@ -1,8 +1,6 @@
 Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
 
-**What are *pip install* and *environment*?**
-
-- **pip** is a package-management system written in Python used to install and manage software packages.
+**What are *environment* and *pip install*?**
 
 - A **conda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
 
@@ -28,3 +26,6 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 - Remove environment shortcut
 
   If you wish to remove the alias that the add_shortcut.bat script has created, run the *remove_shortcut.bat* by double-clicking it. 
+
+- **pip** is a package-management system written in Python used to install and manage software packages.
+
