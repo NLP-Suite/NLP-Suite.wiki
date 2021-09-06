@@ -16,14 +16,19 @@
 ### Unzip the downloaded file  
 
  Once you download the zipped NLP Suite file, unzip it. 
-1. The folder should be called NLP-Suite followed by the version number. 
+1. The folder should be called NLP-Suite. 
 2. You can place the NLP-Suite folder anywhere you want on your laptop (e.g., C:\Program Files (x86) or Desktop).
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image001.png?raw=true)
+The extracted content should be like this on Mac and Windows.
 
-The extracted content should be like this:
+- Mac
+
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image008.png?raw=true)
+
+- Windows
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
+
 
 ---
 
