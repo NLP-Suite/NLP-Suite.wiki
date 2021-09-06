@@ -9,6 +9,7 @@
   - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
   - [zsh vs bash](#zsh-vs-bash)
+  - [Developer cannot be verified warning](#Developer-cannot-be-verified-warning)
 - [Troubleshooting Windows](#troubleshooting-windows)
   - [Microsoft C++ Required](#Microsoft-C)
 
@@ -75,10 +76,13 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 #### zsh vs bash
 
-- Ensure you are running ZSH([What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell))
-  - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`
-![mac](https://i.imgur.com/PCyT9Af.png)
-- Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:
+  Ensure you are running ZSH([What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell))
+  - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`  
+
+#### Developer cannot be verified warning  
+
+  ![mac](https://i.imgur.com/PCyT9Af.png)
+  Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix:
 ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
 
 ---
