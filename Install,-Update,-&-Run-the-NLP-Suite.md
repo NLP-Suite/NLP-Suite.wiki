@@ -23,6 +23,13 @@ The extracted content should be like this.
 
 #### setup Mac/setup Windows folders  
 
+Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this.  
+  - Mac  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mac_setup_folder.png?raw=true)  
+
+  - Windows
+   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Windows_setup_folder.png?raw=true)  
+
 ---
 
 #### Mac/Windows executable files  
