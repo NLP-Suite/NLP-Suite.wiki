@@ -1,7 +1,7 @@
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)
-- [Install NLP Suite](#Install-NLP-Suite)  
  [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
+- [Install NLP Suite](#Install-NLP-Suite)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
@@ -19,14 +19,6 @@ The extracted content should be like this.
 
 ---
 
-## Install NLP Suite    
-
-- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
-- [Run STEP2-install_components](#Run-STEP2-install_components)
-  - [Verify installation](#Verify-installation)
-
----
-
 #### Mac/Windows executable files  
 
 Now, you need to run a handful of **executable files** to setup the NLP Suite. Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
@@ -36,6 +28,16 @@ Now, you need to run a handful of **executable files** to setup the NLP Suite. E
 Mac and Windows will also run their executable files differently.  
 - **Mac** You execute a .command file by *right-clicking* on it, selecting *open*, and clicking *install* if prompted.  
 - **Windows** You execute a .bat file by *double clicking* on it.
+
+---
+
+## Install NLP Suite    
+
+- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
+- [Run STEP2-install_components](#Run-STEP2-install_components)
+  - [Verify installation](#Verify-installation)
+
+---
 
 ### Run STEP1-install_anaconda  
 
