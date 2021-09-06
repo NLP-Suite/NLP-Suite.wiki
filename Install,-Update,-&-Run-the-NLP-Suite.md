@@ -21,23 +21,21 @@ The extracted content should be like this.
 
 ---
 
-#### setup Mac/setup Windows folders  
+### setup Mac/setup Windows folders  
 
-Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this.  
-  - Mac  
+Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this, with a handful of **executable files** that you will need to run to setup the NLP Suite.  
+  - **Mac**  
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mac_setup_folder.png?raw=true)  
-  - Windows  
+  - **Windows**  
    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Windows_setup_folder.png?raw=true)  
-
-The two folders contains a handful of **executable files** that you will need to run to setup the NLP Suite. 
 
 ---
 
-#### Mac/Windows executable files  
+### Mac/Windows executable files  
 
 Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
 
-#### Run executable files
+### Run executable files
 
 Mac and Windows will also run their executable files differently.  
 - **Mac** You execute a .command file by *right-clicking* on it, selecting *open*, and clicking *install* if prompted.  
@@ -77,7 +75,7 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 ---
 
-### Verify installation  
+#### Verify installation  
 
 The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
 
