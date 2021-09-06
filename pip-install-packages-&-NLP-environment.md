@@ -8,7 +8,7 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
   **Two ways to be in the right NLP environment.**  
 
-  - conda activate
+  - **conda activate**
 
     Open terminal/command prompt and type 
 
@@ -16,11 +16,11 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
     and return. **conda environments are case sensitive. Make sure NLP is in caps.**
 
-  - add environment shortcut
+  - **add environment shortcut**
 
     Enter the setup_Windows folder. Run the *add_shortcut.bat* by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
-  - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
-  - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
+    - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
+    - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
   - Remove environment shortcut
 
@@ -28,5 +28,5 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 - **pip** is a package-management system written in Python used to install and manage software packages.
 
-**Only after being in the proper NLP environment you should use the *pip install* command to avoid an error when using these packages within the NLP Suite.**  
+  **Only after being in the proper NLP environment you should use the *pip install* command to avoid an error when using these packages within the NLP Suite.**  
 
