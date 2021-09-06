@@ -1,7 +1,6 @@
 [What is an environment?](#What-is-an-environment)  
 [What is pip?](#What-is-pip)  
 
-
 Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
 
 ### What is an environment?  
@@ -32,7 +31,7 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 ### What is pip?  
 
-**pip** is a package-management system written in Python used to install and manage software packages. To install a new package:  
+  **pip** is a package-management system written in Python used to install and manage software packages. To install a new package:  
 
   **To install a new package for the NLP Suite make sure you are in the proper NLP environment first, by either methods illustrated above to avoid installing the package in the wrong environment.** Then, in command prompt/terminal, type:
 
