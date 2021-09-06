@@ -1,4 +1,5 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
+-- [Mac/Windows executable files](#MacWindows-executable-files)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
@@ -24,6 +25,8 @@ The extracted content should be like this.
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
 
 ---
+
+#### Mac/Windows executable files  
 
 Now, you need to run a handful of **executable files** to setup the NLP Suite. Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.  
 - **Mac** You execute a .command file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
