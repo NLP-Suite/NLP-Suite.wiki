@@ -1,7 +1,8 @@
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)  
  [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
-- [Install NLP Suite](#Install-NLP-Suite)  
+- [Install NLP Suite](#Install-NLP-Suite)
+-- [Verify installation](#Verify-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
