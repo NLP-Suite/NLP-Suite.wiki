@@ -41,12 +41,12 @@ Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Win
 
 Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
+
   **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
       
   **The Python packages SENNA and wordcloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Wondows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
-
 Step2 will also create the NLP Suite icon on desktop for easy running of the NLP Suite.  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
@@ -61,7 +61,7 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ## Update NLP Suite    
 
-### Run setup_auto_update.bat/update  
+### Run setup_auto_update/update  
 
 The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the *setup_auto_update.command* (Mac) or update.command* (Mac) or *setup_auto_update.bat* (Windows) or update.bat* (Windows). The two commands are **mutually exclusive**. Run one or the other.  
 
@@ -82,7 +82,7 @@ There are wo ways of running the NLP Suite. You can do one or the other to get t
 
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
 
-  - Enter the setup_Windows folder. Double click on the **run.bat** file.
+  - Enter the setup_Windows folder and run *run.bat*.
 
 - **Mac**  
-  Run the **run.command** file.
+  Enter the setup_Mac folder and run *run.command*.
