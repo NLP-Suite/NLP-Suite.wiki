@@ -25,9 +25,9 @@ The extracted content should be like this.
 
 ---
 
-**Executable files**, i.e., files that can run in command prompt/terminal, have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.  
-- Mac .command You execute this file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
-- Windows .bat You execute this file by *double clicking* on it.
+Now, you need to run a handful of **executable files**, i.e., files that can run in command prompt/terminal. These files have different extensions in Mac and Windows: **.command** for the first, **.bat** for the second.  
+- Mac You execute a .command file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
+- Windows You execute a .bat file by *double clicking* on it.
 
 ### Run STEP1-install_anaconda  
 
