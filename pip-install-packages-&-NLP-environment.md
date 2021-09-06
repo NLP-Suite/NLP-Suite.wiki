@@ -42,7 +42,7 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 - *conda env remove --name nlp*  
   will delete an environment wrongly created or no longer necessary. 
 - *conda create -n NLP -y*  
-  will re-create the NLP environment that you may have accidentally deleted. You will then need to run *conda activate NLP* and CD to the NLP folder then *- python -m pip install -r requirements.txt* or *python3 -m pip install -r requirements.txt* to be back to where you were before deleting the NLP environment.  
+  will re-create the NLP environment that you may have accidentally deleted. You will then need to run *conda activate NLP* and CD to the NLP folder then *pip install -r requirements.txt* to reinstall all packages and be back to where you were before deleting the NLP environment.  
  
 ### What is pip?  
 
