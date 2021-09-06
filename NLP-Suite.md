@@ -1,5 +1,5 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
--- [Mac/Windows executable files](#MacWindows-executable-files)  
+ [Mac/Windows executable files](#MacWindows-executable-files)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
