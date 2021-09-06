@@ -82,7 +82,7 @@ Please review the [Verify Installation](#verify-installation) section to better 
 
 #### Developer cannot be verified warning  
 
-  Visit ["The App Is From an Unidentified Developer"](https://support.apple.com/en-us/HT202491) to fix the problem:  
+  Visit [The App Is From an Unidentified Developer](https://support.apple.com/en-us/HT202491) to fix the problem:  
 
   ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
 
