@@ -1,6 +1,6 @@
 - [Install NLP Suite](#Install-NLP-Suite)  
  [Mac/Windows executable files](#MacWindows-executable-files)  
- [Run executable files](#Run-executable-files)  
+ [Run executable files](#Run-executable-files)  select
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
@@ -34,7 +34,7 @@ Now, you need to run a handful of **executable files** to setup the NLP Suite. E
 #### Run executable files
 
 Mac and Windows will also run their executable files differently.  
-- **Mac** You execute a .command file by *right-clicking* on it, select *open* and clicking *install* if prompted.  
+- **Mac** You execute a .command file by *right-clicking* on it, selecting *open*, and clicking *install* if prompted.  
 - **Windows** You execute a .bat file by *double clicking* on it.
 
 ### Run STEP1-install_anaconda  
