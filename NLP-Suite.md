@@ -9,8 +9,8 @@
 ## Install NLP Suite    
 
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)
-- [Run STEP1-install_anaconda.bat](#Run-STEP1-install_anacondabat)
-- [Run STEP2-install_components.ps1](#Run-STEP2-install_componentsps1)
+- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
+- [Run STEP2-install_components](#Run-STEP2-install_components)
   - [Verify installation](#Verify-installation)
 
 ---
