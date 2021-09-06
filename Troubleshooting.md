@@ -3,8 +3,8 @@
 - [Verify Installation](#verify-installation): **MUST READ**
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
-    - [Missing Python Module or Package](#missing-python-module-or-package)
-    - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
+  - [Missing Python Module or Package](#missing-python-module-or-package)
+  - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)
 - [Troubleshooting Windows](#troubleshooting-windows)
   - [Microsoft C++ Required](#Microsoft-C)
