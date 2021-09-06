@@ -29,6 +29,12 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 #### Useful conda commands
 
+Besides the *conda activate NLP* command, conda has several other commands you may find useful.
+
+*conda info --envs* will give you a list of the environments on your machine; you will see at least two environments, **base** and **NLP**. 
+*conda list* will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate)
+*conda env remove --name nlp* to delete an environment wrongly created
+
   - **Remove environment shortcut**
 
     If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
@@ -39,6 +45,6 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 #### pip install  
 
-     To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment. Once in the proper environment, in command prompt/terminal, type:
+     To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type:
 
      **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the Python package you wish to install.
