@@ -27,6 +27,10 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
     - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
     - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
+  - **Remove environment shortcut**
+
+    If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
+
 #### Useful conda commands
 
 Besides the *conda activate NLP* command, conda has several other commands you may find useful.
@@ -37,10 +41,6 @@ Besides the *conda activate NLP* command, conda has several other commands you m
   will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate).  
 - *conda env remove --name nlp*  
   will delete an environment wrongly created or no longer necessary.  
-
-  - **Remove environment shortcut**
-
-    If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
 
 ### What is pip?  
 
