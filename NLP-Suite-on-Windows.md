@@ -19,7 +19,7 @@
 1. The folder should be called NLP-Suite. 
 2. You can place the NLP-Suite folder anywhere you want on your laptop (e.g., C:\Program Files (x86) or Desktop).
 
-The extracted content should be like this on Mac and Windows.
+The extracted content should be like this.
 
 - Mac
 
