@@ -26,8 +26,8 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
     If you wish to remove the alias that the add_shortcut.bat script has created, run the *remove_shortcut.bat* by double-clicking it. 
 
-- **pip** is a package-management system written in Python used to install and manage software packages. To install a new package:
-    - **Make sure you are in the proper NLP environment first, by either methods illustrated above to avoid installing the package in the wrong environment.** Then:
+- **pip** is a package-management system written in Python used to install and manage software packages. To install a new package:  
 
-   **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the package that prompted the error. 
+  **To install a new package for the NLP Suite make sure you are in the proper NLP environment first, by either methods illustrated above to avoid installing the package in the wrong environment.** Then:
 
+   **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the Python package. 
