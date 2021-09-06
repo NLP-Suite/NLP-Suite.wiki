@@ -31,9 +31,12 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 Besides the *conda activate NLP* command, conda has several other commands you may find useful.
 
-*conda info --envs* will give you a list of the environments on your machine; you will see at least two environments, **base** and **NLP**. 
-*conda list* will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate).  
-*conda env remove --name nlp* to delete an environment wrongly created.  
+*conda info --envs*  
+  will give you a list of the environments on your machine; you will see at least two environments, **base** and **NLP**. 
+*conda list*  
+  will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate).  
+*conda env remove --name nlp*  
+  will delete an environment wrongly created or no longer necessary.  
 
   - **Remove environment shortcut**
 
