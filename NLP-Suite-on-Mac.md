@@ -7,8 +7,8 @@
 ## Install NLP Suite
 
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)
-- [Run STEP1-install_anaconda.bat](#Run-STEP1-install_anacondabat)
-- [Run STEP2-install_components.ps1](#Run-STEP2-install_componentsps1)
+- [Run STEP1-install_anaconda.command](#Run-STEP1-install_anacondacommand)
+- [Run STEP2-install_components.command](#Run-STEP2-install_componentscommand)
   - [Verify installation](#Verify-installation)
 
 ---
@@ -25,13 +25,13 @@
   
 ---
 
-### Run STEP1-install_anaconda.bat  
+### Run STEP1-install_anaconda.command  
 
 Enter the setup_Mac folder. Run "STEP1-install_anaconda" by right-clicking on it and select "open." Click "install" if prompted.
 
 ---
 
-### Run STEP2-install_components.ps1  
+### Run STEP2-install_components.command  
  
 Run "STEP2-install_components" by right-clicking on it and select "open."
 
