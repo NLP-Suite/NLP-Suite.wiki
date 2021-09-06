@@ -1,3 +1,4 @@
+- [Unzip the downloaded file](#Unzip-the-downloaded-file)
 - [Install NLP Suite](#Install-NLP-Suite)  
  [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
@@ -6,16 +7,7 @@
 
 ---
 
-## Install NLP Suite    
-
-- [Unzip the downloaded file](#Unzip-the-downloaded-file)
-- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
-- [Run STEP2-install_components](#Run-STEP2-install_components)
-  - [Verify installation](#Verify-installation)
-
----
-
-### Unzip the downloaded file  
+## Unzip the downloaded file  
 
  Once you download the zipped NLP Suite file, unzip it. 
 1. The folder should be called **NLP-Suite**. 
@@ -24,6 +16,14 @@
 The extracted content should be like this.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
+
+---
+
+## Install NLP Suite    
+
+- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
+- [Run STEP2-install_components](#Run-STEP2-install_components)
+  - [Verify installation](#Verify-installation)
 
 ---
 
