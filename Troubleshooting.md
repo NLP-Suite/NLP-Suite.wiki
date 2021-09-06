@@ -72,8 +72,6 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ### Troubleshooting Mac
 
-Please review the [Verify Installation](#verify-installation) section to better diagnose which steps may be prompting an error. Some common solutions that have fixed other extraneous errors:
-
 #### zsh vs bash
 
   Ensure you are running ZSH [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
