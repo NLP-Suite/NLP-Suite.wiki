@@ -32,11 +32,11 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 ### What is pip?  
 
-      **pip** is a package-management system written in Python used to install and manage software packages. 
+    **pip** is a package-management system written in Python used to install and manage software packages. 
 
 #### pip install  
 
-   **To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment.**  
+     **To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment.**  
 
 Then, in command prompt/terminal, type:
 
