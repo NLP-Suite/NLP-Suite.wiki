@@ -3,7 +3,6 @@
   - [Verify Anaconda Installation](#Verify-Anaconda-Installation)
   - [Verify Python Package Installation](#Verify-Python-Package-Installation)
   - [Verify NLP Startup](#Verify-NLP-Startup)
-  - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
   - [Missing Python Module or Package](#missing-python-module-or-package)
