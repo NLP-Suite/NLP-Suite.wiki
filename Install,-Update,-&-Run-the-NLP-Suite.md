@@ -21,7 +21,7 @@ The extracted content should be like this.
 
 ---
 
-   [setup Mac/setup Windows folders](#Msetup-Macsetup-Windows-folders)  
+#### setup Mac/setup Windows folders  
 
 ---
 
