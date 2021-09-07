@@ -37,7 +37,7 @@ What are executable files? Executable files are files that can run in command pr
 
 ### Run executable files
 
-And how do you run executable files? Mac and Windows run their executable files (.bat and .command) differently.  
+How do you run executable files? Mac and Windows run their executable files (.bat and .command) differently.  
 - **Mac** You execute a .command file by *right-clicking* on it, selecting *open*, and clicking *install* if prompted.  
 - **Windows** You execute a .bat file by *double clicking* on it.
 
