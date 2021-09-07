@@ -58,6 +58,7 @@ How do you run executable files? Mac and Windows run their executable files (.ba
   - [Verify installation](#Verify-installation)
 
 ---
+## Troubleshooting  
 
 Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
   
