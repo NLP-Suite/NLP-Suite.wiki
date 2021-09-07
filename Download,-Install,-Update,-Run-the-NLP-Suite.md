@@ -10,6 +10,10 @@
 
 ---
 
+## Download the NLP Suite
+
+---
+
 ## Unzip the downloaded NLP-Suite file  
 
  Once you download the zipped NLP Suite file, unzip it. 
