@@ -1,3 +1,5 @@
+This page contains information on how to INSTALL the NLP Suite, on how to constantly keep your local package constantly up-to-date with the latest release on GitHub (UPDATE), and RUN the NLP Suite.
+
 - [Unzip the downloaded file](#Unzip-the-downloaded-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
