@@ -98,7 +98,7 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 ## Run NLP Suite    
 
-There are three ways of running the NLP Suite. You can do one or the other to get the same result.  
+There are two ways of running the NLP Suite. You can do one or the other to get the same result.  
 - **Windows**  
   - double click the **NLP_Suite** icon created by the Windows STEP2-install_components.ps1 installation script on your desktop.
 
@@ -106,10 +106,10 @@ There are three ways of running the NLP Suite. You can do one or the other to ge
 
   - Enter the setup_Windows folder and run *run.bat*.  
 
-  - in command prompt/terminal  
-    You can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
-
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/run_GUIscript_interminal.png?raw=true)  
-
 - **Mac**  
   Enter the setup_Mac folder and run *run.command*.
+
+- Mac & Windows
+  In both Mac and Windows you can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
+
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/run_GUIscript_interminal.png?raw=true)  
