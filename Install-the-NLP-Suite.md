@@ -33,7 +33,7 @@ Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Win
 
 ### Mac/Windows executable files  
 
-Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for Mac, **.bat** for Windows.  
+Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for *Mac*, **.bat** for *Windows*.  
 
 ### Run executable files
 
