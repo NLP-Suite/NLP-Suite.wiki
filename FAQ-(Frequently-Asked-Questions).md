@@ -2,7 +2,7 @@
 **PAGE UNDER CONSTRUCTION**
 
 - **Can I join the team** working on the NLP Suite?  
-  **Yes, by all means.** Visit [The Team](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
+  **Yes, by all means.** Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
 - **How can I install the NLP Suite**?  
   Please, visit the [**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite) page for more information.  
