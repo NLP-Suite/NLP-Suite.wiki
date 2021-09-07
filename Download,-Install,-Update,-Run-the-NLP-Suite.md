@@ -1,3 +1,5 @@
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)
+
  - [Download the NLP Suite](#Download-the-NLP-Suite)  
 - [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
