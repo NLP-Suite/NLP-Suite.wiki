@@ -102,7 +102,7 @@ There are wo ways of running the NLP Suite. You can do one or the other to get t
 - **Windows**  
   - double click the **NLP_Suite** icon created by the Windows STEP2-install_components.ps1 installation script on your desktop.
 
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
 
   - Enter the setup_Windows folder and run *run.bat*.
 
