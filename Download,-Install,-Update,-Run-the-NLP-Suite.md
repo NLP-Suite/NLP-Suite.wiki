@@ -11,8 +11,8 @@
 ---
 
 ## Download the NLP Suite  
-
-  Click [here](https://github.com/NLP-Suite/NLP-Suite/releases) to **download the latest release** of the NLP Suite.  
+  Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to download the complete current release of the NLP Suite package.  
+  Click [here](https://github.com/NLP-Suite/NLP-Suite/releases) to view the **download the latest release** page.  
   Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Release-History) to view the NLP Suite **release history**.  
 
 ---
