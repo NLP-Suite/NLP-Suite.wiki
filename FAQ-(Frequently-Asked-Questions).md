@@ -6,7 +6,8 @@
 
 - **How can I install the NLP Suite**?  
   Please, visit the 
-- **I am having problems with installing the NLP Suite**
+
+- **I am having problems with installing the NLP Suite**  
   Please, visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page.  
 
 - Does the NLP Suite work with Russian, Chinese, French ... or any **languages other than English**?  
