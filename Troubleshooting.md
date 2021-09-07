@@ -1,4 +1,6 @@
-# Troubleshooting NLP Installation
+# NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+
+## Troubleshooting NLP Installation
 - [Verify Installation](#verify-installation): **MUST READ**
   - [Verify Anaconda Installation (STEP1)](#Verify-Anaconda-Installation-STEP1)
   - [Verify Python Package Installation (STEP2)](#Verify-Python-Package-Installation-STEP2)
@@ -15,22 +17,22 @@
 
 ---
 
-### Verify Installation
+## Verify Installation
 
 Use these steps to see which Python script may have caused an error during your installation.
 
-#### Verify Anaconda Installation (STEP1)**  
+### Verify Anaconda Installation (STEP1)**  
 
   - Open a command prompt/terminal and type `conda activate`
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and verify for any errors
   - In the same command prompt/terminal, type `conda activate NLP` NLP must be in caps since the conda activate command is **case sensitive**. 
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
-#### **Verify Python Package Installation (STEP2)**  
+### **Verify Python Package Installation (STEP2)**  
 
     STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
-#### **Verify NLP Startup**  
+### **Verify NLP Startup**  
 
    Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
 
@@ -39,9 +41,9 @@ Use these steps to see which Python script may have caused an error during your 
 
 ---
 
-### Common Errors
+## Common Errors
 
-#### Corrupt or Rushed Installation
+### Corrupt or Rushed Installation
 
 When installing, there are various software programs that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
 
@@ -51,7 +53,7 @@ When installing, there are various software programs that are being downloaded i
 
 ---
 
-#### Anaconda Directory Already Exists
+### Anaconda Directory Already Exists
 
 While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH>`:
 1. Visit that path by opening a terminal and paste `open <PATH>`
@@ -62,7 +64,7 @@ Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
 
 ---
 
-#### Missing Python Module or Package
+### Missing Python Module or Package
 
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. To fix this problem open your terminal/command prompt and type the following (each line followed by a RETURN):  
 
@@ -70,15 +72,15 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ---
 
-### Troubleshooting Mac
+## Troubleshooting Mac
 
-#### zsh vs bash
+### zsh vs bash
 
   Ensure you are running ZSH [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`  
   ![mac](https://i.imgur.com/PCyT9Af.png)
 
-#### Developer cannot be verified warning  
+### Developer cannot be verified warning  
 
   Visit [The App Is From an Unidentified Developer](https://support.apple.com/en-us/HT202491) to fix the problem:  
 
@@ -86,8 +88,8 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ---
 
-### Troubleshooting Windows
+## Troubleshooting Windows
 
-#### Microsoft C++  
+### Microsoft C++  
 
 Some of the Python packages (e.g. SENNA or wordclouds) require Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the wiki section [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation#Microsoft-C) under **Installing External Software**.
