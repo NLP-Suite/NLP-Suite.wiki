@@ -12,6 +12,7 @@
 
 ## Download the NLP Suite
 
+  Click [here](https://github.com/NLP-Suite/NLP-Suite/releases/tag/1.5.5) to download the latest release of the NLP Suite.
 ---
 
 ## Unzip the downloaded NLP-Suite file  
