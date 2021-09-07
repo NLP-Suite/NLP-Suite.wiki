@@ -7,27 +7,27 @@ Occasionally, you may be required by the NLP Suite to install a Python package. 
 
 ## What is an environment?  
 
-- A **conda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
+A **conda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
 
-  **Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.**  
+**Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.**  
 
-  **Two ways to be in the right NLP environment.**  
+**Two ways to be in the right NLP environment.**  
 
-  - **conda activate**
+- **conda activate**
 
-    Open terminal/command prompt and type 
+  Open terminal/command prompt and type 
 
-    conda activate NLP 
+  conda activate NLP 
 
-    and return. **conda environments are case sensitive. Make sure NLP is in caps.**
+  and return. **conda environments are case sensitive. Make sure NLP is in caps.**
 
-  - **add environment shortcut**
+- **add environment shortcut**
 
-    Enter the set up_Mac or setup_Windows folder. Run the *add_shortcut.command* (Mac) or *add_shortcut.bat* (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
-    - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
-    - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
+  Enter the set up_Mac or setup_Windows folder. Run the *add_shortcut.command* (Mac) or *add_shortcut.bat* (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type nlp to automatically: 
+  - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
+  - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
-  - **Remove environment shortcut**
+- **Remove environment shortcut**
 
     If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
 
