@@ -4,7 +4,7 @@ In an age of BIG DATA, the purpose of the NLP Suite is rather to provide humanis
 
 Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.**
 
-The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**: Matthew Chau, Jian Chen, Wei Dai, Wenqin Dong, Yilin Dong, Yuhang Feng, Jack Hester, Ziyang Hu, Hang Jiang, Josh Karol, Brett Landau, Rafael Piloto, Ishan Saran, Gabriel Wang, Yi Wang, Angel Xie, Catherine Xie, Doris Zhou.
+The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
 # NLP Suite Architecture
 
