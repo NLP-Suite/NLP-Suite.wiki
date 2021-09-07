@@ -46,7 +46,7 @@ ALL SCRIPTS SUFFIXED BY `main` CAN BE RUN INDIPENDENTLY OF THE `NLP_menu_main.py
 
 When you fire up the `NLP_welcome_main.py` script you will see the following window with the rolling banner Go from texts to visuals at the simple click of a button! and rotating images of what the NLP Suite produces in output.
 
-![NLP Suite Welcome Page](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/nlp-welcome.png)
+![NLP Suite Welcome Page](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/lib/nlp-welcome.png)
 
 ## NLP Suite Menu Window
 
