@@ -1,5 +1,4 @@
-- [**Download the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install%2C-Update%2C-Run-the-NLP-Suite)  
-- [**Install, Update, Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install%2C-Update%2C-Run-the-NLP-Suite)  
+- [**Download, Install, Update, Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Download%2C-Install%2C-Update%2C-Run-the-NLP-Suite)  
   This page contains information on how to **INSTALL** the NLP Suite, on how to keep your local package constantly up-to-date with the latest release on GitHub (**UPDATE**), and on how **RUN** the NLP Suite. Read these pages carefully and follow the instructions; it will save you a lot of grief later.  
   Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you have run into errors with the installation.  
   Visit the [**NLP Suite Architecture**](https://github.com/NLP-Suite/NLP-Suite/wiki/about#NLP-Suite-Architecture) page for information on the NLP Suite design.  
