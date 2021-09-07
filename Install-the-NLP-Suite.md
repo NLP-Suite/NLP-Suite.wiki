@@ -5,8 +5,8 @@
 - [**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)  
 
   The NLP Suite relies on a number of external software to do specialized things, from JAVA JDK to Stanford CoreNLP, SENNA, MALLET, WordNet, Gephi, Google Earth Pro. You will need to install these **free** software packages. JAVA JDK and Stanford CoreNLP are a must; the others, you can download as needed.
-- Troubleshooting
-[**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)  
+- [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)  
+  You have run into errors with the installation. Visit the Troubleshooting page for common problems and solutions.
 
 [**pip install packages & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-packages-&-NLP-environment)  
 
