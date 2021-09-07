@@ -5,7 +5,7 @@
   **No**. Unfortunately, for now, the main algorithms upon which the NLP Suite relies (e.g., Stanford Core NLP, DBpedia) are currently setup in the NLP Suite for the English language only.  
 
 - I have **one million tweets** that I would like to analyze using NLP tools. Would the NLP Suite allow me to do that?  
-  Ehm... If you are running this on a laptop this may take a long time to run. The NLP Suite algorithms were **not designed with time efficiency in mind**, but for **easiness of use by a "fourth grader"** working with her/his laptop on a corpus of a few hundred maybe a few thousand documents.  
+  Ehm... If you are running this on a laptop this may take a long time to run. **The NLP Suite algorithms were not designed with time efficiency in mind, but for easiness of use by a "fourth grader"** working with her/his laptop on a corpus of a few hundred maybe a few thousand documents.  
 
 - **How easy is to learn the NLP Suite**? I am a literary critic working on a some one hundred literary texts. I fear that it may take me longer to learn the NLP Suite than to analyze all my texts by hand.  
   Fair question. **The most difficult part of the NLP Suite is the installation.** There are a lot of moving parts involved (the NLP Suite but also Anaconda, Python, Java, Google Earth Pro, and more ...). Once that's done, the NLP Suite was designed for a fourth grader. From what you say, you have more schooling than that... **running the NLP Suite should be a breeze.**  
