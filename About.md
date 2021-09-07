@@ -3,7 +3,7 @@
   [_main files](#_main-files)  
   [_util files](#_util-files)  
   [Filename suffixes and prefixes](#Filename-suffixes-and-prefixes)  
-[NLP Suite Future Releases](#NLP-Suite-Future-Releases)  
+  [The look of the NLP Suite](#The-look-of-the-NLP-Suite)
 
 # Mission Statement & Target Audience
 
@@ -14,6 +14,14 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
 # NLP Suite Architecture
+
+**The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
+
+  1. Over 100 Python 3 files with several hundred functions, 
+  2. 10 Java files, 
+  3. Over 100 TIPS (help) files.
+
+The TIPS complement, with far more extensive explanations, the online HELP, ReadMe, and reminder messages available for each script.
 
 The Python scripts in the NLP Suite have filenames that clearly identify the Suite architecture.
 Filename suffixes designate three different types of files: main, and util.
@@ -32,15 +40,7 @@ Filename prefixes cluster together scripts used for the same purpose. Thus, anno
 
 ALL SCRIPTS SUFFIXED BY `main` CAN BE RUN INDIPENDENTLY OF THE `NLP_menu_main.py`. Thus, on command line you can type, for instance, `python3 annotator_main.py` and it will spawn the annotator GUI independently of `NLP_menu_main.py`.
 
-## NLP Suite Future Releases
-
-**The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
-
-1. Over 100 Python 3 files with several hundred functions, 
-2. 10 Java files, 
-3. Over 100 TIPS (help) files.
-
-The TIPS complement, with far more extensive explanations, the online HELP, ReadMe, and reminder messages available for each script.
+## The look of the NLP Suite
 
 # Welcome to the NLP Suite Window
 
