@@ -1,4 +1,4 @@
-- [Mission Statement & Target Audience](#Mission-Statement-&-Target-Audience)  
+- [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
 - [NLP Suite Architecture](#NLP-Suite-Architecture)  
   [_main files](#_main-files)  
   [_util files](#_util-files)  
