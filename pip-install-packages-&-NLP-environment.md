@@ -27,9 +27,9 @@ A **conda environment** is a directory that contains a specific collection of in
   - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
-    *Remove environment shortcut*
+  *Remove environment shortcut*
 
-    If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
+  If you wish to remove the alias that the add_shortcut.command (Mac) or add_shortcut.bat (Windows) script has created, run the *remove_shortcut.command* (Mac) or *remove_shortcut.bat* (Windows) by double-clicking it. 
 
 ### Useful conda commands
 
