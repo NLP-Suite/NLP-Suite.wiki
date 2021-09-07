@@ -1,7 +1,7 @@
 - [What is an environment?](#What-is-an-environment)  
   [Useful conda commands](#Useful-conda-commands)  
 - [What is pip?](#What-is-pip)  
--  [Useful pip commands](#Useful-pip-commands)  
+  [Useful pip commands](#Useful-pip-commands)  
 
 Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
 
@@ -53,8 +53,14 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 - pip install
   To install a new package in the NLP Suite using pip, you first need to make sure you are in the proper NLP environment, by either methods illustrated above to avoid installing the package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type:
 
-  **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the Python package you wish to install.
+  **pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME>** - where <PACKAGE_NAME> is the name of the Python package you wish to install.  
 
-- pip install package version
+  e.g., pip install  
 
-- pip uninstall
+- pip install package version  
+
+  e.g., pip install pandas~=1.2.1  
+
+- pip uninstall  
+
+  e.g., pip uninstall pandas
