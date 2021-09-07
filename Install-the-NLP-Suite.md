@@ -1,5 +1,6 @@
 ---
 ---
+The NLP Suite relies on a number of external software to do specialized things. You will need to install these **free** software packages. 
 [**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)  
 ---
 ---
