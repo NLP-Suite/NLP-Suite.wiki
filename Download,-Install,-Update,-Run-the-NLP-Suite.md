@@ -1,6 +1,4 @@
-
-## Install, Update, Run the NLP Suite  
-
+ - [Download the NLP Suite](#Download-the-NLP-Suite)  
 - [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
