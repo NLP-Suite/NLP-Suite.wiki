@@ -1,5 +1,5 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
-- [License](#License]  
+- [License](#License)  
 - [How to Cite](#How-to-Cite)  
 
 ## Mission Statement & Target Audience
