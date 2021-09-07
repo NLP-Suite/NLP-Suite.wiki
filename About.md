@@ -3,7 +3,7 @@
   [_main files](#_main-files)  
   [_util files](#_util-files)  
   [Filename suffixes and prefixes](#Filename-suffixes-and-prefixes)  
-  [The look of the NLP Suite](#The-look-of-the-NLP-Suite)
+[The look of the NLP Suite](#The-look-of-the-NLP-Suite)
 
 # Mission Statement & Target Audience
 
