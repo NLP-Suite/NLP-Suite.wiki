@@ -1,4 +1,8 @@
+---
+---
 [**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)  
+---
+---
 [**pip install packages & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-packages-&-NLP-environment)  
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)  
 
