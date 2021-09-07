@@ -5,7 +5,7 @@
   [Filename suffixes and prefixes](#Filename-suffixes-and-prefixes)  
 [The look of the NLP Suite](#The-look-of-the-NLP-Suite)
 
-# Mission Statement & Target Audience
+## Mission Statement & Target Audience
 
 In an age of BIG DATA, the purpose of the NLP Suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
 
@@ -13,7 +13,7 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
-# NLP Suite Architecture
+## NLP Suite Architecture
 
 **The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
 
@@ -42,13 +42,13 @@ ALL SCRIPTS SUFFIXED BY `main` CAN BE RUN INDIPENDENTLY OF THE `NLP_menu_main.py
 
 ## The look of the NLP Suite
 
-# Welcome to the NLP Suite Window
+## Welcome to the NLP Suite Window
 
 When you fire up the `NLP_welcome_main.py` script you will see the following window with the rolling banner Go from texts to visuals at the simple click of a button! and rotating images of what the NLP Suite produces in output.
 
 ![NLP Suite Welcome Page](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/nlp-welcome.png)
 
-# NLP Suite Menu Window
+## NLP Suite Menu Window
 
 Upon entering the Suite, the menu window visualizes the range of options available to the user and for different tasks. The linguistic analysis tools are divided into 
 
