@@ -1,6 +1,9 @@
 
 **PAGE UNDER CONSTRUCTION**
 
+- **Can I join the team** working on the NLP Suite?  
+  **Yes, by all means." Visit the Team page for more information
+
 - Does the NLP Suite work with Russian, Chinese, French ... or any **languages other than English**?  
   **No**. Unfortunately, for now, the main algorithms upon which the NLP Suite relies (e.g., Stanford Core NLP, DBpedia) are currently setup in the NLP Suite for the English language only.  
 
