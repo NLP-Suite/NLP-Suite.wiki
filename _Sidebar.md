@@ -6,8 +6,6 @@
 
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)
 
-[**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)
-
 [**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)
 
 [**pip install packages & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-packages-&-NLP-environment)  
