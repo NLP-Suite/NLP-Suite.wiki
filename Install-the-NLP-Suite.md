@@ -1,6 +1,6 @@
 This page contains information on how to **INSTALL** the NLP Suite, on how to keep your local package constantly up-to-date with the latest release on GitHub (**UPDATE**), and on how **RUN** the NLP Suite. Read these pages carefully and follow the instructions; it will save you a lot of grief later.
 
-- [Unzip the downloaded file](#Unzip-the-downloaded-file)  
+- [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
@@ -11,7 +11,7 @@ This page contains information on how to **INSTALL** the NLP Suite, on how to ke
 
 ---
 
-## Unzip the downloaded file  
+## Unzip the downloaded NLP-Suite file  
 
  Once you download the zipped NLP Suite file, unzip it. 
 1. The folder should be called **NLP-Suite**. 
