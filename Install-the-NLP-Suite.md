@@ -1,3 +1,8 @@
+
+- Install, Update, Run the NLP Suite  
+- Install External Software  
+- Troubleshooting
+
 ---
 
 The NLP Suite relies on a number of external software to do specialized things, from JAVA JDK to Stanford CoreNLP, SENNA, MALLET, WordNet, Gephi, Google Earth Pro. You will need to install these **free** software packages. JAVA JDK and Stanford CoreNLP are a must; the others, you can download as needed.
