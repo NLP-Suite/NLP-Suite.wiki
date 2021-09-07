@@ -52,19 +52,19 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 
 pip commands, to work as expected, require that you are in the right NLP environment, by either methods illustrated above to avoid installing/uninstalling a package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type any of the following commands.
 
-- **pip install**  
+- *pip install*  
   to install a package in the selected environment  
 
   pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME> - where <PACKAGE_NAME> is the name of the Python package you wish to install.  
 
   e.g., pip install  
 
-- **pip install package version**  
+- *pip install package version*  
   to install a specific version of a package in the selected environment  
 
   e.g., pip install pandas~=1.2.1  
 
-- **pip uninstall**  
+- *pip uninstall*  
   to uninstall a package in the selected environment  
 
   e.g., pip uninstall pandas
