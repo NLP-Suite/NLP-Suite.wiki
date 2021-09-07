@@ -33,7 +33,7 @@ A **conda environment** is a directory that contains a specific collection of in
 
 ### Useful conda commands
 
-Besides the *conda activate NLP* command, conda has several other commands you may find useful.
+Besides the *conda activate NLP* command, conda has several other commands you may find useful. Open command prompt/terminal and type any of the following commands.  
 
 - *conda info --envs*  
   will give you a list of the environments on your machine; you will see at least two environments, **base** and **NLP**.  
