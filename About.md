@@ -1,3 +1,10 @@
+- Mission Statement & Target Audience  
+- NLP Suite Architecture  
+  _main files  
+  _util files  
+  Filename suffixes and prefixes  
+  NLP Suite Future Releases
+
 # Mission Statement & Target Audience
 
 In an age of BIG DATA, the purpose of the NLP Suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
