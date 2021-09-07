@@ -5,7 +5,7 @@
   **Yes, by all means.** Visit [The Team](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
 - **How can I install the NLP Suite**?  
-  Please, visit the 
+  Please, visit the [**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite) page.  
 
 - **I am having problems with installing the NLP Suite**  
   Please, visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page.  
