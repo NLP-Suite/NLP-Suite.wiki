@@ -14,3 +14,4 @@
 
 [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
+[**FAQ**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ)
