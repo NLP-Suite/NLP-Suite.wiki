@@ -17,9 +17,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 **The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
 
-  1. Over 100 Python 3 files with several hundred functions, 
-  2. 10 Java files, 
-  3. Over 100 TIPS (help) files.
+  1. Nearly 150 Python3 files with several hundred functions, 
+  2. 6 Java files (we are slowly converting Java files to Python), 
+  3. Nearly 130 TIPS (help) files.
 
 The TIPS complement, with far more extensive explanations, the online HELP, ReadMe, and reminder messages available for each script.
 
