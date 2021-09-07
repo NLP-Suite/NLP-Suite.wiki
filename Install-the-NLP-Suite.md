@@ -106,8 +106,8 @@ There are three ways of running the NLP Suite. You can do one or the other to ge
 
   - Enter the setup_Windows folder and run *run.bat*.  
 
-  - in command prompt/terminal
-    You can run any of the NLP Suite _main.py scripts directly from command prompt/terminal.  
+  - in command prompt/terminal  
+    You can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/run_GUIscript_interminal.png?raw=true)  
 
