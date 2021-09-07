@@ -1,4 +1,7 @@
 [**Install External Software**](https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation)
+[**pip install packages & NLP environment**](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-packages-&-NLP-environment)  
+[**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
+
 
 
 This page contains information on how to **INSTALL** the NLP Suite, on how to keep your local package constantly up-to-date with the latest release on GitHub (**UPDATE**), and on how **RUN** the NLP Suite. Read these pages carefully and follow the instructions; it will save you a lot of grief later.
