@@ -1,9 +1,9 @@
-- Mission Statement & Target Audience  
-- NLP Suite Architecture  
-  _main files  
-  _util files  
-  Filename suffixes and prefixes  
-  NLP Suite Future Releases
+- [Mission Statement & Target Audience](#Mission-Statement-&-Target-Audience)  
+- [NLP Suite Architecture](#NLP-Suite-Architecture)  
+  [_main files](#_main-files)  
+  [_util files](#_util-files)  
+  [Filename suffixes and prefixes](#Filename-suffixes-and-prefixes)  
+[NLP Suite Future Releases](#NLP-Suite-Future-Releases)  
 
 # Mission Statement & Target Audience
 
