@@ -1,3 +1,5 @@
+[**Join the team!!!**](#Join-the-team)
+
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
 - **Rafael Piloto** (Spring 2021 - Present)  
   Co-developed with Wei the GitHub repository pages
@@ -37,6 +39,8 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 **The contribution of each developer is acknowledged at the top of each script.**
 
 **Rafael and Wei are the main designers of the NLP Suite GitHub site and co-administrators of the repository.**
+
+## Join the team
 
 If you want to **join the team** send an email to Roberto, Rafael, or Wei.
 
