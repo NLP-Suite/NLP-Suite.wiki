@@ -5,7 +5,8 @@
   [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
 - [Install NLP Suite](#Install-NLP-Suite)  
-  [Verify installation](#Verify-installation)    
+  [Verify installation](#Verify-installation)  
+  [Troubleshoooting](#Troubleshooting)
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
@@ -56,6 +57,10 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 - [Run STEP2-install_components](#Run-STEP2-install_components)
   - [Verify installation](#Verify-installation)
 
+---
+
+Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
+  
 ---
 
 ### Run STEP1-install_anaconda  
