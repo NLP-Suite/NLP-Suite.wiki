@@ -50,7 +50,7 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 
 ### Useful pip commands  
 
-pip commands, to work as expected, require that you are in the right NLP environment, by either methods illustrated above to avoid installing/uninstalling a package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type any of the following commands.
+pip commands, to work as expected, require that you are in the right NLP environment, by either methods illustrated [above](#What-is-an-environment) to avoid installing/uninstalling a package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type any of the following commands.
 
 - *pip install*  
   to install a package in the selected environment  
