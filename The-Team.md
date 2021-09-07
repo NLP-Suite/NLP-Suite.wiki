@@ -1,4 +1,4 @@
-[**Join the team!!!**](#Join-the-team)
+[**Join the team!!!**](#Join-the-team) We need volunteers to continue maintain and develop the NLP Suite.  
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
 - **Rafael Piloto** (Spring 2021 - Present)  
