@@ -25,9 +25,12 @@
 1. The folder should be called **NLP-Suite**. 
 2. You can place the NLP-Suite folder **anywhere you want on your laptop** (e.g., C:\Program Files (x86) or Desktop).
 
-The extracted content should be like this.
+The extracted content should be like this in Mac and Windows.
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image002.png?raw=true)  
+- **Mac**  
+  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/NLP_folder_Mac.png?raw=true)  
+- **Windows**  
+  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/NLP_folder_Windows.png?raw=true)  
 
 ---
 
@@ -35,9 +38,9 @@ The extracted content should be like this.
 
 Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this, with a handful of **executable files** that you will need to run to setup the NLP Suite.  
   - **Mac**  
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Mac_setup_folder.png?raw=true)  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Mac_setup_folder.png?raw=true)  
   - **Windows**  
-   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/Windows_setup_folder.png?raw=true)  
+   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_setup_folder.png?raw=true)  
 
 ### Mac/Windows executable files  
 
@@ -76,7 +79,7 @@ Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Win
 
 Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image005.png?raw=true)
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_Powershell.png?raw=true)
 
   **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
       
@@ -84,7 +87,7 @@ Depending upon your machine, Mac or Windows, run *STEP2-install_components.comma
  
 Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on desktop for easy running of the NLP Suite.  
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true)
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
 
 ---
 
@@ -115,7 +118,7 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 - **Windows**  
   - double click the **NLP_Suite** icon created by the Windows STEP2-install_components.ps1 installation script on your desktop.
 
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/images/image006.png?raw=true) 
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true) 
 
   - Enter the setup_Windows folder and run *run.bat*.  
 
