@@ -1,5 +1,6 @@
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 1.5.6 | 9/9/2021 | 1. Added TIPS files to several scripts 2. changed location and names of image files displayed in GitHub 3. added reminder in wordcloud 4. improved the installation files.|
 | 1.5.5 | 9/6/2021 | 1. New TIPS files added 2. improved the pip install warning 3. changed file names in Mac setup folder to uniform with Windows file names.|
 | 1.5.4 | 9/3/2021 | Improved the NLP_menu_main, displaying a checkbox to visualize whether all I/O options and external software have been setup.| 
 | 1.5.3 | 9/2/2021 | 1. Further improved the handling of I/O configurations and related user messages. 2. Improved ?HELP commands for the DB_SQL_main GUI.|
