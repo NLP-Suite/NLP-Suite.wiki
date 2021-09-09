@@ -128,4 +128,4 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 - **Mac & Windows**  
   In both Mac and Windows you can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
 
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/run_GUIscript_interminal.png?raw=true)  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/run_GUIscript_interminal.png?raw=true)  
