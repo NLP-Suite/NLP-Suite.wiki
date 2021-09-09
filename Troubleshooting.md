@@ -30,7 +30,7 @@ Use these steps to see which Python script may have caused an error during your 
 
 ### **Verify Python Package Installation (STEP2)**  
 
-    STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
+    **STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.**  
 
 ### **Verify NLP Startup**  
 
