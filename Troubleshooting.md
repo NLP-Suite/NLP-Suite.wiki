@@ -68,7 +68,7 @@ Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
 
 When running the NLP Suite, you may run into "package does not exist" errors or something similar. To fix this problem open your terminal/command prompt and type the following (each line followed by a RETURN):  
 
-Please, read the wiki section on [pip install packages & NLP environment](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install-packages-&-NLP-environment).
+Please, read the wiki section on [pip install packages & NLP environment](https://github.com/NLP-Suite/NLP-Suite/wiki/https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python).
 
 ---
 
