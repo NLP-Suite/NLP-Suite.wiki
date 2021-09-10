@@ -101,7 +101,7 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 ## Verify NLP Suite installation  
 
-The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify NLP Suite Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
+The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify NLP Suite Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
   [Verify NLP Suite installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-installation)  
 
 ---
