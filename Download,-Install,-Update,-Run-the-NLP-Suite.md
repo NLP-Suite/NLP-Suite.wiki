@@ -60,14 +60,15 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 ---
 
 ## Install Anaconda   
+[Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
+  [Verify Anaconda installation](#Verify-Anaconda-installation)
 
 ---
 
 ## Install NLP Suite   
 
-- [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
-- [Run STEP2-install_components](#Run-STEP2-install_components)
-  - [Verify NLP Suite installation](#Verify-installation)
+[Run STEP2-install_components](#Run-STEP2-install_components)  
+  [Verify NLP Suite installation](#Verify-NLP-Suite-installation)
 
 ---
 ## Troubleshooting  
