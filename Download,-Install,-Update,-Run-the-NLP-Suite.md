@@ -76,7 +76,7 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 ## Verify Anaconda installation  
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation) to make sure all went well with the installation of Anaconda. **No Anaconda, no NLP Suite.**
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation-STEP1) to make sure all went well with the installation of Anaconda. **No Anaconda, no NLP Suite.**
 
 ---
 
