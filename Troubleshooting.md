@@ -23,23 +23,25 @@ Use these steps to see which Python script may have caused an error during your 
 
 ### Verify Anaconda Installation (STEP1)**  
 
+Open a command prompt/terminal and type `conda activate`  
+Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
 - **Mac**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Mac.png?raw=true)  
 - **Windows**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Windows.png?raw=true)  
 
-
+If Anaconda is **not correctly installed**, you should see this.  
 - **Mac**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Mac.png?raw=true)  
 - **Windows**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Windows.png?raw=true)  
 
-  - Open a command prompt/terminal and type `conda activate`
+### **Verify NLP Suite Installation (STEP2)**  
+
     - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and see if you get any errors.
   - In the same command prompt/terminal, type `conda activate NLP` NLP must be in caps since the conda activate command is **case sensitive**. 
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
-### **Verify NLP Suite Installation (STEP2)**  
 
   STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.  
 
