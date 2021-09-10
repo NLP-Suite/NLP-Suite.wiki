@@ -68,7 +68,7 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder and run *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
 
-The executable will install Anaconda. **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
+The STEP1 executable will install Anaconda. **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
 
 ---
 
@@ -80,14 +80,13 @@ Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-
 
 ## Install NLP Suite  (STEP2)  
 
-  [Run STEP2-install_components](#Run-STEP2-install_components)  
-  The executable will install all the NLP Suite Python and Java scripts. **No STEP2, no NLP Suite.** You can run STEP2 multiple times, if you wish. **No harm done!**  
-
 Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_Powershell.png?raw=true)
 
-  **STEP2 will install all Python modules/packages as well as all Java files. It will take several minutes, please be patient.**
+  The STEP2 executable will install all the NLP Suite Python and Java scripts. **No STEP2, no NLP Suite.** You can run STEP2 multiple times, if you wish. **No harm done!**  
+
+  **Running STEP2 may take several minutes, please be patient.**
       
   **The Python packages SENNA and wordcloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Wondows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
