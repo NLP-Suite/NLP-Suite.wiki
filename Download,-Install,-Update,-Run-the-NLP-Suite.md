@@ -10,6 +10,7 @@
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
+  [Verify NLP Suite Startup](#Verify-NLP-Suite-startup)  
 - [Troubleshooting](#Troubleshooting)
 
 ## External freeware software  
