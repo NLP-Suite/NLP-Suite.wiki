@@ -38,8 +38,8 @@ If Anaconda is **not correctly installed**, you should see this.
 
 ### **Verify NLP Suite Installation (STEP2)**  
 
-    - If this gives you an error, you did not install Anaconda correctly. Try running STEP 1 again and see if you get any errors.
-  - In the same command prompt/terminal, type `conda activate NLP` NLP must be in caps since the conda activate command is **case sensitive**. 
+Open a command prompt/terminal and type `conda activate NLP`
+NLP must be in caps since the conda activate command is **case sensitive**. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python#What-is-an-environment) for **information on conda commands and environments**.
     - If this gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors  
 
 
