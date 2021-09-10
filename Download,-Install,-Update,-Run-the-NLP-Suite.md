@@ -12,7 +12,9 @@
 - [Run NLP Suite](#Run-NLP-Suite)  
 - [Troubleshoooting](#Troubleshooting)
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software** (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language.
+# External freeware software  
+
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software** (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language.
  
 ---
 
