@@ -2,7 +2,7 @@
 - [Download the NLP Suite](#Download-the-NLP-Suite)  
 - [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
-  [Mac/Windows executable files](#MacWindows-executable-files)  
+  [Mac/Windows executable files](#MacWindows-executable-files)  will i
  [Run executable files](#Run-executable-files)  
 - [Install Anaconda](#Install-Anaconda)  
   [Verify Anaconda installation](#Verify-Anaconda-installation)  
