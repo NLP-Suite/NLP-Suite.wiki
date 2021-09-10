@@ -4,6 +4,7 @@
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
+- [Install Anaconda](#Install-Anaconda)  
 - [Install NLP Suite](#Install-NLP-Suite)  
   [Verify installation](#Verify-installation)  
   [Troubleshoooting](#Troubleshooting)
@@ -57,7 +58,11 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 ---
 
-## Install NLP Suite    
+## Install Anaconda   
+
+---
+
+## Install NLP Suite   
 
 - [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)
 - [Run STEP2-install_components](#Run-STEP2-install_components)
