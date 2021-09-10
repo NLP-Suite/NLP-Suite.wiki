@@ -43,7 +43,7 @@ Open a command prompt/terminal and type `conda activate`
 STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail."   
 
 Open a command prompt/terminal and type `conda activate NLP`
-NLP must be in caps since the conda activate command is **case sensitive**. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python#What-is-an-environment) for **information on conda commands and environments**.
+NLP must be in caps since the conda activate command is **case sensitive**. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python#What-is-an-Anaconda-environment) for **information on conda commands and environments**.
 If the conda activate NLP command gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors. **Raise an Issue in GitHub**.  
 
 ### **Verify NLP Suite Startup**  
