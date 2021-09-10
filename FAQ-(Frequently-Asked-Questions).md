@@ -10,6 +10,9 @@
 - **I am having problems with installing the NLP Suite.**  
   Please, visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page for more information.  
 
+- **I have Anaconda already installed on my machine. Will running STEP1 create problems?**  
+  No. If Anaconda is already installed, the STEP1 script will simply exit.  
+
 - Does the NLP Suite work with Russian, Chinese, French, or any **languages other than English**?  
   **No**. Unfortunately, for now, the main algorithms upon which the NLP Suite relies (e.g., Stanford Core NLP, DBpedia) are currently setup in the NLP Suite for the English language only.  
 
