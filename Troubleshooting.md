@@ -24,14 +24,16 @@ Use these steps to see which Python script may have caused an error during your 
 ### Verify Anaconda Installation (STEP1)**  
 
 Open a command prompt/terminal and type `conda activate`  
-Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
-- **Mac**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Mac.png?raw=true)  
-- **Windows**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Windows.png?raw=true)  
+- **Correct Anaconda installation**  
+  Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
+  - **Mac**  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Mac.png?raw=true)  
+  - **Windows**  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Windows.png?raw=true)  
 
-If Anaconda is **not correctly installed**, you should see this.  
-- **Mac**  
+- **Incorrect Anaconda installation**  
+Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
+  - **Mac**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Mac.png?raw=true)  
 - **Windows**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Windows.png?raw=true)  
