@@ -131,6 +131,7 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/run_GUIscript_interminal.png?raw=true)  
 
 ---
+
 ## Troubleshooting  
 
 Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
