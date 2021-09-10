@@ -4,7 +4,7 @@
 - [Verify Installation](#verify-installation): **MUST READ**
   - [Verify Anaconda Installation (STEP1)](#Verify-Anaconda-Installation-STEP1)
   - [Verify NLP Suite Installation (STEP2)](#Verify-NLP-Suite-Installation-STEP2)
-  - [Verify NLP Startup](#Verify-NLP-Startup)
+  - [Verify NLP Suite Startup](#Verify-NLP-Suite-Startup)
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
   - [Missing Python Module or Package](#missing-python-module-or-package)
@@ -32,7 +32,7 @@ Use these steps to see which Python script may have caused an error during your 
 
   STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail." Check the items in the Troubleshooting page and raise an Issue in GitHub.  
 
-### **Verify NLP Startup**  
+### **Verify NLP Suite Startup**  
 
    Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
 
