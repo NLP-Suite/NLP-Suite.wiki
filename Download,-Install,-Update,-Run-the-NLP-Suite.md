@@ -4,9 +4,9 @@
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
   [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
-- [Install Anaconda](#Install-Anaconda)  
+- [Install Anaconda (STEP1)](#Install-Anaconda-STEP1)  
   [Verify Anaconda installation](#Verify-Anaconda-installation)  
-- [Install NLP Suite](#Install-NLP-Suite)  
+- [Install NLP Suite (STEP2)](#Install-NLP-Suite-STEP2)  
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
@@ -64,7 +64,7 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 ---
 
-## Install Anaconda   
+## Install Anaconda (STEP1)  
   [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)  
   The executable will install Anaconda. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
 
@@ -80,7 +80,7 @@ Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-
 
 ---
 
-## Install NLP Suite   
+## Install NLP Suite  (STEP2)  
 
   [Run STEP2-install_components](#Run-STEP2-install_components)  
   The executable will install all the NLP Suite Python and Java scripts. **No STEP2, no NLP Suite.** You can run STEP2 multiple times, if you wish. **No harm done!**  
