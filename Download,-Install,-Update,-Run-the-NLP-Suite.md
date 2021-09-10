@@ -78,7 +78,7 @@ Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-
 
 ---
 
-## Install NLP Suite  (STEP2)  
+## Install NLP Suite (STEP2)  
 
 Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
 
