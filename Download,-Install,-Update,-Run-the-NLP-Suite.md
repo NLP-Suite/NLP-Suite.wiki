@@ -17,7 +17,7 @@
 
 You will need a handful of freeware external software (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK.  
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software** 
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software.** 
  
 ---
 
