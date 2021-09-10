@@ -1,13 +1,13 @@
-- [What is an environment?](#What-is-an-environment)  
+- [What is an Anaconda environment?](#What-is-an-Anaconda-environment)  
   [Useful conda commands](#Useful-conda-commands)  
 - [What is pip?](#What-is-pip)  
   [Useful pip commands](#Useful-pip-commands)  
 
 Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
 
-## What is an environment?  
+## What is an Anaconda environment?  
 
-A **conda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. conda environments are located in /Users/.../anaconda3/envs/.
+An **Anaconda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. Anaconda environments are located in /Users/.../anaconda3/envs/.
 
 **Environments are unique to a specific project, such as the NLP Suite. When you install new Python packages, you must put them in the right NLP Suite environment or you will get an error when using these packages within the NLP Suite.**  
 
