@@ -3,7 +3,7 @@
 ## Troubleshooting NLP Installation
 - [Verify Installation](#verify-installation): **MUST READ**
   - [Verify Anaconda Installation (STEP1)](#Verify-Anaconda-Installation-STEP1)
-  - [Verify Python Package Installation (STEP2)](#Verify-Python-Package-Installation-STEP2)
+  - [Verify NLP Suite Installation (STEP2)](#Verify-NLP-Suite-Installation-STEP2)
   - [Verify NLP Startup](#Verify-NLP-Startup)
 - [Common Errors](#common-errors)
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
