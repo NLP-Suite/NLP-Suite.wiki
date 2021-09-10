@@ -10,7 +10,7 @@
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
-- [Troubleshoooting](#Troubleshooting)
+- [Troubleshooting](#Troubleshooting)
 
 ## External freeware software  
 
@@ -97,13 +97,6 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 ---
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 
----
-## Troubleshooting  
-
-Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
-  
----
-
 ## Update NLP Suite    
 
 ### Run setup_auto_update/update  
@@ -136,3 +129,11 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
   In both Mac and Windows you can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/run_GUIscript_interminal.png?raw=true)  
+
+---
+## Troubleshooting  
+
+Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
+  
+---
+
