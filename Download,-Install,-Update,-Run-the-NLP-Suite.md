@@ -73,9 +73,9 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 ---
 
-## Verify Anaconda installation
+## Verify Anaconda installation  
 
-  [Verify Anaconda installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation)  
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation) to make sure all went well with installation of Anaconda. **No Anaconda, no NLP Suite.**
 
 ---
 
@@ -96,12 +96,11 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
 
-The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
-
 ---
 
-## Verify NLP Suite installation
+## Verify NLP Suite installation  
 
+The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify Installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#verify-installation) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
   [Verify NLP Suite installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-installation)  
 
 ---
