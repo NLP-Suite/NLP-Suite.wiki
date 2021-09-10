@@ -32,12 +32,12 @@ Open a command prompt/terminal and type `conda activate`
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Windows.png?raw=true)  
 
 - **Incorrect Anaconda installation**  
-Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
+  Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
   - **Mac**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Mac.png?raw=true)  
   - **Windows**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Windows.png?raw=true)  
-Try again and look for any errors.
+  Try again and look for any errors.
 
 ### **Verify NLP Suite Installation (STEP2)**  
 
