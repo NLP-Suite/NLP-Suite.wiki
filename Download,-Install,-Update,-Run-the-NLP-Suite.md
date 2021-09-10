@@ -65,12 +65,10 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 ---
 
 ## Install Anaconda (STEP1)  
-  [Run STEP1-install_anaconda](#Run-STEP1-install_anaconda)  
-  The executable will install Anaconda. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
 
-  Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder and run *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
-*STEP1-install_anaconda.bat* (Windows) to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
-  **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
+Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder and run *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
+
+The executable will install Anaconda. **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
 
 ---
 
