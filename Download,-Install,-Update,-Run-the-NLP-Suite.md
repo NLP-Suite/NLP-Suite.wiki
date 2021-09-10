@@ -10,7 +10,7 @@
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
 
-You will need to **external software** (https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation) (Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro) or you will not be able to o very much with the NLP Suite.  
+Click [here] (https://github.com/NLP-Suite/NLP-Suite/wiki/External-Software-Installation) (Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro) or you will not be able to o very much with the NLP Suite.  
  
 ---
 
