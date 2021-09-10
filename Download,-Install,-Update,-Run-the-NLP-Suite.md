@@ -2,7 +2,7 @@
 - [Download the NLP Suite](#Download-the-NLP-Suite)  
 - [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
   [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
-  [Mac/Windows executable files](#MacWindows-executable-files)  will i
+  [Mac/Windows executable files](#MacWindows-executable-files)  
  [Run executable files](#Run-executable-files)  
 - [Install Anaconda](#Install-Anaconda)  
   [Verify Anaconda installation](#Verify-Anaconda-installation)  
@@ -12,9 +12,11 @@
 - [Run NLP Suite](#Run-NLP-Suite)  
 - [Troubleshoooting](#Troubleshooting)
 
-# External freeware software  
+## External freeware software  
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software** (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language.
+You will need a handful of freeware external software (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK.  
+
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software** 
  
 ---
 
