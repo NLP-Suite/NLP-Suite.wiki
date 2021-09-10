@@ -71,6 +71,8 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 *STEP1-install_anaconda.bat* (Windows) to install Anaconda. **STEP1 will install Anaconda (and only Anaconda).**
   **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment.
 
+---
+
 ## Verify Anaconda installation
 
   [Verify Anaconda installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation)  
@@ -101,6 +103,8 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 ## Verify NLP Suite installation
 
   [Verify NLP Suite installation](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-installation)  
+
+---
 
 ## Update NLP Suite    
 
