@@ -1,6 +1,6 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
 - [What the NLP Suite does](#What-the-NLP-Suite-does)  
-  - [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-USP)  
+  - [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-USP)  NER
 - [License](#License)  
 - [How to Cite](#How-to-Cite)  
 
@@ -21,10 +21,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 The NLP Suite provides an easy-to-use one-stop solution to many Natural Language Processing (NLP) problems. At its core, it relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for its basic NLP tasks: 
 - sentence splitting 
 - lemmatizing 
-- Part-of-Speech 
-- POS tagging
-_ NER (Named Entity Recognition)
-- parser (via several different types of parsing algorithms)
+- Part-of-Speech (POS) tagging  
+- NER (Named Entity Recognition)
+- parser (via several different types of parsing algorithms, PCFG, neural networks, OpenIE)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis).
 
 The NLP Suite provides a range of options for  
