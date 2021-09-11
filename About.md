@@ -1,6 +1,6 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
 - [What the NLP Suite does](#What-the-NLP-Suite-does)  
--- [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-(USP))  
+  - [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-USP)  
 - [License](#License)  
 - [How to Cite](#How-to-Cite)  
 
