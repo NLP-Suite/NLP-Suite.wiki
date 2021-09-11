@@ -46,7 +46,7 @@ The extracted content should be like this in Mac and Windows.
 
 ### setup Mac/setup Windows folders  
 
-Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder. They will look like this, with a handful of **executable files** that you will need to run to setup the NLP Suite.  
+Depending upon your machine, Mac or Windows, enter the `setup_Mac` or `setup_Windows` folder. They will look like this, with a handful of **executable files** that you will need to run to setup the NLP Suite.  
   - **Mac**  
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Mac_setup_folder.png?raw=true)  
   - **Windows**  
