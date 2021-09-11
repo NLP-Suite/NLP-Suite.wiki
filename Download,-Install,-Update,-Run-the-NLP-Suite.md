@@ -11,7 +11,7 @@
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
   [Verify NLP Suite Startup](#Verify-NLP-Suite-startup)  
-- [Troubleshooting](#Troubleshooting)
+- [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
 ## External freeware software  
 
@@ -141,11 +141,5 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 
 After installing Anaconda and NLP Suite, click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-startup) to make sure that the NLP Suite fires up correctly.
 
----
-
-## Troubleshooting  
-
-Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
-  
 ---
 
