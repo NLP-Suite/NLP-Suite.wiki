@@ -27,7 +27,7 @@ The NLP Suite provides an easy-to-use one-stop shop for many Natural Language Pr
 - parser (via several different types of parsing algorithms, PCFG, neural networks, OpenIE)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis).
 
-The NLP Suite provides a range of options **automatic textual analysis options** for  
+Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of options for **automatic textual analysis** for  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
 - Subject-Verb-Object (SVO) extractor (based on CoreNLP EnhancedDependencies++ and OpenIE and on SENNA)
