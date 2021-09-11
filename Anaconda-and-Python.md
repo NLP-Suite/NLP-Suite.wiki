@@ -13,36 +13,36 @@ An **Anaconda environment** is a directory that contains a specific collection o
 
 **Two ways to be in the right NLP environment.**  
 
-- *conda activate*  
+- **conda activate**  
 
   Open terminal/command prompt and type 
 
-  conda activate NLP 
+  `conda activate NLP`  
 
   and return. **conda environments are case sensitive. Make sure NLP is in caps.**
 
-- *add environment shortcut*  
+- **add environment shortcut**  
 
-  Enter the set up_Mac or setup_Windows folder. Run the *NLP_environment_shortcut_add.command* (Mac) or *NLP_environment_shortcut_add.bat* (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type NLP (caps) to automatically:  
+  Enter the set up_Mac or setup_Windows folder. Run the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type NLP (caps) to automatically:  
   - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
-  *Remove environment shortcut*
+  **Remove environment shortcut**  
 
-  If you wish to remove the alias that the NLP_environment_shortcut_add.command (Mac) or NLP_environment_shortcut_add.bat (Windows) script has created, run the *NLP_environment_shortcut_remove.command* (Mac) or *NLP_environment_shortcut_remove.bat* (Windows) by double-clicking it. 
+  If you wish to remove the alias that the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) script has created, run the `NLP_environment_shortcut_remove.command` (Mac) or `NLP_environment_shortcut_remove.bat` (Windows) by double-clicking it. 
 
 ### Useful conda commands
 
-Besides the *conda activate NLP* command, conda has several other commands you may find useful. Open command prompt/terminal and type any of the following commands.  
+Besides the `conda activate NLP` command, conda has several other commands you may find useful. Open command prompt/terminal and type any of the following commands.  
 
-- *conda info --envs*  
+- `conda info --envs`  
   will give you a list of the environments on your machine; you will see at least two environments, **base** and **NLP**.  
-- *conda list*  
+- `conda list`  
   will give you a list of all packages installed in an environment; make sure to be in the right environment by sing conda activate).  
-- *conda env remove --name nlp*  
-  will delete an environment wrongly created or no longer necessary. 
-- *conda create -n NLP -y*  
-  will re-create the NLP environment that you may have accidentally deleted. You will then need to run *conda activate NLP* and CD to the NLP folder then *python -m pip install -r requirements.txt* or *python3 -m pip install -r requirements.txt* to reinstall all packages and be back to where you were before deleting the NLP environment.  
+- `conda env remove --name NLP Suite`  
+  will delete an environment (i.e., NLP Suite) wrongly created or no longer necessary. 
+- `conda create -n NLP -y`  
+  will re-create the NLP environment that you may have accidentally deleted. You will then need to run `conda activate NLP` and CD to the NLP folder then `python -m pip install -r requirements.txt` or `python3 -m pip install -r requirements.txt` to reinstall all packages and be back to where you were before deleting the NLP environment.  
  
 ## What is pip?  
 
@@ -52,19 +52,19 @@ Besides the *conda activate NLP* command, conda has several other commands you m
 
 pip commands, to work as expected, require that you are in the right NLP environment, by either methods illustrated [above](#What-is-an-environment) to avoid installing/uninstalling a package in the wrong environment (e.g., base). Once in the proper environment, in command prompt/terminal, type any of the following commands.
 
-- *pip install*  
+- **pip install**  
   to install a package in the selected environment  
 
   pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME> - where <PACKAGE_NAME> is the name of the Python package you wish to install.  
 
   e.g., pip install  
 
-- *pip install package version*  
+- **pip install package version**  
   to install a specific version of a package in the selected environment  
 
   e.g., pip install pandas~=1.2.1  
 
-- *pip uninstall*  
+- **pip uninstall**  
   to uninstall a package in the selected environment  
 
   e.g., pip uninstall pandas
