@@ -54,7 +54,7 @@ Depending upon your machine, Mac or Windows, enter the `setup_Mac` or `setup_Win
 
 ### Mac/Windows executable files  
 
-What are executable files? Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: **.command** for *Mac*, **.bat** for *Windows*.  
+What are executable files? Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: `.command for Mac`, `.bat for Windows`.  
 
 ### Run executable files
 
@@ -66,7 +66,7 @@ How do you run executable files? Mac and Windows run their executable files (.ba
 
 ## Install Anaconda (STEP1)  
 
-Depending upon your machine, Mac or Windows, enter the *setup_Mac* or *setup_Windows* folder and run *STEP1-install_anaconda.command* (Mac) or *STEP1-install_anaconda.bat* (Windows).  
+Depending upon your machine, Mac or Windows, enter the `setup_Mac` or `setup_Windows` folder and run `STEP1-install_anaconda.command` (Mac) or `STEP1-install_anaconda.bat` (Windows).  
 
 The STEP1 executable will install Anaconda. **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
 
@@ -80,7 +80,7 @@ Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-
 
 ## Install NLP Suite (STEP2)  
 
-Depending upon your machine, Mac or Windows, run *STEP2-install_NLP-Suite.command* (Mac) or *STEP2-install_NLP-Suite.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_NLP-Suite.ps1* through right-click -> run using Powershell  
+Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.command` (Mac) or `STEP2-install_NLP-Suite.ps1` (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run `STEP2-install_NLP-Suite.ps1` through right-click -> run using Powershell  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_Powershell.png?raw=true)
 
@@ -106,9 +106,9 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ### Run setup_auto_update/update  
 
-The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the *update_NLP-Suite_auto.command* (Mac) or update_NLP-Suite_auto.command* (Mac) or *update_NLP-Suite.bat* (Windows) or update_NLP-Suite.bat* (Windows). The two commands are **mutually exclusive**. Run one or the other.  
+The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the `update_NLP-Suite_auto.command` (Mac) or `update_NLP-Suite_auto.command` (Mac) or `update_NLP-Suite.bat` (Windows) or `update_NLP-Suite.bat` (Windows). The two commands are **mutually exclusive**. Run one or the other.  
 
-**Both update features rely on Git. Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
+**Both update features rely on Git. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
 - update_NLP-Suite_auto.command (Mac) or update_NLP-Suite_auto.bat (Windows)   
   You need to run this command only once. **The latest release of NLP Suite will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
@@ -125,13 +125,13 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true) 
 
-  - Enter the setup_Windows folder and run *run_NLP-Suite.bat*.  
+  - Enter the setup_Windows folder and run `run_NLP-Suite.bat`.  
 
 - **Mac**  
-  Enter the setup_Mac folder and run *run_NLP-Suite.command*.
+  Enter the setup_Mac folder and run `run_NLP-Suite.command`.
 
 - **Mac & Windows**  
-  In both Mac and Windows you can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
+  In both Mac and Windows you can run any of the NLP Suite `_main.py` scripts (not the `_util.py` scripts!) directly from command prompt/terminal.  
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/run_GUIscript_interminal.png?raw=true)  
 
