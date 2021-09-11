@@ -1,15 +1,15 @@
 [**Home**](https://github.com/NLP-Suite/NLP-Suite/wiki)
 
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)  
-  [**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)
-  [**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite)
+  [**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
+  [**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite)  
 
-[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team)
+[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team)  
 
-[**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)
+[**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)  
 
-[**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)
+[**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)  
 
-[**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))
+[**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))  
 
-[**Release History**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)
+[**Release History**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)  
