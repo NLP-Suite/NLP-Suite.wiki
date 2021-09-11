@@ -47,7 +47,9 @@ The NLP Suite also provides a wide range of **pre-processing tools** such as
   - utf-8 compliance checker
   - spelling checkers
 - document similarities  
-- data handling scripts, such as `database and SQL`
+- data handling scripts, such as `database and SQL`  
+
+![image](https://i.imgur.com/Z2WtX8S.jpg)
 
 ### Unique Selling Proposition (USP)  
 
