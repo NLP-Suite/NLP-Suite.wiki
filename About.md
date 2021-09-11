@@ -10,6 +10,8 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
+Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) for more information on the NLP Suite architecture.
+
 ---
 
 ## License  
