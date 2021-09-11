@@ -80,7 +80,7 @@ Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-
 
 ## Install NLP Suite (STEP2)  
 
-Depending upon your machine, Mac or Windows, run *STEP2-install_components.command* (Mac) or *STEP2-install_components.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_components.ps1* through right-click -> run using Powershell  
+Depending upon your machine, Mac or Windows, run *STEP2-install_NLP-Suite.command* (Mac) or *STEP2-install_NLP-Suite.ps1* (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run *STEP2-install_NLP-Suite.ps1* through right-click -> run using Powershell  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_Powershell.png?raw=true)
 
@@ -106,13 +106,13 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ### Run setup_auto_update/update  
 
-The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the *setup_auto_update.command* (Mac) or update.command* (Mac) or *setup_auto_update.bat* (Windows) or update.bat* (Windows). The two commands are **mutually exclusive**. Run one or the other.  
+The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the *update_NLP-Suite_auto.command* (Mac) or update_NLP-Suite_auto.command* (Mac) or *update_NLP-Suite.bat* (Windows) or update_NLP-Suite.bat* (Windows). The two commands are **mutually exclusive**. Run one or the other.  
 
 **Both update features rely on Git. Please download Git through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
-- setup_auto_update.command (Mac) or setup_auto_update.bat (Windows)   
+- update_NLP-Suite_auto.command (Mac) or update_NLP-Suite_auto.bat (Windows)   
   You need to run this command only once. **The latest release of NLP Suite will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
-- update.command (Mac) or update.bat (Windows) 
+- update_NLP-Suite.command (Mac) or update_NLP-Suite.bat (Windows) 
   Run this command if you do not want to check for updates automatically. The command will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
 
 ---
@@ -121,7 +121,7 @@ The NLP Suite is continuously updated by the development team. To ensure that yo
 
 There are two ways of running the NLP Suite. You can do one or the other to get the same result.  
 - **Windows**  
-  - double click the **NLP_Suite** icon created by the Windows STEP2-install_components.ps1 installation script on your desktop.
+  - double click the **NLP_Suite** icon created by the Windows STEP2-install_NLP-Suite.ps1 installation script on your desktop.
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true) 
 
