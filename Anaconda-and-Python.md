@@ -23,13 +23,13 @@ An **Anaconda environment** is a directory that contains a specific collection o
 
 - **add environment shortcut**  
 
-  Enter the set up_Mac or setup_Windows folder. Run the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need type NLP (caps) to automatically:  
+  Enter the set up_Mac or setup_Windows folder. Run the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) by double-clicking it. **You need to run this command only once.** This command will add a shortcut to your command prompt\terminal. In terminal you will need `type NLP` (caps) to automatically:  
   - be placed in your NLP Suite Directory (the equivalent of CD NLP Suite directory)
   - be placed in your NLP Anaconda environment (the equivalent of conda activate NLP). 
 
   **Remove environment shortcut**  
 
-  If you wish to remove the alias that the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) script has created, run the `NLP_environment_shortcut_remove.command` (Mac) or `NLP_environment_shortcut_remove.bat` (Windows) by double-clicking it. 
+  If you wish to remove the alias that the `NLP_environment_shortcut_add.command` (Mac) or `NLP_environment_shortcut_add.bat` (Windows) script has created, run the `NLP_environment_shortcut_remove.command` (Mac) or `NLP_environment_shortcut_remove.bat` (Windows). 
 
 ### Useful conda commands
 
@@ -57,14 +57,14 @@ pip commands, to work as expected, require that you are in the right NLP environ
 
   pip install <PACKAGE_NAME>** or **pip3 install <PACKAGE_NAME> - where <PACKAGE_NAME> is the name of the Python package you wish to install.  
 
-  e.g., pip install  
+  e.g., `pip install pandas`  
 
 - **pip install package version**  
   to install a specific version of a package in the selected environment  
 
-  e.g., pip install pandas~=1.2.1  
+  e.g., `pip install pandas~=1.2.1`  
 
 - **pip uninstall**  
   to uninstall a package in the selected environment  
 
-  e.g., pip uninstall pandas
+  e.g., `pip uninstall pandas`
