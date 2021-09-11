@@ -29,9 +29,10 @@ The NLP Suite provides an easy-to-use one-stop shop for many Natural Language Pr
 The NLP Suite provides a range of options for  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
+- Subject-Verb-Object (SVO) extractor (based on CoreNLP EnhancedDependencies++ and OpenIE and on SENNA)
 - topic modelling (via Mallet and Gensim)  
 - geocoding and mapping, automatically going from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps)
-- n-grams and co-occurrences with related viewer  
+- n-grams and co-occurrences with related viewer
 - word clouds
 - text readability and sentence complexity measures  
 
