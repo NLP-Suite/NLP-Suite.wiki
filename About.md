@@ -1,4 +1,5 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
+- [What the NLP Suite does](#What-the-NLP-Suite-does)  
 - [License](#License)  
 - [How to Cite](#How-to-Cite)  
 
@@ -9,6 +10,12 @@ In an age of BIG DATA, the purpose of the NLP Suite is rather to provide humanis
 Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.**
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
+
+---
+
+## What the NLP Suite does
+
+---
 
 The NLP Suite provides an easy-to-use one-stop solution to many Natural Language Processing (NLP) problems. At its core, it relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for its basic NLP tasks: `sentence splitting`, `lemmatizing`, Part-of-Speech, `POS tagging`, `NER` (Named Entity Recognition), but also for `parsing` (via several different types of parsing algorithms), and a variety of other `specialized annotators` (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis). The NLP Suite provides a range of options for `sentiment analysis` (and related calculation and visualization of the `shape of stories`), `knowledge-base annotators` (DBpedia, YAGO, WordNet), `topic modelling` (via Mallet and Gensim), `geocoding and mapping`, automatically goin from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps), `n-grams` and `co-occurrences`, `word clouds`, `text readability` and `sentence complexity`. The NLP Suite also provides a wide range of pre-processing tools (e.g., `file type converters` from pdf/docx to txt; `file mergers and splitters`, `file checkers and cleaners`, `document similarities`, data handling scripts, such as `database and SQL`).  
 
