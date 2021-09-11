@@ -11,6 +11,7 @@
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
   [Verify NLP Suite Startup](#Verify-NLP-Suite-startup)  
+- [NLP environment shortcut](#NLP-environment-shortcut)
 - [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 
 ## External freeware software  
@@ -140,6 +141,12 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 ##  Verify NLP Suite startup
 
 After installing Anaconda and NLP Suite, click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-startup) to make sure that the NLP Suite fires up correctly.
+
+---
+
+## NLP environment shortcut  
+
+You are nearly there. You have installed Anaconda and the NLP Suite. There are two more very useful executable files in the setup_Mac and setup_Windows folders: NLP_environment_shortcut_add and NLP_environment_shortcut_remove. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-startup) to find out more about Anaconda environments and how these two executable files can help you.  
 
 ---
 
