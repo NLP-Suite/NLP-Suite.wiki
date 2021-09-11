@@ -10,7 +10,15 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**. Visit [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team) page for more information.
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) for more information on the NLP Suite architecture.
+The NLP Suite provides an easy-to-use one-stop solution to many Natural Language Processing (NLP) problems. At its core, it relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for its basic NLP tasks: `sentence splitting`, `lemmatizing`, Part-of-Speech, `POS tagging`, `NER` (Named Entity Recognition), but also for `parsing` (via several different types of parsing algorithms), and a variety of other `specialized annotators` (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis). The NLP Suite provides a range of options for `sentiment analysis` (and related calculation and visualization of the `shape of stories`), `knowledge-base annotators` (DBpedia, YAGO, WordNet), `topic modelling` (via Mallet and Gensim), `geocoding and mapping`, automatically goin from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps), `n-grams` and `co-occurrences`, `word clouds`, `text readability` and `sentence complexity`. 
+
+  1. Nearly 150 Python3 files with several hundred functions, 
+  2. 6 Java files (we are slowly converting Java files to Python), 
+  3. Nearly 130 TIPS (help) files.
+
+The TIPS complement, with far more extensive explanations, the online HELP, ReadMe, and reminder messages available for each script.
+
+Click [**here**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) for more information on the NLP Suite architecture.
 
 ---
 
