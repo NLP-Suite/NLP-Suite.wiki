@@ -125,10 +125,10 @@ There are two ways of running the NLP Suite. You can do one or the other to get 
 
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true) 
 
-  - Enter the setup_Windows folder and run *run.bat*.  
+  - Enter the setup_Windows folder and run *run_NLP-Suite.bat*.  
 
 - **Mac**  
-  Enter the setup_Mac folder and run *run.command*.
+  Enter the setup_Mac folder and run *run_NLP-Suite.command*.
 
 - **Mac & Windows**  
   In both Mac and Windows you can run any of the NLP Suite _main.py scripts (not the _util.py scripts!) directly from command prompt/terminal.  
