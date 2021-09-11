@@ -38,9 +38,9 @@ The NLP Suite provides a range of options for
 The NLP Suite also provides a wide range of pre-processing tools such as   
 - file type converters from pdf/docx to txt 
 - file mergers and splitters
-- file checkers and cleaners
--- utf-8 compliance checker
--- spelling checkers
+- file checkers and cleaners  
+  - utf-8 compliance checker
+  - spelling checkers
 - document similarities  
 - data handling scripts, such as `database and SQL`
 
