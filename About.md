@@ -1,5 +1,6 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
 - [What the NLP Suite does](#What-the-NLP-Suite-does)  
+-- [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-(USP))  
 - [License](#License)  
 - [How to Cite](#How-to-Cite)  
 
@@ -18,6 +19,8 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 ---
 
 The NLP Suite provides an easy-to-use one-stop solution to many Natural Language Processing (NLP) problems. At its core, it relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for its basic NLP tasks: `sentence splitting`, `lemmatizing`, Part-of-Speech, `POS tagging`, `NER` (Named Entity Recognition), but also for `parsing` (via several different types of parsing algorithms), and a variety of other `specialized annotators` (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis). The NLP Suite provides a range of options for `sentiment analysis` (and related calculation and visualization of the `shape of stories`), `knowledge-base annotators` (DBpedia, YAGO, WordNet), `topic modelling` (via Mallet and Gensim), `geocoding and mapping`, automatically goin from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps), `n-grams` and `co-occurrences`, `word clouds`, `text readability` and `sentence complexity`. The NLP Suite also provides a wide range of pre-processing tools (e.g., `file type converters` from pdf/docx to txt; `file mergers and splitters`, `file checkers and cleaners`, `document similarities`, data handling scripts, such as `database and SQL`).  
+
+### Unique Selling Proposition (USP)  
 
 The **Unique Selling Proposition (USP)** of the NLP Suite is its **easiness of use**. The NLP Suite interacts with the user with a set of user-friendly GUIs (**Graphical User Interface**) each with HELP buttons, ReadMe buttons, reminder messages that the user can turn On and Off, and TIPS files for extensive explanations of the algorithms behind the GUIs (nearly 130 TIPS files for all GUIs at present).  
 
