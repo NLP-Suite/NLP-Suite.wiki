@@ -19,7 +19,7 @@
 
 ## Verify Installation
 
-Use these steps to see which Python script may have caused an error during your installation.
+Use these steps to check that the installation of STEP1 and STEP2 have performed correctly.
 
 ### Verify Anaconda Installation (STEP1)**  
 
