@@ -38,6 +38,8 @@ Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of optio
 - text readability and sentence complexity measures  
 - nominalization
 
+The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents), at the **individual document** level, and at the **sentence level**.
+
 The NLP Suite also provides a wide range of **pre-processing tools** such as   
 - file type converters from pdf/docx to txt 
 - file mergers and splitters
