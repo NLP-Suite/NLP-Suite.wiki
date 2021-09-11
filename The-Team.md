@@ -5,6 +5,10 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Wei the GitHub repository pages
 - **Wei Dai** (Spring 2021 - Present)  
   Co-developed with Rafael the GitHub repository pages and developed the auto NLP Suite installation; completed the development of the Gensim approach to Topic Modeling; contributed to fixing a number of minor bugs
+- **Siyan Pu** (Fall 2021)  
+  Making contributions to improving various algorithms
+- **Austin Cai** (Fall 2021)  
+  Working on the the DB_SQL_main algorithm
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Matthew Chau** (Spring 2021 - Present)  
