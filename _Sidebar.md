@@ -1,8 +1,8 @@
 [**Home**](https://github.com/NLP-Suite/NLP-Suite/wiki)
 
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)  
-  [**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
-  [**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite)  
+&emsp;[**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
+&emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite)  
 
 [**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team)  
 
