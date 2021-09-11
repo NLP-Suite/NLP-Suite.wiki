@@ -18,7 +18,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 ---
 
-The NLP Suite provides an easy-to-use one-stop solution to many Natural Language Processing (NLP) problems. At its core, it relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for its basic NLP tasks: 
+The NLP Suite provides an easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks. At its core, the NLP Suite relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for: 
 - sentence splitting 
 - lemmatizing 
 - Part-of-Speech (POS) tagging  
@@ -39,7 +39,8 @@ The NLP Suite also provides a wide range of pre-processing tools such as
 - file type converters from pdf/docx to txt 
 - file mergers and splitters
 - file checkers and cleaners
-- spelling checkers
+-- utf-8 compliance checker
+-- spelling checkers
 - document similarities  
 - data handling scripts, such as `database and SQL`
 
