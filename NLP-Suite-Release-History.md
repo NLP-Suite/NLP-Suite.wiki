@@ -1,6 +1,6 @@
 # NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-The current release of the NLP Suite is displayed on every single GUI on the top, left-hand corner of the GUI. The release version should aways be reported when raising a GitHub Issue.  
+The current release of the NLP Suite is displayed on every single GUI on the top, left-hand corner of the GUI. The release version should always be reported when raising a GitHub Issue.  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/release_number.png?raw=true)  
 
@@ -8,6 +8,7 @@ The current release of the NLP Suite is displayed on every single GUI on the top
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 1.5.8 | 9/10/2021 | Fixed a permission error bug in setup executables.|
 | 1.5.7 | 9/9/2021 | Added a check for Anaconda3 in STEP2 of installation for Mac to avoid an installation error when Anaconda3 is already installed.|
 | 1.5.6 | 9/9/2021 | 1. Added TIPS files to several scripts 2. changed location and names of image files displayed in GitHub 3. added reminder in wordcloud 4. improved the installation files.|
 | 1.5.5 | 9/6/2021 | 1. New TIPS files added 2. improved the pip install warning 3. changed file names in Mac setup folder to uniform with Windows file names.|
