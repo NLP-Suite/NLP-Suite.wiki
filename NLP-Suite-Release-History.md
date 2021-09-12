@@ -2,7 +2,7 @@
 
 The current release of the NLP Suite is displayed on every single GUI on the top, left-hand corner of the GUI. The release version should aways be reported when raising a GitHub Issue.  
 
-# NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/NLP_folder_Mac.png?raw=true)  
 
 ---
 
