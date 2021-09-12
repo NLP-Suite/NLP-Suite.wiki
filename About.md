@@ -18,7 +18,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 ---
 
-The NLP Suite provides an easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks. At its core, the NLP Suite relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for a variety of **computational linguistics tasks**: 
+The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. At its core, the NLP Suite relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for a variety of **computational linguistics tasks**: 
 - sentence splitting 
 - lemmatizing 
 - Part-of-Speech (POS) tagging
@@ -27,7 +27,7 @@ The NLP Suite provides an easy-to-use one-stop shop for many Natural Language Pr
 - parser (via several different types of parsing algorithms, PCFG, neural networks, OpenIE)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis).
 
-Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of options for **automatic textual analysis** for  
+Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
 - Subject-Verb-Object (SVO) extractor (based on CoreNLP EnhancedDependencies++ and OpenIE and on SENNA)
@@ -38,7 +38,7 @@ Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of optio
 - text readability and sentence complexity measures  
 - nominalization
 
-The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents), at the **individual document** level, and at the **sentence level**.
+The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents, at the **individual document** level, and at the **sentence level**.
 
 The NLP Suite also provides a wide range of **pre-processing tools** such as   
 - file type converters from pdf/docx to txt 
