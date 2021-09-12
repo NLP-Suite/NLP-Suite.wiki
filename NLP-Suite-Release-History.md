@@ -1,3 +1,5 @@
+# NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
 | 1.5.7 | 9/9/2021 | Added a check for Anaconda3 in STEP2 of installation for Mac to avoid an installation error when Anaconda3 is already installed.|
