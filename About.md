@@ -18,14 +18,15 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 ---
 
-The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. At its core, the NLP Suite relies on [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) for a variety of **computational linguistics tasks**: 
-- sentence splitting 
-- lemmatizing 
+The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. The NLP Suite relies on the freeware [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) to carry out many of these tasks, in particular: 
+- sentence splitting  
+- tokenizing  
+- lemmatizing  
 - Part-of-Speech (POS) tagging
 - DepRel (Dependency Relation)  
 - NER (Named Entity Recognition)
 - parser (via several different types of parsing algorithms, PCFG, neural networks, OpenIE)
-- specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis).
+- specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis)
 
 Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
