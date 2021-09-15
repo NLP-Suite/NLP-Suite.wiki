@@ -3,8 +3,7 @@
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)  
 &emsp;[**What the NLP Suite does**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#What-the-NLP-Suite-does)  
 &emsp;[**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
-&emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-tnew
-o-cite)  
+&emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite)  
 &emsp;[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-Team)  
 
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)  
