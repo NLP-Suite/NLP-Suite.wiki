@@ -68,7 +68,7 @@ The NLP Suite is licensed under a [GNU License Agreement](https://www.gnu.org/li
 
 ## How to Cite  
 
-Franzosi, Roberto. 2020. NLP Suite: A collection of natural language processing tools GitHub: https://github.com/NLP-Suite/NLP-Suite.  
+Franzosi, Roberto. 2020. NLP Suite: A collection of natural language processing and visualization tools GitHub: https://github.com/NLP-Suite/NLP-Suite.  
 
 The following papers are based on the NLP Suite tools: 
 - Franzosi, Roberto. 2020. "What’s in a Text? Bridging the Gap Between Quality and Quantity in the Digital Era." *Quality & Quantity*. DOI: https://doi.org/10.1007/s11135-020-01067-6  
