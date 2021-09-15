@@ -12,4 +12,4 @@
 
 [**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))  
 
-[**What's new in this release & release history**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)  
+[**New in this release & release history**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)  
