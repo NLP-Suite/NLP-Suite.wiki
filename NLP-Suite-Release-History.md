@@ -8,6 +8,7 @@ The current release version of the NLP Suite is displayed on every single GUI on
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 1.6.1 | 9/16/2021 | Improved the release version user message. | 
 | 1.6.0 | 9/15/2021 | 1. Added files under lib/OpenIE for SVO extraction; 2. Added the release_version.txt file under lib and the relative code in GUI_util to read the version_number in order to allow GitHub to check the version_number the user is using and compare it against the version on GitHub; 3. completed the redesign of reminders_util to take the messages of all reminders from reminders_util and to allow automatic rewriting of reminders messages that differ from the ones listed in reminders_util. 4. Added a version number check that gives a warning when the software version is not the latest.  5. Fixed a few issues in STEP2 installation. 6. The shortcut is now NLP instead of nlp (Mac users will have to run remove/add shortcut again). |
 | 1.5.9 | 9/12/2021 | 1. Added GitHub image files 2. added error trapping for Gensim 4.0 version for Mallet and added a reminder. |
 | 1.5.8 | 9/10/2021 | Fixed a permission error bug in setup executables.|
