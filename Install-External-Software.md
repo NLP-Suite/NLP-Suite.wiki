@@ -25,7 +25,9 @@ For Mallet installation location, see the warning instruction below under MALLET
 
   Several scripts in the NLP Suite (e.g., Stanford CoreNLP, Ngram Viewer, Sentence complexity, WordNet) are written in Java. You will need to download 
   and install the Java Standard Edition (SE) Development Kit **JDK** from the Oracle Java website. Currently, CoreNLP requires a Java release at least 
-  8 or above, although ... **Stanford CoreNLP seems to work best with JAVE JDK 8**).  
+  8 or above, although ... **Stanford CoreNLP seems to work best with JAVA JDK 8**.  
+
+**Install JAVA JDK 8**  
 
   **STEP 1** JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
