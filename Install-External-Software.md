@@ -54,7 +54,7 @@ For Mallet installation location, see the warning instruction below under MALLET
   ![JAVA download](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/JAVA7_download.png?raw=true)  
   **STEP 11** The downloaded file is an executable file, of type exe. Just click on it to install JAVA JDK.  
 
-To insure and test that you installed **Java JDK 8**, go to command prompt/terminal and type
+To ensure and test that you installed **Java JDK 8**, go to command prompt/terminal and type
 **Java - version**  
 
   ![JAVA download](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/JAVA8_version.png?raw=true)  
