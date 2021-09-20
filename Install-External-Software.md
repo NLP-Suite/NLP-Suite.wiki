@@ -32,7 +32,7 @@ For Mallet installation location, see the warning instruction below under MALLET
   **STEP 1** JAVA JDK [Download here](https://www.oracle.com/java/technologies/javase-downloads.html)  
   When the Oracle JAVA page opens  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/JAVA1.png?raw=true)  
-  **STEP 2** scroll down to JAVA SE 8 and click on JDK Download (item circled in the picture). **Java 8 seems to work best with Stanford CoreNLP.**  
+  **STEP 2** scroll down to **JAVA SE 8** and click on JDK Download (item circled in the picture). **Java 8 seems to work best with Stanford CoreNLP.**  
   ![JAVA](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/JAVA2.png?raw=true)  
   **STEP 3** When the new JAVA JDK opens, you will need to scroll down and select the Java JDK version appropriate for your machine (Windows or Mac).  
   ![JAVA for Mac](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/JAVA3.png?raw=true)  
