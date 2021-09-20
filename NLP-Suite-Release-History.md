@@ -8,6 +8,7 @@ The current release version of the NLP Suite is displayed on every single GUI on
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 1.6.3 | 9/20/2021 | Added a check and reminder for Java JDK 8 when running Stanford CoreNLP annotators. |
 | 1.6.2 | 9/19/2021 | Completely rewritten the Python wordclouds GUI with many user options. |
 | 1.6.1 | 9/16/2021 | Improved the release version user message. | 
 | 1.6.0 | 9/15/2021 | 1. Added files under lib/OpenIE for SVO extraction; 2. Added the release_version.txt file under lib and the relative code in GUI_util to read the version_number in order to allow GitHub to check the version_number the user is using and compare it against the version on GitHub; 3. completed the redesign of reminders_util to take the messages of all reminders from reminders_util and to allow automatic rewriting of reminders messages that differ from the ones listed in reminders_util. 4. Added a version number check that gives a warning when the software version is not the latest.  5. Fixed a few issues in STEP2 installation. 6. The shortcut is now NLP instead of nlp (Mac users will have to run remove/add shortcut again). |
