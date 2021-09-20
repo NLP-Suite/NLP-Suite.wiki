@@ -1,4 +1,4 @@
-The NLP Suite relies on a set of **external freeware software** to run specialized algorithms. You will need to download and install each package, as shown below. Once installed, in the NLP_menu_main GUI you can setup each package to let the NLP Suite know where each package is saved on your machine (you will only need to do this once).   
+The NLP Suite relies on a set of **external freeware software** to run specialized algorithms. Without Java and Stanford CoreNLP you will not be able to do much with the NLP Suite.
 
 ![NLP Suite software check](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/external_software_check.png?raw=true)  
 
@@ -9,7 +9,9 @@ The NLP Suite relies on a set of **external freeware software** to run specializ
 - [WordNet](#WordNet)
 - [Gephi](#Gephi)
 - [Google Earth Pro](#google-earth-pro)
-- [Microsoft C++](#Microsoft-C)
+- [Microsoft C++](#Microsoft-C)  
+
+You will need to download and install each package, as shown below. Once installed, in the NLP_menu_main GUI you can setup each package to let the NLP Suite know where each package is saved on your machine (you will only need to do this once).   
 
 #### Where To Install External Software
 
