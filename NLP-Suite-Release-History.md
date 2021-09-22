@@ -4,8 +4,6 @@ The current release version of the NLP Suite is displayed on every single GUI on
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/release_number.png?raw=true)  
 
----
-
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
 | 1.6.5 | 9/22/2021 | 1. Added further checks on Java and Stanford CoreNLP; 2. Added reminders to SVO and Stanford CoreNLP GUIs; 3. Changed file type of SQL queries saved and imported in DB_SQL_main from .txt to .sql |
