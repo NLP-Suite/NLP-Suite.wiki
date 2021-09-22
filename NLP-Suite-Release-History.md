@@ -8,6 +8,7 @@ The current release version of the NLP Suite is displayed on every single GUI on
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 1.6.5 | 9/22/2021 | 1. Added further checks on Java and Stanford CoreNLP; 2. Added reminders to SVO and Stanford CoreNLP GUIs; 3. Changed file type of SQL queries saved and imported in DB_SQL_main from .txt to .sql |
 | 1.6.4 | 9/21/2021 | 1. Changed the CoreNLP annotator for OpenIE output; 2. Changed the release version check function. |
 | 1.6.3 | 9/20/2021 | Added a check and reminder for Java JDK 8 when running Stanford CoreNLP annotators. |
 | 1.6.2 | 9/19/2021 | Completely rewritten the Python wordclouds GUI with many user options. |
