@@ -2,10 +2,10 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
-| 1.6.8 | 9/23/2021 | 1. Fixed minor filenaming issues when running SVO with all options ticked; 2. Added a check for internet connection when checking the latest release of the NLP Suite on GitHub |
-| 1.6.7 | 9/23/2021 | 1. Fixed circular import; 2. Fixed coref file naming problem |
-| 1.6.6. | 9/22/2021 |  1. Added the option of opening the wiki page on what is new in a new release of the NLP Suite when firing up the NLP Suite; 2. Added the utf_8 and % check options in Stanford_CoreNLP_main; 3. Added the % sign check (and replace) in Stanford_CoreNLP_annotator_util to avoid breaking the annotator's code 4. Added reminders to improve the user interface |
-| 1.6.5 | 9/22/2021 | 1. Added further checks on Java and Stanford CoreNLP; 2. Added reminders to SVO and Stanford CoreNLP GUIs; 3. Changed file type of SQL queries saved and imported in DB_SQL_main from .txt to .sql |
+| 1.6.8 | 9/23/2021 | 1. Fixed minor file naming issues when running SVO with all options ticked; 2. Added a check for internet connection when checking the latest release of the NLP Suite on GitHub. |
+| 1.6.7 | 9/23/2021 | 1. Fixed circular import; 2. Fixed coref file naming problem. |
+| 1.6.6. | 9/22/2021 |  1. Added the option of opening the wiki page on what is new in a new release of the NLP Suite when firing up the NLP Suite; 2. Added the utf_8 and % check options in Stanford_CoreNLP_main; 3. Added the % sign check (and replace) in Stanford_CoreNLP_annotator_util to avoid breaking the annotator's code 4. Added reminders to improve the user interface. |
+| 1.6.5 | 9/22/2021 | 1. Added further checks on Java and Stanford CoreNLP; 2. Added reminders to SVO and Stanford CoreNLP GUIs; 3. Changed file type of SQL queries saved and imported in DB_SQL_main from .txt to .sql. |
 | 1.6.4 | 9/21/2021 | 1. Changed the CoreNLP annotator for OpenIE output; 2. Changed the release version check function. |
 | 1.6.3 | 9/20/2021 | Added a check and reminder for Java JDK 8 when running Stanford CoreNLP annotators. |
 | 1.6.2 | 9/19/2021 | Completely rewritten the Python wordclouds GUI with many user options. |
