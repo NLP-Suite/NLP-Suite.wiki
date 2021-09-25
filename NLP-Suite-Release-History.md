@@ -2,6 +2,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.6.9 | 9/25/2021 | 1. Added test for memory size; 2. Improved the user interface with memory issues with new reminders TIPS and automatic checks; 3. Added the function to compute sentence length for files and added the widget to the Stanford CoreNLP and SVO scripts; 4. Improved I/O in DB_SQL_main. |
 | 1.6.8 | 9/23/2021 | 1. Fixed minor file naming issues when running SVO with all options ticked; 2. Added a check for internet connection when checking the latest release of the NLP Suite on GitHub. |
 | 1.6.7 | 9/23/2021 | 1. Fixed circular import; 2. Fixed coref file naming problem. |
 | 1.6.6 | 9/22/2021 |  1. Added the option of opening the wiki page on what is new in a new release of the NLP Suite when firing up the NLP Suite; 2. Added the utf_8 and % check options in Stanford_CoreNLP_main; 3. Added the % sign check (and replace) in Stanford_CoreNLP_annotator_util to avoid breaking the annotator's code 4. Added reminders to improve the user interface. |
