@@ -2,6 +2,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.7.0 | 9/26/2021 | 1. Added a test for Java 64-Bits; 2. Completely restructured the WordNet GUI to make it far more user friendly; 3. Updated the WordNet TIPS |  
 | 1.6.9 | 9/25/2021 | 1. Added test for memory size; 2. Improved the user interface with memory issues with new reminders TIPS and automatic checks; 3. Added the function to compute sentence length for files and added the widget to the Stanford CoreNLP and SVO scripts; 4. Improved I/O in DB_SQL_main. |
 | 1.6.8 | 9/23/2021 | 1. Fixed minor file naming issues when running SVO with all options ticked; 2. Added a check for internet connection when checking the latest release of the NLP Suite on GitHub. |
 | 1.6.7 | 9/23/2021 | 1. Fixed circular import; 2. Fixed coref file naming problem. |
