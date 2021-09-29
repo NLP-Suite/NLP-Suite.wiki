@@ -2,6 +2,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.7.2 | 9/28/2021 | Fixed missing 'and' in if statement. |
 | 1.7.1 | 9/28/2021 | 1. Added a single widget for pre-processing tools in all Stanford CoreNLP GUIs; 2. Added widgets to all Stanford CoreNLP GUIs to allow user control of document size and max sentence length; 3. Edited the Stanford_CoreNLP_annotator to process the new parameters; 4. Added a check for sentence length in all the annotators of the Stanford_CoreNLP_annotator_util and remind the user when sentence length exceeds 100 words/tokens; 5. Modified the GIS GUI to simplify geocoding and mapping; 6. A backup files option was added to all algorithms that modify original corpus files (e.g., ASCII converter). |  
 | 1.7.0 | 9/26/2021 | 1. Added a test for Java 64-Bits; 2. Completely restructured the WordNet GUI to make it far more user friendly; 3. Updated the WordNet TIPS. |  
 | 1.6.9 | 9/25/2021 | 1. Added test for memory size; 2. Improved the user interface with memory issues with new reminders TIPS and automatic checks; 3. Added the function to compute sentence length for files and added the widget to the Stanford CoreNLP and SVO scripts; 4. Improved I/O in DB_SQL_main. |
