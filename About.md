@@ -71,7 +71,10 @@ The NLP Suite is licensed under a [GNU License Agreement](https://www.gnu.org/li
 
 Franzosi, Roberto. 2020. NLP Suite: A collection of natural language processing and visualization tools GitHub: https://github.com/NLP-Suite/NLP-Suite/wiki.  
 
-The following papers are based on the NLP Suite tools: 
+The following papers are based on the NLP Suite tools.  
+
+** Published papers**:  
+
 - Franzosi, Roberto. 2020. "What’s in a Text? Bridging the Gap Between Quality and Quantity in the Digital Era." Quality & Quantity. DOI: https://doi.org/10.1007/s11135-020-01067-6  
 - Franzosi, Roberto, Wenqin Dong, Yilin Dong. 2021. "Qualitative and Quantitative Research in the Humanities and Social Sciences: How Natural Language Processing (NLP) Can Help." Quality & Quantity. DOI: 10.1007/s11135-021-01235-2  
 - Franzosi, Roberto. 2021. "Of Narrative Time and Space: Geography Meets History in the Digital Era via Linguistics.” Digital Scholarship in the Humanities. DOI: 10.1093/llc/fqab090  
@@ -80,11 +83,3 @@ The following papers are based on the NLP Suite tools:
 
 - Franzosi, Roberto, Wenqin Dong, Ziyang Hu, Gabriel Wang. 2020. "Automatic Information Extraction of the Narrative Elements Who, What, When, and Where." Unpublished manuscript.  
 - Franzosi, Roberto, Wenqin Dong, Alberto Purpura. 2020. "The Shape of Stories." Unpublished manuscript.'  
-
-- Franzosi, Roberto. 2020. "What’s in a Text? Bridging the Gap Between Quality and Quantity in the Digital Era." *Quality & Quantity*. DOI: https://doi.org/10.1007/s11135-020-01067-6  
-- Franzosi, Roberto. 2021. "Of Narrative Time and Space: Geography Meets History in the Digital Era via Linguistics." *Digital Scholarship in the Humanities*. DOI: 10.1093/llc/fqab090  
-- Franzosi, Roberto, Wenqin Dong, Yilin Dong. 2021. "Qualitative and Quantitative Research in the Humanities and Social Sciences: How Natural Language Processing (NLP) Can Help." *Quality & Quantity*. In press.  
-
-**Unpublished papers**:  
-- Franzosi, Roberto, Wenqin Dong, Ziyang Hu, Gabriel Wang. 2020. "Automatic Information Extraction of the Narrative Elements Who, What, When, and Where." Unpublished manuscript.
-- Franzosi, Roberto, Wenqin Dong, Alberto Purpura. 2020. "The Shape of Stories." Unpublished manuscript.
