@@ -2,7 +2,7 @@
 - [What the NLP Suite does](#What-the-NLP-Suite-does)  
   - [Unique Selling Proposition (USP)](#Unique-Selling-Proposition-USP)  
 - [License](#License)  
-- [How to Cite](#How-to-Cite)  
+- [How to Cite the NLP Suite](#How-to-Cite)  
 
 ## Mission Statement & Target Audience
 
