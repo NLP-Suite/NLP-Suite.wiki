@@ -2,6 +2,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.7.5 | 10/3/2021 | 1. Fixed a bug in the display of Sentence ID in the NER annotator; 2. Fixed a bug in GIS script caused by input csv files with blank rows (blank Document ID field). |
 | 1.7.4 | 10/3/2021 | 1. Added a Visualization GUI with the options of visualizing network graphs via Gephi (to be completed); 2. Fixed a bug in IO_CoNLL_util for sent_str = sent_str + " " + str(row[1]). |
 | 1.7.3 | 10/3/2021 | 1. Completed the work for full stop . added to paragraphs missing end-of-paragraph punctuation; 2. Completed the work for removing blank lines from documents; 3. allowed the use of a single input file when computing n-grams in the VIEWER GUI; 4. dictionary annotate function in annotatator_gender_dictionary script must go through CoreNLP_annotator for NER; the new approach needs to be completed! 5. Added a reminder in WordNet_main about the stative and possession aggregated categories; 6. Added a reminder about CoreNLP Server is shutting down; 7. Added a check for empty txt files; 8. Added the export of a CoreNLP json file as a txt file; 9. Fixed a misspelling error NER_oututFilename in GIS_main; 10. edited all setup_Mac and setup_Windows bat/command files to make them more user friendly. |
 | 1.7.2 | 9/28/2021 | Fixed missing 'and' in if statement. |
