@@ -3,7 +3,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
-| 1.7.8 | 10/7/2021 | 1. Rewrote the main GIS scripts; 2. Improved the display of the CoreNLP quote annotator, to include sentence ID; 3. Simplified the code of CoreNLP_main. |
+| 1.7.8 | 10/7/2021 | 1. Rewrote the main GIS scripts; 2. Improved the display of the CoreNLP quote annotator, to include speaker and sentence ID; 3. Simplified the code of CoreNLP_main. |
 | 1.7.7 | 10/4/2021 | 1. Fixed a bug in the gender annotator GUI when annotating first names by dictionary values; 2. added more reminders for various options in Stanford CoreNLP. |
 | 1.7.6 | 10/3/2021 | Fixed a bug in GIS Google Earth Pro GUI due to the wrong order of arguments. |
 | 1.7.5 | 10/3/2021 | 1. Fixed a bug in the display of Sentence ID in the NER annotator; 2. Fixed a bug in GIS script caused by input csv files with blank rows (blank Document ID field). |
