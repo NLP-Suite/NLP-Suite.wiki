@@ -1,7 +1,7 @@
 # NLP Suite
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
-Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to download the complete current release of the NLP Suite package. Please, read carefully the **[installation instructions](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)**.  
+Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to download the complete current release of the NLP Suite package. Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)** for **installation instructions**.  
 
 ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
