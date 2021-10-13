@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.8.0 | 10/13/2021 | 1. Changed O/A to O in the SVO scripts; 2. Added split option for a merged coreferenced file; 3. Edited the split function for greater user information. |
 | 1.7.9 | 10/12/2021 | 1. Setup stringent checks to the GIS_main pipeline; 2. Edited SVO and GIS scripts to deal with multiple locations listed in SVO output for the same sentence; 3. Added the option of splitting filenames by embedded items in the file_manager_main; 4. Added a CoreNLP coreference GUI to allow for manual coreference of previously manually coreferenced files; 5. rewrote the readme files in txt format rather than md format. | 
 | 1.7.8 | 10/7/2021 | 1. Rewrote the main GIS scripts; 2. Improved the display of the CoreNLP quote annotator, to include speaker and sentence ID; 3. Simplified the code of CoreNLP_main. |
 | 1.7.7 | 10/4/2021 | 1. Fixed a bug in the gender annotator GUI when annotating first names by dictionary values; 2. added more reminders for various options in Stanford CoreNLP. |
