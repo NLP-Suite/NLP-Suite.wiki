@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |  
+| 1.8.2 | 10/15/2021 | 1. Fixed a bug in SVO GUI to allow for manual coreference of single files; 2. Improved the Excel chart display; 3. Improved output display in file_manager_main.py; 4. Added the Quote annotator to the CoreNLP annotators in Stanford_CoreNLP_main; 5. Added several Excel charts in the Stanford_CoreNP_annotator_utilfor every type of annotator; 6. Added Gephi and Google Earth Pro to list of external software in IO_libraries_util; 7. added the check for stanza in wordclouds_util. |
 | 1.8.1 | 10/13/2021 | 1. Corrected the wordclouds_util.py to deal with results of SVO script; 2. In the statistics_txt_util split the Frequency of sentences and words into two different charts to avoid masking due to the different scales. |
 | 1.8.0 | 10/13/2021 | 1. Changed O/A to O in the SVO scripts; 2. Added split option for a merged coreferenced file; 3. Edited the split function for greater user information. |
 | 1.7.9 | 10/12/2021 | 1. Setup stringent checks to the GIS_main pipeline; 2. Edited SVO and GIS scripts to deal with multiple locations listed in SVO output for the same sentence; 3. Added the option of splitting filenames by embedded items in the file_manager_main; 4. Added a CoreNLP coreference GUI to allow for manual coreference of previously manually coreferenced files; 5. rewrote the readme files in txt format rather than md format. | 
