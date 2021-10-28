@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 1.8.9 | 10/28/2021| 1. Fixed a bug in computing time taken by any script (due to a spelling error); for algorithms taking more than an hour, the code would break. |
 | 1.8.8 | 10/28/2021 | 1. Fixed a bug in the selection of external software; 2. implemented a dropdown menu for DBpedia and YAGO in annotator_main to speed up search. |
 | 1.8.7 | 10/27/2021 | 1. uniformed all scripts that extract spatial information to include the NER tag LOCATION; 2. Added the new scripts to compute geographic distances; 3. Added a timeout loop for Nominatim geocoding; 4. doubled the speed of executing the KML function for Google Earth Pro maps; 5. added the files and functions to handle videos. |
 | 1.8.6 | 10/24/2021 | 1. changed the window width of many GUIs to display properly the open file/folder buttons; 2. Skipped processing blank Objects in Gephi in the SVO script; 3. Added the lemmatizing option to SVO; 4. added the display of total time a function/script takes to run; 5. added functions to IO_csv_util.|
