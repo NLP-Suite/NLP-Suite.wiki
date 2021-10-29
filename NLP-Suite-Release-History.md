@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 1.9.0 | 10/29/2021 | 1. Changed the dropdown menus in NLP_main to comboboxes to speedup searches; 2. redesigned the dropdown menu in the annotator GUT (the ontology classes dropdown menus on a Mac would be hidden). |
 | 1.8.9 | 10/28/2021| 1. Fixed a bug in computing time taken by any script (due to a spelling error); for algorithms taking more than an hour, the code would break. |
 | 1.8.8 | 10/28/2021 | 1. Fixed a bug in the selection of external software; 2. implemented a dropdown menu for DBpedia and YAGO in annotator_main to speed up search. |
 | 1.8.7 | 10/27/2021 | 1. uniformed all scripts that extract spatial information to include the NER tag LOCATION; 2. Added the new scripts to compute geographic distances; 3. Added a timeout loop for Nominatim geocoding; 4. doubled the speed of executing the KML function for Google Earth Pro maps; 5. added the files and functions to handle videos. |
