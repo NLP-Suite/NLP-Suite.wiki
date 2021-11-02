@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 1.9.5 | 11/2/2021 | 1. fixed a bug in the NER extractor always missing the last record in an NER list; 2. fixed all GUI width sizes for Mac and Windows. |
 | 1.9.4 | 11/1/2021 | 1. added the SSL certificate check to YAGO; 2. added the hyperlinks to the YAGO output; 3. Eliminated the time estimate in YAGO when processing a directory or an already long algorithm would be even longer. |
 | 1.9.3 | 10/31/2021 | 1. Adjusted the ontology class dropdown menu size for Mac and Windows to avoid overwriting the menu. |
 | 1.9.2 | 10/31/2021 | 1. Trapped a number of errors in the DBpedia script. |
