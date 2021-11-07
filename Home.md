@@ -4,7 +4,7 @@
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to **download the current release** of the NLP Suite package.  
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)** for **installation instructions**.  
 
-![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)
+![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
 ![image](https://i.imgur.com/Z2WtX8S.jpg)
