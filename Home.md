@@ -5,9 +5,9 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)** for **installation instructions**.  
 
 ![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)
-(The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
+(The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)  
 
-![image](https://i.imgur.com/Z2WtX8S.jpg)
+![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-menu.png)
 (The NLP Suite main menu after clicking the Enter NLP Suite button)
 
 ## What is NLP Suite
