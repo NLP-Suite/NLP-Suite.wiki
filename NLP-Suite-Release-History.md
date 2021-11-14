@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 1.9.9 | 11/14/2021 | 1. Changed the display of the sentiment analysis GUI; 2. added the automatic calculation of WordNet verb categories without auxiliaries not to distort the stative and possessive categories; 3. completed the n_gram/co-occ viewer; 4. added greater precision to the GIS pipeline for preferred locations; 5 . fixed a bug in shape of stories due to indentation problem. |
 | 1.9.8 | 11/7/2021 | 1. Completed the merge option in the data_manager algorithm; 2. further improvements to the GUI layouts. |
 | 1.9.7 | 11/6/2021 | 1. Improved some of the GUI layouts; 2. improved the data_manager files (merge option to be completed); 3. added the option of exporting csv fields to a text file in the data manager; 4. fixed a bug with the extract in data manager when the <> and = operators are used in the WHERE clause; 5. added a popup dropdown menu widget. |
 | 1.9.6 | 11/3/2021 | 1. Edited all scripts for the popup messages - Started running, Finished running - moving them to command line/prompt; 2. improved the YAGO algorithm in opening output files. |
