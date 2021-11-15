@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.0.3 | 11/15/2021 | 1. Completed the help messages for ?HELP and ReadMe buttons in the shape of stories GUI. |
 | 2.0.2 | 11/15/2021 | 1. Ooops... fixed a bug in the checking of release history. |
 | 2.0.1 | 11/15/2021 | 1. Improved the warning messages in the shape of stories; 2. fixed a bug in the checking of release history. |
 | 1.9.9 | 11/14/2021 | 1. Changed the display of the sentiment analysis GUI; 2. added the automatic calculation of WordNet verb categories without auxiliaries not to distort the stative and possessive categories; 3. completed the n_gram/co-occ viewer; 4. added greater precision to the GIS pipeline for preferred locations; 5 . fixed a bug in shape of stories due to indentation problem. |
