@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.0.4 | 11/19/2021 | 1. added wn to the list of packages needed by nominalization as a dependency of pywsd. |
 | 2.0.4 | 11/17/2021 | 1. Further improved the messages in the shape of stories GUI; 2. added a newer release of Gensim Word2Vec; 3. changed the output of the Stanford CoreNLP parser from CoNLL-X to CoNLL-U; 4. fixed a bug on the sentiment analysis GUI; 5. improved the processing of location names in Stanford_CoreNLP_annotatorr_util for ities, followed by states and country and states followed by country. |
 | 2.0.3 | 11/15/2021 | 1. Completed the help messages for ?HELP and ReadMe buttons in the shape of stories GUI. |
 | 2.0.2 | 11/15/2021 | 1. Ooops... fixed a bug in the checking of release history. |
