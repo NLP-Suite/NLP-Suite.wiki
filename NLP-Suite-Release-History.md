@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.0.7 | 11/21/2021 | 1. Simplified the Nominalization script, to avoid a huge output file when processing large corpora. |
 | 2.0.6 | 11/20/2021 | 1. Fixed a potential infinite loop in the function process_json_ner of Stanford_CoreNLP_annotator; 2. added a TIPS file "Geocoding: How to Improve Nominatim" to all scripts that geocode (GIS_main, Google_Earth_Pro_main, SVO_main). |
 | 2.0.5 | 11/19/2021 | 1. added wn to the list of packages needed by nominalization as a dependency of pywsd. |
 | 2.0.4 | 11/17/2021 | 1. Further improved the messages in the shape of stories GUI; 2. added a newer release of Gensim Word2Vec; 3. changed the output of the Stanford CoreNLP parser from CoNLL-X to CoNLL-U; 4. fixed a bug on the sentiment analysis GUI; 5. improved the processing of location names in Stanford_CoreNLP_annotatorr_util for ities, followed by states and country and states followed by country. |
