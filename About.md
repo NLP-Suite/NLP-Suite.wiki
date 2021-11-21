@@ -81,5 +81,5 @@ The following papers are based on the NLP Suite tools.
 
 **Unpublished papers**:  
 
-- Franzosi, Roberto, Wenqin Dong, Ziyang Hu, Gabriel Wang. 2020. "Automatic Information Extraction of the Narrative Elements Who, What, When, and Where." Unpublished manuscript.  
-- Franzosi, Roberto, Wenqin Dong, Alberto Purpura. 2020. "The Shape of Stories." Unpublished manuscript.'  
+- Franzosi, Roberto, Wenqin Dong, Ziyang Hu, Wei Dai, Rafael Piloto, Gabriel Wang. 2020. "Automatic Information Extraction and Visualization of the Narrative Elements Who, What, When, and Where." Unpublished manuscript.  
+- Franzosi, Roberto, Wenqin Dong, Alberto Purpura. 2020. "The Shape of Stories." Unpublished manuscript.  
