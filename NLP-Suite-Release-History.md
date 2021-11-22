@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.0.8 | 11/22/2021 | 1. Rewrote all the CoNLL analyzer functions (except verb modality) for speed. |
 | 2.0.7 | 11/21/2021 | 1. Simplified the Nominalization script, to avoid a huge output file when processing large corpora. |
 | 2.0.6 | 11/20/2021 | 1. Fixed a potential infinite loop in the function process_json_ner of Stanford_CoreNLP_annotator; 2. added a TIPS file "Geocoding: How to Improve Nominatim" to all scripts that geocode (GIS_main, Google_Earth_Pro_main, SVO_main). |
 | 2.0.5 | 11/19/2021 | 1. added wn to the list of packages needed by nominalization as a dependency of pywsd. |
