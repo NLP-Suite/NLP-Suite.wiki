@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.1.0 | 11/23/2021 | 1. Added an interactive plot to Word2Vec results, although a simple one for now. |
 | 2.0.9 | 11/23/2021 | 1. Completed the work on the CoNLL table analyzer to include verb modality. |
 | 2.0.8 | 11/22/2021 | 1. Rewrote all the CoNLL analyzer functions (except verb modality) for speed. |
 | 2.0.7 | 11/21/2021 | 1. Simplified the Nominalization script, to avoid a huge output file when processing large corpora. |
