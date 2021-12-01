@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.2.4 | 12/01/2021 | 1. Further improved the help messages for I/O set up and software setup; 2. Banned the possibility of setting up the output files directory inside the NLP Suite directory. |
 | 2.2.3 | 12/01/2021 | 1. Completed the GUI displays, HELP, and Reminders to give users control over the I/O config files; 2. Completed the pipeline to open the CoNLL table analyzer GUI after running the CoreNLP parser; 3. Completed the pipeline to open the Shape of stories GUI after running the Stanford CoreNLP Sentiment Analysis algorithm in the Sentiment Analysis GUI. |
 | 2.2.2 | 11/30/2021 | 1. Fixed 'startTime' not defined error in whats_in_your_corpus_main.py; 2. Edited the NLP_menu_main GUI for default I/O and external software to give users greater control of these options. |
 | 2.1.1 | 11/29/2021 | 1. Edited all output filenames in SVO; 2. Edited the output filename in the extract data_manager_util function; 3. Edited a bug in SVO when calling the GIS_pipeline; 4. added reminder in SVO when no records are produced; 5. added videos to the NLP_menu_main. |
