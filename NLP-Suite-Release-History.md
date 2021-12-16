@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.1.6 | 12/16/2021 | 1. Improved the visual display of the NLP_welcome_main and NLP_menu_main GUIs; 2. added reminder on default number of topics for MALLET and Gensim topic modelling. |
 | 2.1.5 | 12/14/2021 | 1. Completely rewrote the approach to config files, from txt to csv, thus modifying every single _main script. |
 | 2.1.4 | 12/01/2021 | 1. Further improved the help messages for I/O set up and software setup; 2. Banned the possibility of setting up the output files directory inside the NLP Suite directory. |
 | 2.1.3 | 12/01/2021 | 1. Completed the GUI displays, HELP, and Reminders to give users control over the I/O config files; 2. Completed the pipeline to open the CoNLL table analyzer GUI after running the CoreNLP parser; 3. Completed the pipeline to open the Shape of stories GUI after running the Stanford CoreNLP Sentiment Analysis algorithm in the Sentiment Analysis GUI. |
