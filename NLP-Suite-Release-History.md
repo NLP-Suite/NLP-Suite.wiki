@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.1.7 | 12/20/2021 | 1. Fixed the bug in the CoreNLP_annotator processing of filenames with embedded dates so so to make possible dynamic Google Earth Pro maps; 2. added extensive help messages to the various GIS scripts that can processes dates embedded in filenames. |
 | 2.1.6 | 12/16/2021 | 1. Improved the visual display of the NLP_welcome_main and NLP_menu_main GUIs; 2. added reminder on default number of topics for MALLET and Gensim topic modelling. |
 | 2.1.5 | 12/14/2021 | 1. Completely rewrote the approach to config files, from txt to csv, thus modifying every single _main script. |
 | 2.1.4 | 12/01/2021 | 1. Further improved the help messages for I/O set up and software setup; 2. Banned the possibility of setting up the output files directory inside the NLP Suite directory. |
