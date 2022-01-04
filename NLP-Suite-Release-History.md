@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.2.0 | 1/4/2022 | 1. When processing coref with an input directory, the filename is correctly processed; 2. The coref function displays the number of pronouns processed and pronouns coreferenced. |
 | 2.1.9 | 12/28/2021 | 1. Added the processing of locations in SVO with OpenIE; 2. Added an automatic NLP Suite update (update_util) thus eliminating the scripts update_auto_NLP-Suite.command and update_auto_NLP-Suite.bat; 3. fixed the bug of Coref + SVO with an input directory. |
 | 2.1.8 | 12/21/2021 | 1. Uniformed all config filenames in all _main scripts. |
 | 2.1.7 | 12/20/2021 | 1. Fixed the bug in the CoreNLP_annotator processing of filenames with embedded dates so so to make possible dynamic Google Earth Pro maps; 2. added extensive help messages to the various GIS scripts that can processes dates embedded in filenames. |
