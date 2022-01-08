@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.2.3 | 1/8/2022 | 1. Created new GUIs for knowledge graphs (DBpedia, YAGO, WordNet) and for various types of HTML annotators that will produce HTML files in output from a txt file(s) in input. Several files were renamed to reflect the changes. |
 | 2.2.2 | 1/6/2022 | 1. Added reminders to the CoNLL table analyzer and to the SVO algorithms. |
 | 2.2.1 | 1/5/2022 | 1. Corrected the GUI size of IO_setup_main.py; 2. Added a ; to each PERSON & NER normalized date in the SVO output so that they can be processed separately; 3. changed the filter/lemmatize functions for SVO to make them much faster. |
 | 2.2.0 | 1/4/2022 | 1. When processing coref with an input directory, the filename is correctly processed; 2. The coref function displays the number of pronouns processed and pronouns coreferenced. |
