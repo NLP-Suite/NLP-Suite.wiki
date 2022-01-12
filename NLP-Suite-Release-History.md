@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.2.6 | 1/12/2022 | 1. Added the option of running the CoreNLP quote annotator with either double or single quotes; 2. added the display of existing config options in IO_setup_main. |
 | 2.2.5 | 1/9/2022 | 1. Edited the STEP2-install_NLP-Suite file in setup eliminating quotes that were causing problems; 2. Implemented the new Gephi functions in visualization_main. |
 | 2.2.4 | 1/9/2022 | 1. Rewrote the CoNLL table search functions to account correctly for enhanced dependencies; 2.  Added a reminder for verb modality and fixed a bug when computing verbs and function words from the style_analysis GUI. |
 | 2.2.3 | 1/8/2022 | 1. Created new GUIs for knowledge graphs (DBpedia, YAGO, WordNet) and for various types of HTML annotators that will produce HTML files in output from txt file(s) in input. Several files were renamed to reflect the changes. |
