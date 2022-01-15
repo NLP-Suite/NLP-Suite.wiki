@@ -4,7 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 2.2.8 | 1/15/2022 | 1. Added the auto_update option in STEP2 for Windows; 2. Improved the GUI display of CoNLL_table_analyzer for Mac & Windows. |
+| 2.2.8 | 1/15/2022 | 1. Added the auto_update option in STEP2 for Windows and eliminated the manual update for bot Mac and Windows; 2. Improved the GUI display of CoNLL_table_analyzer for Mac & Windows. |
 | 2.2.7 | 1/14/2022 | 1. Changed the menu fields in CoNLL_table_analyzer from tk.menu to ttk.combobox to allow muc faster search of POS and Deprel tags; 2. in SVO added the display of a chart of of personal pronouns and a reminder to the user to run the CoreNLP coref annotator. |
 | 2.2.6 | 1/12/2022 | 1. Added the option of running the CoreNLP quote annotator with either double or single quotes; 2. added the display of existing config options in IO_setup_main. |
 | 2.2.5 | 1/9/2022 | 1. Edited the STEP2-install_NLP-Suite file in setup eliminating quotes that were causing problems; 2. Implemented the new Gephi functions in visualization_main. |
