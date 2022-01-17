@@ -50,7 +50,7 @@ If the conda activate NLP command gives you an error, you most likely did not ru
 
    Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
 
-   ![image](https://user-images.githubusercontent.com/79026295/115375823-26a13000-a19c-11eb-98cc-6726e3eaf7b8.png)  
+   ![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)  
    (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
 
 ---
