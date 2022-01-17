@@ -107,7 +107,7 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ### Run setup_auto_update/update  
 
-The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, the NLP Suite will check for the latest GitHub release and automatically update the NLP Suite every time you exit the NLP Suite main GUI.  
+The NLP Suite is continuously updated by the development team and made available on GitHub. To ensure that you are always running the latest release of the NLP Suite, the script will check for the latest release and automatically update every time you exit the NLP Suite main GUI.  
 
 **The update feature relies on Git. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
