@@ -13,7 +13,7 @@
   - [zsh vs bash](#zsh-vs-bash)
   - [Developer cannot be verified warning](#Developer-cannot-be-verified-warning)
 - [Troubleshooting Windows](#troubleshooting-windows)
-  - [https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software/_edit](#Microsoft-C)
+  - [Microsoft C++](#Microsoft-C)
 
 ---
 
