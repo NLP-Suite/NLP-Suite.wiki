@@ -1,6 +1,6 @@
 The NLP Suite relies on a set of **external freeware software** to run specialized algorithms. Without Java and Stanford CoreNLP you will not be able to do much with the NLP Suite.  
 
-**When you first run the NLP Suite, you will be directed to the appropriate websites for downloading external software but... if you can also follow the instructions on this page to download the various required pieces of software.**
+**When you first run the NLP Suite, you will be directed to the appropriate websites for downloading external software but... you can also follow the instructions on this page to download the various required pieces of software.**
 
 - [JAVA JDK](#JAVA-JDK)
 - [Stanford CoreNLP](#Stanford-CoreNLP)
