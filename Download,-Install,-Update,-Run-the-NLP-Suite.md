@@ -107,14 +107,9 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ### Run setup_auto_update/update  
 
-The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, run the `update_NLP-Suite_auto.command` (Mac) or `update_NLP-Suite_auto.command` (Mac) or `update_NLP-Suite.bat` (Windows) or `update_NLP-Suite.bat` (Windows). The two commands are **mutually exclusive**. Run one or the other.  
+The NLP Suite is continuously updated by the development team. To ensure that you are always running the latest release of the NLP Suite available on GitHub, the NLP Suite will check for the latest GitHub release and automatically update the NLP Suite every time you exit the NLP Suite main GUI.  
 
-**Both update features rely on Git. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
-
-- update_NLP-Suite_auto.command (Mac) or update_NLP-Suite_auto.bat (Windows)   
-  You need to run this command only once. **The latest release of NLP Suite will be checked on GitHub and updated automatically every time you exit the NLP Suite.**  
-- update_NLP-Suite.command (Mac) or update_NLP-Suite.bat (Windows) 
-  Run this command if you do not want to check for updates automatically. The command will check and update the NLP Suite only when you run it. But... you will need to remember to run it!  
+**The update feature relies on Git. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
 ---
 
