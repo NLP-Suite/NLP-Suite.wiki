@@ -106,4 +106,4 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ### Microsoft C++  
 
-Some of the Python packages (e.g. SENNA or wordclouds) require the freeware (Community edition) Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the wiki section [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software/###Microsoft C++) under **Installing External Software**.
+Some of the Python packages (e.g. SENNA or wordclouds) require the freeware (Community edition) Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the wiki section [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software#Microsoft-C) under **Installing External Software**.
