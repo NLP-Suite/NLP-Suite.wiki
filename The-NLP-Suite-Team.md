@@ -2,9 +2,9 @@
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
 - **Wei Dai** (Spring 2021 - Present)  
-  Co-developed with Rafael the GitHub repository pages; developed the auto NLP Suite installation scripts; completed the development of the Gensim approach to - **Rafael Piloto** (Spring 2021 - Present)  
-  Co-developed with Wei the GitHub repository pages
-Topic Modeling; contributed to fixing a number of minor bugs
+  Co-developed with Rafael the GitHub repository pages; developed the auto NLP Suite installation scripts; completed the development of the Gensim approach to topic modeling; contributed to fixing a number of minor bugs  
+- **Rafael Piloto** (Spring 2021 - Present)  
+  Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs  
 - **Mino Cha** (Spring 2022 - Present)  
   Working on checking and developing various measures of style
 - **Chen Gong** (Fall 2021 - Present)  
