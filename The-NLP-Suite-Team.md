@@ -12,7 +12,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Tony Chen Gu** (Spring 2022 - Present)  
   Working on extending the visualization options of the NLP Suite  
 - **Siyan Pu** (Fall 2021)  
-  Making contributions to improving various algorithms
+  Worked improving algorithms for Excel charts  
 - **Austin Cai** (Fall 2021)  
   Worked on the the DB_SQL_main algorithm and N-grams viewer
 - **Ziyang Hu** (Fall 2019 - Present)  
