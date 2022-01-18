@@ -17,15 +17,15 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Worked on the the DB_SQL_main algorithm and N-grams viewer
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
-- **Matthew Chau** (Spring 2021 - Present)  
+- **Matthew Chau** (Spring 2021)  
   Implemented the SENNA parser for SVO extraction
 - **Wenqin Dong** (Spring 2019 - Present)  
   Wrote/improved some of the fundamental scripts behind the NLP Suite: Stanford CoreNLP parser, completed the work for the SVO extraction, completed the work for the shape of stories script, extended the plagiarism function based on Lucene for the social_science_social_research_main
-- **Yilin Dong** (Spring 2018 - Present)  
+- **Yilin Dong** (Spring 2018 - Spring 2019)  
   Greatly improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3, wrote some of the scripts behind the social_science_social_research_main
 - **Angel Xie** (Fall 2020 - Spring 2021)  
   Developed the YAGO knowledge base script; extended the code in the shape of stories script to deal with sentiment analysis output in a single merged file; improved the spelling checker script
-- **Jack Hester** (Fall 2018 - Present)  
+- **Jack Hester** (Fall 2018 - Spring 2019)  
   Laid the foundation work for a GUI approach to the NLP Suite based on tkinter; developed the DBpedia knowledge base annotator; improved the code for Stanford CoreNLP coreference resolution; wrote some of the functions to deal with Stanford CoreNLP document size limits; laid the basic work for GIS visualization in Google Earth; generally worked on fixing bugs
 - **Brett Landau** (Fall 2020)  
   Wrote the database SQL script, several scripts to deal with data handling, and contributed to sharpen a generalized approach to Google Earth mapping
