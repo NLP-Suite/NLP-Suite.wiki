@@ -1,6 +1,12 @@
 [**Join the team!!!**](#Join-the-team) 
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
+- **Mino Cha** (Spring 2022 - Present)  
+  Working on checking and developing various measures of style
+- **Chen Gong** (Fall 2021 - Present)  
+  Extended the CoNLL table search using CoNLL U format; working on generalizing the knowledge graphs DBpedia and YAGO
+- **Tony Chen Gu** (Spring 2022 - Present)  
+  Working on extending the visualization options of the NLP Suite  
 - **Rafael Piloto** (Spring 2021 - Present)  
   Co-developed with Wei the GitHub repository pages
 - **Wei Dai** (Spring 2021 - Present)  
@@ -8,7 +14,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Siyan Pu** (Fall 2021)  
   Making contributions to improving various algorithms
 - **Austin Cai** (Fall 2021)  
-  Working on the the DB_SQL_main algorithm
+  Worked on the the DB_SQL_main algorithm and N-grams viewer
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Matthew Chau** (Spring 2021 - Present)  
