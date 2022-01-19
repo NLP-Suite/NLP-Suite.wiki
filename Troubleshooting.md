@@ -29,14 +29,14 @@ Open a command prompt/terminal and type `conda activate`
   - **Mac**  
     ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Mac.png?raw=true)  
   - **Windows**  
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Windows.png?raw=true)  
+    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/anaconda_OK_Windows.png?raw=true)  
 
 - **Incorrect Anaconda installation**  
   Depending upon your machine, Mac or Windows, if Anaconda is **not correctly installed**, you should see this. Run STEP1 again and look for any errors.
   - **Mac**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Mac.png?raw=true)  
   - **Windows**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Windows.png?raw=true)  
+  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/anaconda_not_OK_Windows.png?raw=true)  
   
 **If something went fundamentally wrong in installing Anaconda in STEP1, you may need to delete Anaconda all together and start over. HOW DO YOU DO THAT? Open command line/prompt and type**  
 rm -rf ~/anaconda  
