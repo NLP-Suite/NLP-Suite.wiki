@@ -38,6 +38,9 @@ Open a command prompt/terminal and type `conda activate`
   - **Windows**  
   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Windows.png?raw=true)  
   
+**If something went fundamentally wrong in installing Anaconda in STEP1, you may need to delete Anaconda all together and start over.**
+rm -rf ~/anaconda
+
 ### **Verify NLP Suite Installation (STEP2)**  
 
 STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail."   
