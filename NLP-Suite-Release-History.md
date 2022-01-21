@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.3.2 | 1/21/2022 | 1. Trapped the wordclouds Wordle error for inactive website; 2. added a button in wordclouds_main to open the png image file. |
 | 2.3.1 | 1/20/2022 | 1. Improved the What's in your corpus GUI; 2. improved the wordclouds GUI adding the option of creating an image via removebp to be used by Muller's Python wordcloud. |
 | 2.3.0 | 1/18/2022 | 1. Added a reminder for WordNet download blocked in Chrome; 2. added several user warnings for software download & installation; 3. added a check and download link to Java JDK when installing Stanford CoreNLP; 4. added a check and download link to Microsoft Visual Studio C++ when installing SENNA for Windows machines; 5. completed the merge function in data_manager_main; 6. fixed the bug of filename error in Stanford_CoreNLP_annotator. |
 | 2.2.9 | 1/16/2022 | 1. Fixed a non-ASCII " issue in STEP2-install_NLP-Suite.ps1 for Windows; 2. extended to Stanford CoreNLP parser the display of a chart of personal pronouns and a reminder to the user to run the CoreNLP coref annotator previously introduced for SVO (release 2.2.7). |
