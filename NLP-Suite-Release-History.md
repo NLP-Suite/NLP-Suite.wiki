@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.3.3 | 1/16/2022 | 1. Updated the release version message to reflect the fact that release versions are now updated automatically; 2. further improved the download and installation of external software; 3. added the option of using a full image, rather than just image contours, for the Python WordCloud package; 4. edited the output filename for the Python WordCloud algorithm to reflect the NLP Suite filenaming criteria; 5. added Gensim 4.0 reminder in the main topic_modeling_gensim_main GUI. |
 | 2.3.2 | 1/21/2022 | 1. Trapped the wordclouds Wordle error for inactive website; 2. added a button in wordclouds_main to open the png image file. |
 | 2.3.1 | 1/20/2022 | 1. Improved the What's in your corpus GUI; 2. improved the wordclouds GUI adding the option of creating an image via removebp to be used by Muller's Python wordcloud. |
 | 2.3.0 | 1/18/2022 | 1. Added a reminder for WordNet download blocked in Chrome; 2. added several user warnings for software download & installation; 3. added a check and download link to Java JDK when installing Stanford CoreNLP; 4. added a check and download link to Microsoft Visual Studio C++ when installing SENNA for Windows machines; 5. completed the merge function in data_manager_main; 6. fixed the bug of filename error in Stanford_CoreNLP_annotator. |
