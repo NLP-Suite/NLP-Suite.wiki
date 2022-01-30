@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.3.7 | 1/30/2022 | 1. Improved I/O setup; 2. Improved user interaction in external software setup. |
 | 2.3.6 | 1/29/2021 | 1. Fixed a bug in Stanford_CoreNLP_main when using the * option for CoreNLP annotators; 2. Fixed a bug in whats_in_your_corpus_main when using the * option for What else in your corpus option. |
 | 2.3.5 | 1/28/2021 | 1. Added the new K-sentences analyzer for the CoNLL table in CoNLL_table_analyzer_main. |
 | 2.3.4 | 1/27/2021 | 1. Fixed a bug in wordclouds_main with the Python WordCloud when selecting Lemmas, Stopwords, Punctuation, Lowercase. |
