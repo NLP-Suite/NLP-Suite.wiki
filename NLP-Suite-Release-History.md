@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.4.0 | 2/1/2022 | 1. Fixed a bug of utf-8 compliance when writing output files in the Python WordClouds. |
 | 2.3.9 | 2/1/2022 | 1. Further improved External software setup for Mac & Windows; 2. Fixed a bug in Python WordClouds due to a variable name error (bg_img). |
 | 2.3.8 | 2/1/2022 | 1. Further improved External software setup for Windows. |
 | 2.3.7 | 1/30/2022 | 1. Improved I/O setup; 2. Improved user interaction in external software setup. |
