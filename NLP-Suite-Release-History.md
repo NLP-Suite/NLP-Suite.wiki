@@ -4,6 +4,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.4.3 | 2/2/2022 | 1. Fixed a bug in the installation of external software. |
 | 2.4.2 | 2/2/2022 | 1. Fixed bugs in external software setup for Gephi and Google Earth Pro for Mac. |
 | 2.4.1 | 2/2/2022 | 1. Further improved the external software setup. |
 | 2.4.0 | 2/1/2022 | 1. Fixed a bug of utf-8 compliance when writing output files in the Python WordClouds. |
