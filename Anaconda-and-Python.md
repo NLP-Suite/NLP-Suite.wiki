@@ -7,8 +7,6 @@ Nearly all algorithms in the NLP Suite are written in Python. You need to instal
 - [What is pip?](#What-is-pip)  
   [Useful pip commands](#Useful-pip-commands)  
 
-Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
-
 ## What is an Anaconda environment?  
 
 An **Anaconda environment** is a directory that contains a specific collection of installed packages, such as the NLP Suite. Anaconda environments are located in /Users/.../anaconda3/envs/.
@@ -49,6 +47,9 @@ Besides the `conda activate NLP` command, conda has several other commands you m
   will re-create the NLP environment that you may have accidentally deleted. You will then need to run `conda activate NLP` and CD to the NLP folder then `python -m pip install -r requirements.txt` or `python3 -m pip install -r requirements.txt` to reinstall all packages and be back to where you were before deleting the NLP environment.  
  
 ## What is pip?  
+
+Occasionally, you may be required by the NLP Suite to install a Python package. The NLP Suite will tell you that you need to use the **pip install** package command for that specific package. To install packages you will need to be in the right **environment**. 
+
 
   pip is a package-management system written in Python used to install and manage software packages. 
 
