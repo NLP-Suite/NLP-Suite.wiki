@@ -7,6 +7,7 @@
 - [Install Anaconda (STEP1)](#Install-Anaconda-STEP1)  
   [Verify Anaconda installation](#Verify-Anaconda-installation)  
 - [Install NLP Suite (STEP2)](#Install-NLP-Suite-STEP2)  
+  [Install Git](#Install-Git)  
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
