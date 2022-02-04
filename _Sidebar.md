@@ -10,7 +10,7 @@
 
 [**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)  
 &emsp;[**Install Git**](https://github.com/NLP-Suite/NLP-Suite/wiki/Download%2C-Install%2C-Update%2C-Run-the-NLP-Suite#Install-Git)  
-&emsp;[**Install Anaconda & Python**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#What-the-NLP-Suite-does)  
+&emsp;[**Install Anaconda & Python**](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python)  
 &emsp;[**Install External software**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software)  
 
 [**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))  
