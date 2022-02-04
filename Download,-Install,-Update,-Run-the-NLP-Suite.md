@@ -157,7 +157,7 @@ After installing Anaconda and NLP Suite, click [here](https://github.com/NLP-Sui
 
 ## NLP environment shortcut  
 
-**You are nearly there.** You have installed Anaconda and the NLP Suite. There are two more very useful executable files in the setup_Mac and setup_Windows folders: `NLP_environment_shortcut_add` and `NLP_environment_shortcut_remove`. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python) to find out more about Anaconda environments and how these two executable files can help you.  
+**You are nearly there.** You have installed Anaconda and the NLP Suite. There are two more very useful executable files in the setup_Mac and setup_Windows folders: `NLP_environment_shortcut_add` and `NLP_environment_shortcut_remove`.  
 
 ---
 
