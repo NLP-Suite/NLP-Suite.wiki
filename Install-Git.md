@@ -1,7 +1,7 @@
 The automatic update of the NLP Suite to the latest release available on GitHub requires the freeware **Git** installed on your machine. STEP2 of the NLP Suite installation process also requires Git. You will need to **install Git**, unless it has already been installed on your machine.
 
-- [JAVA JDK](#JInstall-Git-for-Mac)
-- [Stanford CoreNLP](#Stanford-CoreNLP)
+- [Git for Mac](#Install-Git-for-Mac)
+- [Git for Windows](##Install-Git-for-Windows)
 
 ### Install Git for Mac
 
