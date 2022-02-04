@@ -94,13 +94,8 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ### zsh vs bash
 
-  Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`. The NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of some Python packages (e.g., Stacy), most likely you are running bash. To ensure that you are running `zhs` open a terminal and type `chsh -s /bin/zsh`  
-
-  ![mac](https://i.imgur.com/PCyT9Af.png)
-
-Open command line/terminal and run
-  `conda init bash`
-  Then run `STEP2` again.
+  Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`. The NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of some Python packages (e.g., Stacy), most likely you are running bash. To ensure that you are running `zhs` open a terminal and type `chsh -s /bin/zsh`.  
+If you are running `bash`, open a terminal and enter `conda init bash`. Then run `STEP2` again.
   [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
 
 ### Developer cannot be verified warning  
