@@ -113,7 +113,7 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 
 ## Update NLP Suite    
 
-The NLP Suite is continuously upgraded by the development team with new scripts and function and made available on GitHub. To ensure that you are always running the latest release of the NLP Suite, the script will automatically check on GitHub for the latest release and update your release every time you exit the NLP Suite main GUI.  
+The NLP Suite is continuously upgraded by the development team with bug fixes and new scripts and functions and made available on GitHub. To ensure that you are always running the latest release of the NLP Suite, the script will automatically check on GitHub for the latest release and update your release every time you exit the NLP Suite main GUI.  
 
 ---
 
