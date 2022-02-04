@@ -10,10 +10,7 @@
   - [Missing Python Module or Package](#missing-python-module-or-package)
   - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
 - [Troubleshooting Mac](#troubleshooting-mac)  
-  - [zsh vs bash](#zsh-vs-bash)  
-    Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`, and the NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of Python packages (e.g., Stacy), most likely you are running bash. Open command line/terminal and run
-`conda init bash`
-Then run `STEP2` again.
+  - [zsh vs bash](#zsh-vs-bash)
   - [Developer cannot be verified warning](#Developer-cannot-be-verified-warning)
 - [Troubleshooting Windows](#troubleshooting-windows)
   - [Microsoft C++](#Microsoft-C)
@@ -97,6 +94,9 @@ Please, read the wiki section on [pip install packages & NLP environment](https:
 
 ### zsh vs bash
 
+    Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`, and the NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of Python packages (e.g., Stacy), most likely you are running bash. Open command line/terminal and run
+`conda init bash`
+Then run `STEP2` again.
   Ensure you are running ZSH [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
   - You can do this on Mac by opening a terminal and typing `chsh -s /bin/zsh`  
   ![mac](https://i.imgur.com/PCyT9Af.png)
