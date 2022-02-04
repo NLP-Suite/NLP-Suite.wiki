@@ -103,6 +103,8 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 STEP2 requires the freeware **Git** installed on your machine. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.** 
 
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Mac.png?raw=true)
+
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Windows.png?raw=true)
 
 ---
