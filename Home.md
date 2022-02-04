@@ -3,13 +3,13 @@
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to **download the current release** of the NLP Suite package.  
 
-**Once you have downloaded and installed the NLP Suite, anywhere on your machine, goto the setup_Mac or setup_Windows folder (depending upon your machine) and run STEP1 (to install Anaconda and Python) and STEP2 (to install all Python and Java files in the NLP Suite). 
+**Once you have downloaded and installed the NLP Suite, anywhere on your machine, goto the setup_Mac or setup_Windows folder (depending upon your machine) and run STEP1 (to install Anaconda and Python) and STEP2 (to install all Python and Java files in the NLP Suite).** 
+
+STEP2 relies on Git. Please download Git at this link https://git-scm.com/downloads (select the Windows link; it will automatically detect whether your machine is 32-bit or 64-bit on the top line Click here to download the latest...). Run the downloaded exe file.
 
 ## Mac ##
 
-Read the **[readme_Mac.txt](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Mac/readme_Mac.txt)** ** further instructions.
-
-STEP2 relies on Git. Please download Git at this link https://git-scm.com/downloads (select the Windows link; it will automatically detect whether your machine is 32-bit or 64-bit on the top line Click here to download the latest...). Run the downloaded exe file.
+Read the **[readme_Mac.txt](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Mac/readme_Mac.txt)** ** for further instructions.
 
 ## Windows ##
 
