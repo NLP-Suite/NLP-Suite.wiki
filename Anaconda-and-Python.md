@@ -1,3 +1,5 @@
+STEP1 of the NLP Suite installation process installs Anaconda and Python.
+
 - [What is an Anaconda environment?](#What-is-an-Anaconda-environment)  
   [Useful conda commands](#Useful-conda-commands)  
 - [What is pip?](#What-is-pip)  
