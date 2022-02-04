@@ -5,6 +5,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.4.7 | 2/3/2022 | 1. Added the gender and speaker options in SVO; 2. improved the user interaction when running STEP2, as Git is required. |
 | 2.4.6 | 2/3/2022 | 1. New display of Release version on every GUI to include the version available on GitHub; 2. Added a user warning in update_util that the NLP Suite was updated upon closing. |
 | 2.4.5 | 2/2/2022 | 1. Fixed yet another bug with external software setup in Mac... |
 | 2.4.4 | 2/2/2022 | 1. And yet another bug with external software setup... |
