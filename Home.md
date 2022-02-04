@@ -15,7 +15,7 @@ Read the **[readme_Mac.txt](https://github.com/NLP-Suite/NLP-Suite/blob/current-
 
 Read the **[readme_Windows.txt](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Windows/readme_Windows.txt)** for further instructions.
 
-**Git** Please download Git at this link https://git-scm.com/downloads (select the Windows link; it will automatically detect whether your machine is 32-bit or 64-bit on the top line Click here to download the latest...). Run the downloaded exe file.
+**Git** Click **[here](https://git-scm.com/download/win)** to download Git for Windows and after the download run the exe file.
 
 ![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)
 (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)  
