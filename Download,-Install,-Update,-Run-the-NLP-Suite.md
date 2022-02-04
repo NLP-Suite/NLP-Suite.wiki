@@ -105,7 +105,7 @@ STEP2 requires the freeware **Git** installed on your machine. You will need to 
 
 ### Git for Mac
 
-Please `download Git for Mac` through [this link](https://git-scm.com/download/mac). 
+Please `download Git for Mac` through [this link](https://git-scm.com/download/mac). The webpage will look like this. Install **Xcode** if you do not have problems with disk space on your machine; otherwise, select the **Binary installer**.
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Mac.png?raw=true)
 
