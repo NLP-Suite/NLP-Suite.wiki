@@ -94,6 +94,9 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
 
+**STEP2 requires the freeware **Git** installed on your machine. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
+
+
 ---
 
 ## Verify NLP Suite installation  
@@ -105,8 +108,6 @@ The installation of all Python packages in STEP2 will end with the line 'Process
 ## Update NLP Suite    
 
 The NLP Suite is continuously upgraded by the development team with new scripts and function and made available on GitHub. To ensure that you are always running the latest release of the NLP Suite, the script will automatically check on GitHub for the latest release and update your release every time you exit the NLP Suite main GUI.  
-
-**The update feature relies on Git. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
 ---
 
