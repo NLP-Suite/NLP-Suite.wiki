@@ -9,7 +9,11 @@
   - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
   - [Missing Python Module or Package](#missing-python-module-or-package)
   - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
-- [Troubleshooting Mac](#troubleshooting-mac)
+- [Troubleshooting Mac](#troubleshooting-mac)  
+Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`, and the NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of Python packages (e.g., Stacy), most likely you are running bash. Open command line/terminal and run
+`conda init bash`
+Then run `STEP2` again.
+
   - [zsh vs bash](#zsh-vs-bash)
   - [Developer cannot be verified warning](#Developer-cannot-be-verified-warning)
 - [Troubleshooting Windows](#troubleshooting-windows)
