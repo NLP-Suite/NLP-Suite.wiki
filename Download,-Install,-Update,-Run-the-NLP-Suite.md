@@ -101,13 +101,17 @@ Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on 
 
 ## Install Git
 
-STEP2 requires the freeware **Git** installed on your machine. 
+STEP2 requires the freeware **Git** installed on your machine. You will need to install it, unless it has already been installed on your machine.
 
-Please `download Git for Mac` through [this link](https://git-scm.com/download/mac) if it hasn’t already been installed.** 
+### Git for Mac
+
+Please `download Git for Mac` through [this link](https://git-scm.com/download/mac). 
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Mac.png?raw=true)
 
-Please `download Git for Windows` through [this link](https://git-scm.com/download/win) if it hasn’t already been installed.** 
+### Git for Windows
+
+Please `download Git for Windows` through [this link](https://git-scm.com/download/win).  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Windows.png?raw=true)
 
