@@ -88,14 +88,13 @@ Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.comman
 
   **Running STEP2 may take several minutes, please be patient.**
       
+  **STEP2 requires the freeware **Git** installed on your machine. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
+
   **The Python packages SENNA and wordcloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Wondows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on desktop for easy running of the NLP Suite.  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
-
-**STEP2 requires the freeware **Git** installed on your machine. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
-
 
 ---
 
