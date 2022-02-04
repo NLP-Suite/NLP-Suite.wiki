@@ -11,9 +11,7 @@ STEP2 relies on the freeware **Git** to run. See below for instructions for Mac 
 
 Read the **[readme_Mac.txt](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Mac/readme_Mac.txt)** for further instructions.
 
-Click to download **[Git for Windows](https://git-scm.com/download/win)** and after the download run the exe file. 
-
-install Xcode (if space allows; if you have limited disk space, use the binary installer)
+Click to download **[Git for Mac](https://git-scm.com/download/mac)** and after the download run the exe file. Download **Xcode** if you do not have problems of disk space on your machine; else, download **Binary installer**.
 
 ## Windows ##
 
