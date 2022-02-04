@@ -3,7 +3,7 @@
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/archive/refs/heads/current-stable.zip)** to **download the current release** of the NLP Suite package.  
 
-**Once you have downloaded and installed the NLP Suite, anywhere on your machine, goto the setup_Mac or setup_Windows folder (depending upon your machine) and run STEP1 (to install Anaconda and Python) and STEP2 (to install all Python and Java files in the NLP Suite). Also read the readme_Mac.txt or readme_Windows.txt **(https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Windows/readme_Windows.txt)** (again, depending upon your machine) for further instructions.**
+**Once you have downloaded and installed the NLP Suite, anywhere on your machine, goto the setup_Mac or setup_Windows folder (depending upon your machine) and run STEP1 (to install Anaconda and Python) and STEP2 (to install all Python and Java files in the NLP Suite). Also read the readme_Mac.txt or [readme_Windows.txt]**(https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/setup_Windows/readme_Windows.txt)** (again, depending upon your machine) for further instructions.**
 
 
 ![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)
