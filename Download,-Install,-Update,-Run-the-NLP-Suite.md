@@ -7,7 +7,7 @@
 - [Install Anaconda (STEP1)](#Install-Anaconda-STEP1)  
   [Verify Anaconda installation](#Verify-Anaconda-installation)  
 - [Install NLP Suite (STEP2)](#Install-NLP-Suite-STEP2)  
-  [Install Git](#Install-Git)  
+  [Git installation](#Git-installation)  
   [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
 - [Update NLP Suite](#Update-NLP-Suite)  
 - [Run NLP Suite](#Run-NLP-Suite)  
@@ -87,8 +87,8 @@ Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.comman
 
   The STEP2 executable will install all the NLP Suite Python and Java scripts. **No STEP2, no NLP Suite.** You can run STEP2 multiple times, if you wish. **No harm done!**  
 
-  **Running STEP2 may take several minutes, please be patient.**
-      
+  **Running STEP2 may take several minutes, please be patient.**  
+
   **STEP2 requires the freeware **Git** installed on your machine. Please `download Git` through [this link](https://git-scm.com/downloads) if it hasn’t already been installed.**  
 
   **The Python packages SENNA and WordCloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Windows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
@@ -96,6 +96,10 @@ Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.comman
 Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on desktop for easy running of the NLP Suite.  
 
 ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
+
+---
+
+## Git installation
 
 ---
 
