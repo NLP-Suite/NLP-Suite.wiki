@@ -1,4 +1,4 @@
-STEP2 of the NLP Suite installation process requires the freeware **Git** installed on your machine. You will need to install it, unless it has already been installed on your machine.
+The automatic update of the NLP Suite to the latest release available on GitHub requires the freeware **Git** installed on your machine. STEP2 of the NLP Suite installation process also requires Git. You will need to **install Git**, unless it has already been installed on your machine.
 
 ### Git for Mac
 
