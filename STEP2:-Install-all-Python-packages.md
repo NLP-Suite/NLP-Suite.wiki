@@ -1,6 +1,6 @@
 STEP2 will install all Python packages required to run the NLP Suite. 
 
-The script will run the pip install command using the requirements.txt file in the main directory of the NLP Suite.  
+The script will run the Python pip install command using the requirements.txt file in the main directory of the NLP Suite.  
 
 pip install – r requirements.txt  
 
