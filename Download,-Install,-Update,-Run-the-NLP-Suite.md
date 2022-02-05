@@ -152,6 +152,8 @@ After installing Anaconda and NLP Suite, click [here](https://github.com/NLP-Sui
 
 **You are nearly there.** You have installed Anaconda and the NLP Suite. There are two more very useful executable files in the setup_Mac and setup_Windows folders: `STEP3-NLP_environment` and `NLP_environment_shortcut_remove`.  
 
+STEP3 will add a shortcut to your command prompt that will allow you to type NLP and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. THIS COMMAND IS VERY HELPFUL IF YOU NEED TO USE pip TO INSTALL PYTHON PACKAGES; THESE PYTHON PACKAGES MUST BE INSTALLED IN THE NLP ENVIRONMENT, RATHER THAN base, FOR THE NLP SUITE TO WORK. You can remove the NLP alias this script creates by running the NLP_environment_shortcut_remove.bat.
+
 ---
 
 ## External freeware software  
