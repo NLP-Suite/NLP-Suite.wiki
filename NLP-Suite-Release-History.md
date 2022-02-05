@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+|2.4.8 | 2/5/2022 | 1. Moved the update NLP Suite reminder to GUI_util to display the message when users hit the CLOSE button from any GUI; 2. renamed the Mac and Widows files NLP_environment_shortcut_add to STEP3-NLP-environment to simplify installation instructions; 3. added a new TIPS file TIPS_NLP_Anaconda NLP environment pip.pdf; 4. rewrote the NLP Suite GitHub pages to simplify first-time users experience. |
 | 2.4.7 | 2/3/2022 | 1. Added the gender and speaker options in SVO; 2. improved the user interaction when running STEP2, as Git is required. |
 | 2.4.6 | 2/3/2022 | 1. New display of Release version on every GUI to include the version available on GitHub; 2. Added a user warning in update_util that the NLP Suite was updated upon closing. |
 | 2.4.5 | 2/2/2022 | 1. Fixed yet another bug with external software setup in Mac... |
