@@ -2,13 +2,6 @@
 
 **Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** for the easiest way to get started and **download and install the current release** of the NLP Suite package.**  
 
-The installation package of the NLP Suite will install everything you need to run the tools in the NLP Suite in **three easy steps**:  
-1. Run **STEP1** to install Anaconda and Python;   
-2. Run **STEP2** to install all Python and Java files in the current release of the NLP Suite; Since **STEP2** requires **Git** to run, you will need to install the freeware Git;  
-3. Run **NLP_environment_shortcut_add.command** (in Mac) or **NLP_environment_shortcut_add.bat** (in Windows) to properly setup the Anaconda NLP environment for installing new Python packages via `pip`.   
-
-There are a number of freeware **external software** needed by the NLP Suite (e.g., Stanford CoreNLP, JAVA), but you will be guided through the process when you first run the NLP Suite.  
-
 - [**Download, Install, Update, Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Download%2C-Install%2C-Update%2C-Run-the-NLP-Suite)  
   This page contains information on how to **DOWNLOAD** and **INSTALL** the NLP Suite package, on how to keep your local package constantly up-to-date with the latest release on GitHub (**UPDATE**), and on how **RUN** the NLP Suite. Read these pages carefully and follow the instructions; it will save you a lot of grief later.  
   Visit the [**Troubleshooting**](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) page if you run into errors with the installation.  
