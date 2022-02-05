@@ -9,4 +9,4 @@
 - MALLET
 - WordNet
 
-Without Java and Stanford CoreNLP you will not be able to do much with the NLP Suite.  
+Without `Java JDK` and `Stanford CoreNLP` you will not be able to do much with the NLP Suite.  
