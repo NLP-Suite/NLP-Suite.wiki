@@ -1,7 +1,10 @@
 ### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-The installation package of the NLP Suite will install everything you need to run the tools in the NLP Suite in two easy steps, **STEP1** and **STEP2**. **STEP1** will install Anaconda and Python and **STEP2** will install all the Python packages the NLP Suite uses.  
-STEP2 requires **Git**, so you will need [**install Git**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-Git).  
+The installation package of the NLP Suite will install everything you need to run the tools in the NLP Suite in **three easy steps**:  
+1. Run **STEP1** to install Anaconda and Python;   
+2. Run **STEP2** to install all the Python packages the NLP Suite uses; STEP2 requires **Git**, so you will need [**install Git**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-Git);  
+3. Run 
+
 There are a number of freeware **external software** needed by the NLP Suite (e.g., Stanford CoreNLP, JAVA), but you will be guided through the process when you first run the NLP Suite.  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** for the easiest way to get started and **download and install the current release** of the NLP Suite package.  
