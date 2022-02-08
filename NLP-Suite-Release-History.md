@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.5.1 | 2/7/2022 | 1. The warning of release version is now displayed when the GUI has been completely displayed; 2. added the TIPS file TIPS_NLP_English Language Benchmarks.pdf to various scripts; 3. fixed the bug in the display of Excel charts with hover-over effects (.xlsm files). |
 | 2.5.0 | 2/7/2022 | 1. restored barchartsample.xlsm under lib that got corrupted, causing Excel .xlsm files to crash. |
 | 2.4.9 | 2/6/2022 | 1. improved the efficiency of kml functions bringing processing speed down to 9 seconds from 20 minutes on the POTUS ina speeches; 2. fixed a bug in MALLET topic modeling; 3. prefixed NLP_setup_ to the download, update, and shortcut filenames to conform to NLP Suite script standard of bunching together scripts by their function for easy recognition; 4. added the CLOSE button in the NLP Suite welcome GUI; 5. minor editing issues.|
 | 2.4.8 | 2/5/2022 | 1. Moved the update NLP Suite reminder to GUI_util to display the message when users hit the CLOSE button from any GUI; 2. renamed the Mac and Widows files NLP_environment_shortcut_add to STEP3-NLP-environment to simplify installation instructions; 3. added a new TIPS file TIPS_NLP_Anaconda NLP environment pip.pdf; 4. rewrote the NLP Suite GitHub pages to simplify first-time users experience. |
