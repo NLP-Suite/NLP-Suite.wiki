@@ -2,7 +2,7 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the current release of the NLP Suite package.  
+Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the NLP Suite package.  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
 
