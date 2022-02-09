@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.5.2 | 2/9/2022 | 1. Edited various files of NLP_setup type; 2. Completed the Word2Vec script. |  
 | 2.5.1 | 2/7/2022 | 1. The warning of release version is now displayed when the GUI has been completely displayed; 2. added the TIPS file TIPS_NLP_English Language Benchmarks.pdf to various scripts; 3. fixed the bug in the display of Excel charts with hover-over effects (.xlsm files). |
 | 2.5.0 | 2/7/2022 | 1. restored barchartsample.xlsm under lib that got corrupted, causing Excel .xlsm files to crash. |
 | 2.4.9 | 2/6/2022 | 1. improved the efficiency of kml functions bringing processing speed down to 9 seconds from 20 minutes on the POTUS ina speeches; 2. fixed a bug in MALLET topic modeling; 3. prefixed NLP_setup_ to the download, update, and shortcut filenames to conform to NLP Suite script standard of bunching together scripts by their function for easy recognition; 4. added the CLOSE button in the NLP Suite welcome GUI; 5. minor editing issues.|
