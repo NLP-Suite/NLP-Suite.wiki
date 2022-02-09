@@ -7,12 +7,12 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs  
 - **Mino Cha** (Spring 2022 - Present)  
   Working on checking and developing various measures of style
+- **Tony Chen Gu** (Spring 2022 - Present)  
+  Working on extending the visualization options of the NLP Suite  
 - **Mina Song** (Fall 2021 - Present)  
   Developed the Gensim Word2Vec algorithm
 - **Chen Gong** (Fall 2021 - Present)  
   Extended the CoNLL table search using CoNLL U format; working on generalizing the knowledge graphs DBpedia and YAGO
-- **Tony Chen Gu** (Spring 2022 - Present)  
-  Working on extending the visualization options of the NLP Suite  
 - **Siyan Pu** (Fall 2021)  
   Worked improving algorithms for Excel charts  
 - **Austin Cai** (Fall 2021)  
