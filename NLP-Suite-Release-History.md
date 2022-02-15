@@ -3,6 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.5.5 | 2/15/2022 | 1. Edited some of the TIPS about installing Java/JDK; 2. improved the output of the K-sentences analyzer behind the CoNLL table analyzer GUI.|  
+
 | 2.5.4 | 2/13/2022 | 1. Fixed bugs in NLP_setup_update; 2. added a general function to open url websites and changed all functions that opened a site; 3. removed the JDK requirement for Stanford CoreNLP that no longer seems to create problems; 4. added the gender/quote annotator for OpenIE; fixed a bug in pronoun counts for "I" in CoreNLP_annotator; 5. rewrote the readme files for Mac and Windows; 6. minor edits. |  
 | 2.5.3 | 2/10/2022 | 1. added the gender HTML annotator in SVO; 2. edited the check for Java installation to specifically check for Java JDK for Stanford CoreNLP; 3. finalized the help messages and TIPS for Word2Vec. |  
 | 2.5.2 | 2/9/2022 | 1. Edited various files of NLP_setup type; 2. Completed the Word2Vec script. |  
