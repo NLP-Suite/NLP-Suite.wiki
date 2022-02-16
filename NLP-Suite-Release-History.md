@@ -3,7 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 2.5.6 | 2/15/2022 | 1. Added IO_files_util and jar files to Git. |
+| 2.5.9 | 2/25/2022 | 1. Extended to the NLP_welcome_main GUI the call for update on CLOSE; 2. various edits. |
+| 2.5.6-8 | 2/15/2022 | 1. Added IO_files_util and jar files to Git. |
 | 2.5.5 | 2/15/2022 | 1. Edited some of the TIPS about installing Java/JDK; 2. improved the output of the K-sentences analyzer behind the CoNLL table analyzer GUI.|  
 
 | 2.5.4 | 2/13/2022 | 1. Fixed bugs in NLP_setup_update; 2. added a general function to open url websites and changed all functions that opened a site; 3. removed the JDK requirement for Stanford CoreNLP that no longer seems to create problems; 4. added the gender/quote annotator for OpenIE; fixed a bug in pronoun counts for "I" in CoreNLP_annotator; 5. rewrote the readme files for Mac and Windows; 6. minor edits. |  
