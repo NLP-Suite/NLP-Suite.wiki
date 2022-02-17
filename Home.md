@@ -6,6 +6,8 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `d
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
 
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_setup_folder.png?raw=true)  
+
 - [What is the NLP Suite](#What-is-the-NLP-Suite)  
 - [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
 
