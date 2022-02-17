@@ -1,6 +1,6 @@
 # NLP Suite
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?colfor=Green&label=Latest%20Version)  
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the NLP Suite package.  
 
@@ -27,4 +27,4 @@ In the **summer of 2019**, while a visiting professor at the University of Urbin
 
 In the Fall semester **2019**, with **Josh Karol** as TA, we abandoned PC-ACE altogether and focused on improving the Python scripts and the GUIs.
 
-As were exchanging Python files over email, several collaborators (e.g., **Brett Landau**) started urging Franzosi to setup the package in GitHub. Swamped with development work, Franzosi resisted until the **Spring 2021** when **Rafael Piloto** took the time to setup the NLP Suite GitHub page and here we are. **Wei Dai** wrote the scripts to install the NLP Suite with ongoing improvements. Franzosi continued to focus on the user interface, developing the online ?HELP, Read me, videos, reminders, TIPS and, with hundreds of functions and scripts on the structure of the NLP Suite. 
+As were exchanging Python files over email, several collaborators (e.g., **Brett Landau**) started urging Franzosi to setup the package in **GitHub**. Swamped with development work, Franzosi resisted until the **Spring 2021** when **Rafael Piloto** took the time to setup the NLP Suite GitHub page and here we are. **Wei Dai** wrote the scripts to install the NLP Suite with ongoing improvements. Franzosi continued to focus on the user interface, developing the online ?HELP, Read me, videos, reminders, TIPS and, with hundreds of functions and scripts, the structure of the NLP Suite. 
