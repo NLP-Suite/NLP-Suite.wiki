@@ -1,6 +1,6 @@
 # NLP Suite
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?colPython for=Green&label=Latest%20Version)  
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?colfor=Green&label=Latest%20Version)  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the NLP Suite package.  
 
