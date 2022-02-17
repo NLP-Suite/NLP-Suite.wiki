@@ -16,8 +16,12 @@ The NLP Suite runs on either **Windows** or **Mac** **Operating Systems**. Many 
 
 ## A brief history of the NLP Suite
 
-The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of a team of collaborators. Check out [**the team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-NLP-Suite-Team) and see how your can join.
-
 The idea of the NLP Suite came out of Franzosi's work on computer-assisted textual analysis using **PC-ACE** (Program for Computer-Assisted Coding of Events, https://pc-ace.com/) and the teaching of the course **Big/Small Data & Visualization (Emory Soc/Ling/QTM 446W)** in the Spring semester of **2016**. To the handful of NLP Java files in PC-ACE we started adding Python files written by students (e.g., a Python wrapper of Stanford CoreNLP). Python scripts were run from command line indipendently of PC-ACE, could only process one or a handful of files, were very buggy and slow, and were not user friendly. 
 
-In the Spring semester of **2019**, with **Jack Hester** as TA, we worked hard to improve the Python algorithma and introduce Graphical User Interface (GUI) in tkinter for the major scripts. In the Fall semester **2019**, with **Josh Karol** as TA, we abandoned PC-ACE altogether and focused on improving the Python scripts and the GUIs.
+In the Spring semester of **2019**, with **Jack Hester** as TA, we worked hard to improve the Python algorithma and introduce Graphical User Interface (GUI) in tkinter for the major scripts. 
+
+In the **summer of 2019**, while a visiting professor at the University of Urbino, Italy, Franzosi decided to learn Python (with the help of **Marco Cappellacci**) to keep up with what student collaborators were doing. Franzosi made it his obsession to continuously improve the user interface, generalize the scripts, and structure the package.
+
+In the Fall semester **2019**, with **Josh Karol** as TA, we abandoned PC-ACE altogether and focused on improving the Python scripts and the GUIs.
+
+As were exchanging Python files over email, several collaborators (e.g., **Brett Landau**) started urging Franzosi to setup the package in GitHub. Swamped with development work, Franzosi resisted until the **Spring 2021** when **Rafael Piloto** took the time to setup the NLP Suite GitHub page and here we are. **Wei Dai** wrote the scripts to install the NLP Suite with ongoing improvements. Franzosi continued to focus on the user interface, developing the online ?HELP, Read me, videos, reminders, TIPS and, with hundreds of functions and scripts on the structure of the NLP Suite. 
