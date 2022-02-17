@@ -1,6 +1,6 @@
 # NLP Suite
 
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?colPython for=Green&label=Latest%20Version)  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the NLP Suite package.  
 
@@ -19,9 +19,9 @@ The NLP Suite runs on either **Windows** or **Mac** **Operating Systems**. Many 
 
 ## A brief history of the NLP Suite
 
-The idea of the NLP Suite came out of Franzosi's work on computer-assisted textual analysis using **PC-ACE** (Program for Computer-Assisted Coding of Events, https://pc-ace.com/) and the teaching of the course **Big/Small Data & Visualization (Emory Soc/Ling/QTM 446W)** in the Spring semester of **2016**. To the handful of NLP Java files in PC-ACE we started adding Python files written by students (e.g., a Python wrapper of Stanford CoreNLP). Python scripts were run from command line independently of PC-ACE, could only process one or a handful of files, were very buggy and slow, and were not user friendly. 
+The idea of the NLP Suite came out of Franzosi's work on computer-assisted textual analysis using **PC-ACE** (Program for Computer-Assisted Coding of Events, https://pc-ace.com/) and the teaching of the course **Big/Small Data & Visualization (Emory Soc/Ling/QTM 446W)** in the Spring semester of **2016**. To the handful of NLP Java files in PC-ACE we started adding Python scripts written by students (e.g., a Python wrapper of Stanford CoreNLP). These Python scripts were run from command line independently of PC-ACE, could only process one or a handful of files, were very buggy and slow, and were not user friendly. 
 
-In the Spring semester of **2019**, with **Jack Hester** as TA, we worked hard to improve the Python algorithms and introduce Graphical User Interface (GUI) in Tkinter for the major scripts. 
+In the Spring semester of **2019**, with **Jack Hester** as TA, we worked hard to improve the Python algorithms and to introduce Graphical User Interface (GUI) in Tkinter for the major scripts. 
 
 In the **summer of 2019**, while a visiting professor at the University of Urbino, Italy, Franzosi decided to learn Python (with the help of **Marco Cappellacci**) to keep up with what student collaborators were doing. Franzosi made it his obsession to continuously improve the user interface, generalize the scripts, and structure the package.
 
