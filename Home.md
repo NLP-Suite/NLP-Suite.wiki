@@ -6,6 +6,9 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `d
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
 
+- [What is NLP Suite](#What-is-NLP-Suite)  
+- [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
+
 ## What is NLP Suite
 
 In an age of BIG DATA, the purpose of the suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
