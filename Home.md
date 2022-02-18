@@ -9,7 +9,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-His
 - [What is the NLP Suite](#What-is-the-NLP-Suite)  
 - [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
 
-![](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true)  
+![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true)  
   
 ## What is the NLP Suite
 
