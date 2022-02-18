@@ -1,1 +1,1 @@
-![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true) a freeware, open-source package for Natural Language Processing and visualization.
+![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true) **a freeware, open-source package for Natural Language Processing and visualization.**
