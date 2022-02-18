@@ -19,7 +19,7 @@ Furthermore, the NLP Suite is designed for non-specialists, for scholars with **
 
 The NLP Suite runs on either **Windows** or **Mac** **Operating Systems**. Many of the core algorithms of the current release of the NLP Suite work for the **English Language** only (e.g., Stanford CoreNLP, WordNet). Check out [**supported OS & language**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages).
 
-The NLP Suite is a freeware, open source package, nearly all written in `Python`, that for specialized tasks relies on a wide range of `freeware Python packages` and `freeware external software` (e.g., `Stanford CoreNLP`, `Gephi`, `Google Earth Pro`, `Google Maps`, `MALLET`, `SENNA`, `WordNet`). 
+The **NLP Suite is a freeware, open source package**, nearly all written in `Python`, that for specialized tasks relies on a wide range of `freeware Python packages` and `freeware external software` (from `Stanford CoreNLP` to Stanza, `Gephi`, `Google Earth Pro`, `Google Maps`, `MALLET`, `SENNA`, `WordNet`). 
 
 ## A brief history of the NLP Suite
 
