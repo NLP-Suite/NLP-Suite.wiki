@@ -1,6 +1,6 @@
 ### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-**Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** for the easiest way to get started and **download and install the current release** of the NLP Suite package.**  
+**Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** for the easiest way to get started and **download and install the current release** of the freeware, open-source NLP Suite package.**  
 
 - [**Download, Install, Update, Run the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Download%2C-Install%2C-Update%2C-Run-the-NLP-Suite)  
   This page contains information on how to **DOWNLOAD** and **INSTALL** the NLP Suite package, on how to keep your local package constantly up-to-date with the latest release on GitHub (**UPDATE**), and on how **RUN** the NLP Suite. Read these pages carefully and follow the instructions; it will save you a lot of grief later.  
