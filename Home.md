@@ -13,11 +13,13 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-His
   
 ## What is the NLP Suite
 
-In an age of BIG DATA, the purpose of the suite is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
+In an age of BIG DATA, the purpose of the freeware, open-source **NLP Suite** is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
 
 Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.** As Rafael Piloto puts it, **our target user is a fourth grader**.
 
 The NLP Suite runs on either **Windows** or **Mac** **Operating Systems**. Many of the core algorithms of the current release of the NLP Suite work for the **English Language** only (e.g., Stanford CoreNLP, WordNet). Check out [**supported OS & language**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages).
+
+The NLP Suite is a freeware, open source package, nearly all written in `Python`, that for specialized tasks relies on a wide range of `freeware Python packages` and `freeware external software` (e.g., `Stanford CoreNLP`, `Gephi`, `Google Earth Pro`, `Google Maps`, `MALLET`, `SENNA`, `WordNet`). 
 
 ## A brief history of the NLP Suite
 
