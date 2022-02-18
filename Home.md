@@ -1,4 +1,4 @@
-# NLP Suite
+# NLP Suite [NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo.png?raw=true)
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
@@ -9,7 +9,7 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-His
 - [What is the NLP Suite](#What-is-the-NLP-Suite)  
 - [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
 
-!(https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo.png?raw=true)  
+![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo.png?raw=true)  
   
 ## What is the NLP Suite
 
