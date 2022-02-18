@@ -1,0 +1,1 @@
+![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true)  
