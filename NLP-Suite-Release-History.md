@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.6.1 | 2/19/2022 | 1. Added the option of opening the CoNLL table analyzer from Stanford CoreNLP NER GUI; 2. started transitioning from NLTK sentence splitter, tokenizer, and lemmatizer to stanza, editing tens of files affected by the change; 3. fixed a bug in NLP_setup_update_util with the display of Git e error raised; 4. reset Word2Vec files to correct version after PyCharm crash. |
 | 2.6.0 | 2/16/2022 | 1. added a check for current Stanford CoreNLP available on GitHub; 2. added the option of changing a currently installed external software; 3. Edited the Ream Me message of the Stanford CoreNLP NER GUI as an input CoNLL table is not allowed; 4. minor edits. |
 | 2.5.9 | 2/15/2022 | 1. Extended to the NLP_welcome_main GUI the call for update on CLOSE; 2. various edits. |
 | 2.5.6-8 | 2/15/2022 | 1. Added IO_files_util and jar files to Git. |
