@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 2.6.4 | 2/21/2022| 1. added the option of 3-D visualization for Word2Vec; 2. added the script charts_plotly_util to eventually provide another chart option to users, besides Excel; 3. renamed Excel scripts to be prefaced with charts_ and changed all calling scripts.  |
+| 2.6.4-5 | 2/21-22/2022| 1. added the option of 3-D visualization for Word2Vec; 2. added the script charts_plotly_util to eventually provide another chart option to users, besides Excel; 3. renamed Excel scripts to be prefaced with charts_ and changed all calling scripts.  |
 | 2.6.3 | 2/20/2022 | 1. re-imported the KML functions optimized for speed, lost after the feb 9 PyCharm crash. |
 | 2.6.2 | 2/20/2022 | 1. added a widget for font selection for Python wordcloud; currently the option is disabled; 2. removed code for NER locations extractor in Stanford_CoreNLP_annotator_util that was creating more problems than solutions. |
 | 2.6.1 | 2/19/2022 | 1. Added the option of opening the CoNLL table analyzer from Stanford CoreNLP NER GUI; 2. started transitioning from NLTK sentence splitter, tokenizer, and lemmatizer to stanza, editing tens of files affected by the change; 3. fixed a bug in NLP_setup_update_util with the display of Git e error raised; 4. reset Word2Vec files to correct version after PyCharm crash. |
