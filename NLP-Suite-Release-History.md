@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.6.6 | 2/22/2021 | 1. added a button in the GIS_main GUI to visualize the Google API keys, in case they need to be changed; 2. moved the gender and quote annotator in SVO_main down in the GUI; 3. improved the user interface in the NLP_setup_update_util. | 
 | 2.6.4-5 | 2/21-22/2022| 1. added the option of 3-D visualization for Word2Vec; 2. added the script charts_plotly_util to eventually provide another chart option to users, besides Excel; 3. renamed Excel scripts to be prefaced with charts_ and changed all calling scripts.  |
 | 2.6.3 | 2/20/2022 | 1. re-imported the KML functions optimized for speed, lost after the feb 9 PyCharm crash. |
 | 2.6.2 | 2/20/2022 | 1. added a widget for font selection for Python wordcloud; currently the option is disabled; 2. removed code for NER locations extractor in Stanford_CoreNLP_annotator_util that was creating more problems than solutions. |
