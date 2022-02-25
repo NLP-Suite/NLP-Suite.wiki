@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.6.9 | 2/25/2022 | 1. Edited SVO to avoid a bug in new Python Wordcloud. |
 | 2.6.8 | 2/25/2022 | 1. removed WordNet temporary files from SVO output; 2. in Python wordclouds added the options of selecting font and maximum number of words; 3. fixed bugs in GIS scripts when using a CoNLL table as input; 4. added the visualization of coreferenced pronouns and non-coreferenced pronouns in different colors in the output HTML file. |
 | 2.6.7 | 2/23/2022 | 1. fixed a bug in Stanford CoreNLP coreference manual resolution; 2. added a check for MacOS shell bash vs zsh; 3. in SVO, added a WordNet aggregate up for nouns; 4. fixed a temporary bug in CoNLL table analyzer for verbs; 5. improved the functions behind the CLOSE button. |
 | 2.6.6 | 2/22/2021 | 1. added a button in the GIS_main GUI to visualize the Google API keys, in case they need to be changed; 2. moved the gender and quote annotator in SVO_main down in the GUI; 3. improved the user interface in the NLP_setup_update_util. | 
