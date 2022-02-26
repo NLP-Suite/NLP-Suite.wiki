@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.7.1 | 2/26/2022 | 1. Improved TIPS, ?HELP, and README for three different Stanford CoreNLP scripts: NER annotator; coreference annotator; SVO extractor. |
 | 2.7.0 | 2/26/2022 | 1. Fixed SVO bug GitHub Issue #644 Cannot finished SVO pipeline. |
 | 2.6.9 | 2/25/2022 | 1. Edited SVO to avoid a bug in new Python Wordcloud. |
 | 2.6.8 | 2/25/2022 | 1. removed WordNet temporary files from SVO output; 2. in Python wordclouds added the options of selecting font and maximum number of words; 3. fixed bugs in GIS scripts when using a CoNLL table as input; 4. added the visualization of coreferenced pronouns and non-coreferenced pronouns in different colors in the output HTML file. |
