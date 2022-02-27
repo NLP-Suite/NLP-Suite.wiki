@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.7.4 | 2/27/2022 | 1. greatly improved the SVO GUI with respect to SENNA (although the real problem is how slow the function convert_to_svo). |
 | 2.7.3 | 2/27/2022 | 1. added a check for file None in the function OpenOutputFiles to avoid code break; 2. added all three types of pronouns to coref results; 3. in coref added a test that the antecedent does not already have 's (Mary's) to avoid ending up with double 's (Mary's's); 4. removed a line forgotten there for testing purposes. |
 | 2.7.2 | 2/26/2022 | 1. In SVO added the TIPS file TIPS_NLP_SVO SENNA.pdf; 2. Fixed a bug with the Stanford_CoreNLP_NER_main (wrong indentation); 3. in GIS_main and Google_Earth_Pro_main added the option of using the csv output of locations from Stanford_CoreNLP_NER_main. |
 | 2.7.1 | 2/26/2022 | 1. Improved TIPS, ?HELP, and README for three different Stanford CoreNLP scripts: NER annotator; coreference annotator; SVO extractor. |
