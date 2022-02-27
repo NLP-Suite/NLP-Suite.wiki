@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.7.2 | 2/26/2022 | 1. In SVO added the TIPS file TIPS_NLP_SVO SENNA.pdf; 2. Fixed a bug with the Stanford_CoreNLP_NER_main (wrong indentation); 3. in GIS_main and Google_Earth_Pro_main added the option of using the csv output of locations from Stanford_CoreNLP_NER_main. |
 | 2.7.1 | 2/26/2022 | 1. Improved TIPS, ?HELP, and README for three different Stanford CoreNLP scripts: NER annotator; coreference annotator; SVO extractor. |
 | 2.7.0 | 2/26/2022 | 1. Fixed SVO bug GitHub Issue #644 Cannot finished SVO pipeline. |
 | 2.6.9 | 2/25/2022 | 1. Edited SVO to avoid a bug in new Python Wordcloud. |
