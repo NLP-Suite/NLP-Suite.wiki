@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.7.7 | 3/2/2022 | 1. added a GUI for Search (ALL options) in NLP menu under various dropdown menus; 2. fixed the display of manual coreference; 3. added nominative and accusative/objective pronouns to the social-actor-list.csv to avoid being filtered out in SVO. |
 | 2.7.6 | 3/1/2022 | 1. added a GUI for Search (ALL options). |
 | 2.7.5 | 3/1/2022 | 1. added reflexive pronouns to the CoreNLP coreference annotator; 2. changed the list of pronouns in Stanford_CoreNLP_coreference_util; 3. improved user interface (reminders, TIPS, ?HELP) for coref GUI; 4. added the extra line for opening files and drawing charts in Stanford_CoreNLP_coref_main; 5. added Excel chart of frequency of pronouns to CoreNLP coref annotator; 6. uniformed the calls to  check_pronouns for all algorithms that require it (parser, coref, SVO); 7. fixed the normalizedNER bug for OpenIE; 8. fixed the bug with the coref-SVO pipeline.  |
 | 2.7.4 | 2/27/2022 | 1. greatly improved the SVO GUI with respect to SENNA (although the real problem is how slow the function convert_to_svo). |
