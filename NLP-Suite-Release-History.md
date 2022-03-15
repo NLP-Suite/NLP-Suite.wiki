@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.7.9 | 3/15/2022 | 1. Completed the work of renaming S, V, and O to Subject (S), Verb (V), and Object (O) in the SVO extractor functions; 2. Standardized further the output from SVO CoreNLP & SENNA. | 
 | 2.7.8 | 3/13/2022 | 1. standardized the csv output fields with Sentence ID, Sentence, Sentence ID, Document ID, and Document as the last fields in the files; 2. fixed bug in NGrams_CoOccurrences_Viewer_util. |
 | 2.7.7 | 3/2/2022 | 1. added a GUI for Search (ALL options) in NLP menu under various dropdown menus; 2. fixed the display of manual coreference; 3. added nominative and accusative/objective pronouns to the social-actor-list.csv to avoid being filtered out in SVO. |
 | 2.7.6 | 3/1/2022 | 1. added a GUI for Search (ALL options). |
