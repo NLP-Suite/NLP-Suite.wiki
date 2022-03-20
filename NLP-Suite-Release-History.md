@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.1 | 3/20/2022 | 1. Fixed a display bug when computing the sentence table in the CoNLL table analyzer; 2. Fixed an Excel bug when producing a line chart; 3. added the Python sentence complexity algorithm based on Stanza. |
 | 2.8.0 | 3/15/022 | 1. Added the TIPS file TIPS_NLP_Stanford CoreNLP performance and accuracy.pdf; 2. added reminders for default visualization options in GIS_main and SVO_main. |
 | 2.7.9 | 3/15/2022 | 1. Completed the work of renaming S, V, and O to Subject (S), Verb (V), and Object (O) in the SVO extractor functions; 2. Standardized further the output from SVO CoreNLP & SENNA. | 
 | 2.7.8 | 3/13/2022 | 1. standardized the csv output fields with Sentence ID, Sentence, Sentence ID, Document ID, and Document as the last fields in the files; 2. fixed bug in NGrams_CoOccurrences_Viewer_util. |
