@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.2 | 3/22/2022 | 1. Prepared all Stanford CoreNLP GUIs for the selection of one of the supported languages; 2. added an overall GUI for the study of emotions/sentiments. |
 | 2.8.1 | 3/20/2022 | 1. Fixed a display bug when computing the sentence table in the CoNLL table analyzer; 2. Fixed an Excel bug when producing a line chart; 3. added the Python sentence complexity algorithm based on Stanza. |
 | 2.8.0 | 3/15/022 | 1. Added the TIPS file TIPS_NLP_Stanford CoreNLP performance and accuracy.pdf; 2. added reminders for default visualization options in GIS_main and SVO_main. |
 | 2.7.9 | 3/15/2022 | 1. Completed the work of renaming S, V, and O to Subject (S), Verb (V), and Object (O) in the SVO extractor functions; 2. Standardized further the output from SVO CoreNLP & SENNA. | 
