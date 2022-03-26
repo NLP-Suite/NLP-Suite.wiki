@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.3 | 3/26/2022 | 1. Commented out a line for Excel line charts leading to errors; 2. Added the TIPS on The Word of Emotions and Sentiments and corrected the TIPS Sentiment analysis. |
 | 2.8.2 | 3/22/2022 | 1. Prepared all Stanford CoreNLP GUIs for the selection of one of the supported languages; 2. added an overall GUI for the study of emotions/sentiments. |
 | 2.8.1 | 3/20/2022 | 1. Fixed a display bug when computing the sentence table in the CoNLL table analyzer; 2. Fixed an Excel bug when producing a line chart; 3. added the Python sentence complexity algorithm based on Stanza. |
 | 2.8.0 | 3/15/022 | 1. Added the TIPS file TIPS_NLP_Stanford CoreNLP performance and accuracy.pdf; 2. added reminders for default visualization options in GIS_main and SVO_main. |
