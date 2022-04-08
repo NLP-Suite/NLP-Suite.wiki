@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.5 | 4/8/2022 | 1. Improved the sample data functions to avoid overwriting the output directory. |
 | 2.8.4 | 4/7/2022 | 1. Edited the DBpedia & YAGO scripts; 2. Added the csv file splitter by Document ID; 3. Added the function to sample the corpus by the Documents listed in a csv file. |
 | 2.8.3 | 3/26/2022 | 1. Commented out a line for Excel line charts leading to errors; 2. Added the TIPS on The Word of Emotions and Sentiments and corrected the TIPS Sentiment analysis. |
 | 2.8.2 | 3/22/2022 | 1. Prepared all Stanford CoreNLP GUIs for the selection of one of the supported languages; 2. added an overall GUI for the study of emotions/sentiments. |
