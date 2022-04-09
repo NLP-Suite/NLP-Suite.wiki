@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.6 | 4/9/2022 | 1. Added the sample data option to the "Data & Files Handling Tools in main menu; 2. in DBpedia produced a single merged csv file in output to avoid adding files to an already potentially long list of output files. |
 | 2.8.5 | 4/8/2022 | 1. Improved the sample data functions to avoid overwriting the output directory. |
 | 2.8.4 | 4/7/2022 | 1. Edited the DBpedia & YAGO scripts; 2. Added the csv file splitter by Document ID; 3. Added the function to sample the corpus by the Documents listed in a csv file. |
 | 2.8.3 | 3/26/2022 | 1. Commented out a line for Excel line charts leading to errors; 2. Added the TIPS on The Word of Emotions and Sentiments and corrected the TIPS Sentiment analysis. |
