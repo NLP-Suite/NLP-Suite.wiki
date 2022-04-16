@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.8 | 4/16/2022 | 1. Extended the plots by sentence index to all CoNLL table analyzer functions; 2. Fixed a problem with Clause Tags with the neural network parser, since these are not available. |
 | 2.8.7 | 4/12/2022 | 1. Fixed ?HELP and bugs in the sentence_analysis GUI; 2. Fixed ?HELP and bugs in the style_analysis GUI. |
 | 2.8.6 | 4/9/2022 | 1. Added the sample data option to the "Data & Files Handling Tools in main menu; 2. in DBpedia produced a single merged csv file in output to avoid adding files to an already potentially long list of output files. |
 | 2.8.5 | 4/8/2022 | 1. Improved the sample data functions to avoid overwriting the output directory. |
