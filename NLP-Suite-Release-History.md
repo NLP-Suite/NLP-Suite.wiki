@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.8.9 | 4/18/2022 | 1. Embedded HTML dictionary annotated files in <@# #@> so that they can be split with the file splitter if so needed; 2. Uniformed the embedded symbols <@# and #@> for all scripts; 3. added a reminder that the CoreNLP neural network parser does not produce clause tags; 4. fixed a bug in CoNLL_table_clause_analysis_util. |
 | 2.8.8 | 4/16/2022 | 1. Extended the plots by sentence index to all CoNLL table analyzer functions; 2. Fixed a problem with Clause Tags with the neural network parser, since these are not available. |
 | 2.8.7 | 4/12/2022 | 1. Fixed ?HELP and bugs in the sentence_analysis GUI; 2. Fixed ?HELP and bugs in the style_analysis GUI. |
 | 2.8.6 | 4/9/2022 | 1. Added the sample data option to the "Data & Files Handling Tools in main menu; 2. in DBpedia produced a single merged csv file in output to avoid adding files to an already potentially long list of output files. |
