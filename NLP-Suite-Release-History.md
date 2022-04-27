@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.9.4 | 4/27/2022 | 1. Fixed the SpaCy bug for language detection. |
 | 2.9.3 | 4/25/2022 | 1. Added a new TIPS file TIPS_NLP_Excel smoothing data series.pdf and added the option to all GUIs that could use this TIPS; 2. Added a series of TIPS files for the Shape of Stories GUI. |
 | 2.9.2 | 4/23/2022 | 1. Fixed all readability measures in the Style Analysis GUI. |
 | 2.9.1 | 4/22/2022 | 1. Cleaned the output of text readability adding a line chart for all readability measures; 2. excluded the use of GPU in Stanza for sentence complexity, leading to error. |
