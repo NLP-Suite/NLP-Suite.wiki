@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.9.5 | 5/9/2022 | 1. Added hover-over effects to all widgets in all GUIs; 2. improved the performance of the computation of the sentence index. |
 | 2.9.4 | 4/27/2022 | 1. Fixed the SpaCy bug for language detection. |
 | 2.9.3 | 4/25/2022 | 1. Added a new TIPS file TIPS_NLP_Excel smoothing data series.pdf and added the option to all GUIs that could use this TIPS; 2. Added a series of TIPS files for the Shape of Stories GUI. |
 | 2.9.2 | 4/23/2022 | 1. Fixed all readability measures in the Style Analysis GUI. |
