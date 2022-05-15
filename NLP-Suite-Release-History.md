@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.9.8 | 5/15/2022 | 1. Completed the hover-over effect for widgets with no text label in all GUIs (e.g., the open file/directory buttons). |
 | 2.9.7 | 5/14/2022 | 1. created test_hover_over file; 2. set up the Stanford CoreNLP language pack. |
 | 2.9.6 | 5/10/2022 | 1. replaced the hedonometer.json file which had gotten corrupted; 2. further extended the hover-over effect in the GUIs to all widgets; 3. fixed repeated messages with missing IO values. |
 | 2.9.5 | 5/9/2022 | 1. Added hover-over effects to all widgets in all GUIs; 2. improved the performance of the computation of the sentence index. |
