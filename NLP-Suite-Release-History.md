@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 2.9.9 | 6/28/2022 | 1. Fixed a number of minor issues and generally improved the user interaction; 2. added hover-over effects to all GUIs; 3. Added charts to most scripts; 4. Added new types of charts (bar for the selected column, by Document, by Sentence index, and descriptive statistics); 5. added the plotLy option for charts, besides Excel; 6. improved the compute_csv_column_statistics and related sub-functions (compute_csv_column_statistics_NoGroupBy and compute_csv_column_statistics_groupBy); 7. Improved the what's in your corpus GUI with many more options; 8. Added makeDir to all scripts that produce a large number of files; 9. Added Stanza with its own GUI and set of annotators. |
 | 2.9.8 | 5/15/2022 | 1. Completed the hover-over effect for widgets with no text label in all GUIs (e.g., the open file/directory buttons). |
 | 2.9.7 | 5/14/2022 | 1. created test_hover_over file; 2. set up the Stanford CoreNLP language pack. |
 | 2.9.6 | 5/10/2022 | 1. replaced the hedonometer.json file which had gotten corrupted; 2. further extended the hover-over effect in the GUIs to all widgets; 3. fixed repeated messages with missing IO values. |
