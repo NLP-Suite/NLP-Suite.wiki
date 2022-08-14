@@ -33,6 +33,7 @@ Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a b
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
 - Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, SENNA, spaCy, Stanza)
 - topic modelling (via Mallet and Gensim)  
+- Word2Vec (word embeddings via Gensim and spaCy)
 - geocoding and mapping, automatically going from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps)
 - n-grams and co-occurrences with related viewer
 - word clouds
