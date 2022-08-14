@@ -18,20 +18,20 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 ---
 
-The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. The NLP Suite relies on the freeware [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) to carry out many of these tasks, in particular: 
+The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. The NLP Suite relies on three different freeware cutting-edge parsers and annotators - [spaCy](https://spacy.io//), [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/), [Stanza](https://stanfordnlp.github.io/stanza/) -  to carry out many of these tasks, in particular: 
 - sentence splitting  
 - tokenizing  
 - lemmatizing  
 - Part-of-Speech (POS) tagging
 - DepRel (Dependency Relation)  
 - NER (Named Entity Recognition)
-- parser (via several different types of parsing algorithms, PCFG, neural networks, OpenIE)
+- parser (via several different types of parsing algorithms)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis)
 
-Beyond the Stanford CoreNLP tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
+Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
-- Subject-Verb-Object (SVO) extractor (based on CoreNLP EnhancedDependencies++ and OpenIE and on SENNA)
+- Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, SENNA, spaCy, Stanza)
 - topic modelling (via Mallet and Gensim)  
 - geocoding and mapping, automatically going from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps)
 - n-grams and co-occurrences with related viewer
