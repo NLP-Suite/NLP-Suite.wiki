@@ -5,18 +5,24 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Rafael the GitHub repository pages; developed the auto NLP Suite installation scripts; completed the development of the Gensim approach to topic modeling; contributed to fixing a number of minor bugs  
 - **Rafael Piloto** (Spring 2021 - Present)  
   Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs  
+- **Anna Ruan** (Fall 2022 - Present)  
+  Working on developing generalized queries in SQLite
+- **Naman Sahni** (Fall 2022 - Present)  
+  Adding BERT to the NLP Suite range of tools
+- **Hridansh Saraogi** (Fall 2022 - Present)  
+  Working on issues of efficiency of some NLP Suite algorithms  
 - **Mino Cha** (Spring 2022 - Present)  
-  Working on checking and developing various measures of style
+  Working on checking and developing various measures of style; added spaCy and Stanza to the NLP Suite
 - **Tony Chen Gu** (Spring 2022 - Present)  
   Working on extending the visualization options of the NLP Suite  
-- **Mina Song** (Fall 2021 - Present)  
+- **Mina Song** (Fall 2021 - Spring 2022)  
   Developed the Gensim Word2Vec algorithm
-- **Chen Gong** (Fall 2021 - Present)  
-  Extended the CoNLL table search using CoNLL U format; working on generalizing the knowledge graphs DBpedia and YAGO
+- **Chen Gong** (Fall 2021 - Spring 2022)  
+  Extended the CoNLL table search using CoNLL U format; worked on generalizing the knowledge graphs DBpedia and YAGO
 - **Siyan Pu** (Fall 2021)  
   Worked improving algorithms for Excel charts  
 - **Austin Cai** (Fall 2021)  
-  Worked on the the DB_SQL_main algorithm and N-grams viewer
+  Worked on developing SQLite queries and N-grams viewer
 - **Ziyang Hu** (Fall 2019 - Present)  
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Matthew Chau** (Spring 2021)  
