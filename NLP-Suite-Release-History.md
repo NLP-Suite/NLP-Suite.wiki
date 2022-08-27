@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.0.3 | 8/27/2022 | 1. fixed bug in software installation; 2. fixed bug in Stanford_CoreNLP encoding error. |  
 | 3.0.2 | 8/26/2022 | 1. fixed bug in displaying reminders; 2. fixed bug in charts_Excel_main. |
 | 3.0.1 | 8/26/2022 | 1. fixed minor bugs; 2. Nearly completed the transition to spaCy and Stanza, in addition to Stanford CoreNLP, as the main packages; 3. Added a Setup dropdown menu in every GUI; 4. Uniformed the behavior of all setup buttons in the NLP_main_menu. |
 | 3.0.0 | 7/9/2022 | 1. Fixed a number of minor issues; 2. rewrote the search by word function; 3. rewrote the n-grams function; 4. fixed bugs in the computation of pronouns numbers in coreference; 5. improved the style_analysis options; 6. improved Stanza; 7. Added several data cleaning options. |
