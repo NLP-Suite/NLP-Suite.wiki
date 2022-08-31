@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.0.4 | 8/30/2022 | 1. fixed bugs due to the append and extend in filesToOpen; 2. fixed various bugs behind the style_analysis_main.py GUI. |  
 | 3.0.3 | 8/27/2022 | 1. fixed bug in software installation; 2. fixed bug in Stanford_CoreNLP encoding error. |  
 | 3.0.2 | 8/26/2022 | 1. fixed bug in displaying reminders; 2. fixed bug in charts_Excel_main. |
 | 3.0.1 | 8/26/2022 | 1. fixed minor bugs; 2. Nearly completed the transition to spaCy and Stanza, in addition to Stanford CoreNLP, as the main packages; 3. Added a Setup dropdown menu in every GUI; 4. Uniformed the behavior of all setup buttons in the NLP_main_menu. |
