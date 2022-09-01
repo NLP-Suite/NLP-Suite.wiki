@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.0.5 | 9/1/2022 | 1. fixed the Open GUI bugs in Style Analysis. |  
 | 3.0.4 | 8/30/2022 | 1. fixed bugs due to the append and extend in filesToOpen; 2. fixed various bugs behind the style_analysis_main.py GUI. |  
 | 3.0.3 | 8/27/2022 | 1. fixed bug in software installation; 2. fixed bug in Stanford_CoreNLP encoding error. |  
 | 3.0.2 | 8/26/2022 | 1. fixed bug in displaying reminders; 2. fixed bug in charts_Excel_main. |
