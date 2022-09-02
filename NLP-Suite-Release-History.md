@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.0.6 | 9/2/2022 | 1. added the option of producing NO charts, whether Excel or plotLy; 2. added encoding='utf-8' and error trapping (errors='ignore' or error_bad_lines=False) in every script where missing; 3. fixed several bugs due to filename changes. |  
 | 3.0.5 | 9/1/2022 | 1. fixed the Open GUI bugs in Style Analysis. |  
 | 3.0.4 | 8/30/2022 | 1. fixed bugs due to the append and extend in filesToOpen; 2. fixed various bugs behind the style_analysis_main.py GUI. |  
 | 3.0.3 | 8/27/2022 | 1. fixed bug in software installation; 2. fixed bug in Stanford_CoreNLP encoding error. |  
