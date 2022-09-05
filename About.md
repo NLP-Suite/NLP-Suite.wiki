@@ -25,7 +25,7 @@ The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language 
 - Part-of-Speech (POS) tagging
 - DepRel (Dependency Relation)  
 - NER (Named Entity Recognition)
-- parser (via several different types of parsing algorithms)
+- parser (via several different types of parsing algorithms: spaCy, Stanford CoreNLP, Stanza)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis)
 
 Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
