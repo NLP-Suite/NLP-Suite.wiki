@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.1.1 | 9/7/2022 | 1. moved requirements.txt to src; 2. passed CoreNLP NER tags to Nominatim to improve geocoding; 3. added NER tags to GIS output files; 4. updated all ?HELP message in the file search by word and n-grams/co-occurrence VIEWER functions. |  
 | 3.1.0 | 9/7/2022 | 1. improved the word search algorithms although 1. the efficiency is a problem; 2. partial matches are not carried out. |  
 | 3.0.9 | 9/7/2022 | 1. added check for pygit2 module installation; 2. fixed a bug in GIS_main.py with read_csv; 3. added the option to process locations in Nominatim with the NER tag values exported by the selected NER package (spaCy, CoreNLP, Stanza). |  
 | 3.0.8 | 9/4/2022 | 1. fixed a bug in charts_util when processing a single field. |  
