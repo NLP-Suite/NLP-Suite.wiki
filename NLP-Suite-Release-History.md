@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.0.9 | 9/7/2022 | 1. added check for pygit2 module installation; 2. fixed a bug in GIS_main.py with read_csv; 3. added the option to process locations in Nominatim with the NER tag values exported by the selected NER package (spaCy, CoreNLP, Stanza). |  
 | 3.0.8 | 9/4/2022 | 1. fixed a bug in charts_util when processing a single field. |  
 | 3.0.7 | 9/4/2022 | 1. fixed bug in SVO with date extracted; 2. fixed a bug in NLP_parsers_annotators_main.py; 3. fixed several bugs in computation of ngrams from style analysis GUI; 4. added language list to spaCy; 5. added LOCATION, PERSON, TIME to spaCy and Stanza SVO. |  
 | 3.0.6 | 9/2/2022 | 1. added the option of producing NO charts, whether Excel or plotLy; 2. added encoding='utf-8' and error trapping (errors='ignore' or error_bad_lines=False) in every script where missing; 3. fixed several bugs due to filename changes. |  
