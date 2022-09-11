@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.1.6 | 9/11/2022 | 1. Fixed bug in closing the NLP Suite from the welcome GUI; 2. fixed a bug in NLP_parsers_annotators_main with spaCy as the selected package. |  
 | 3.1.5 | 9/11/2022 | 1. Fixed accidental error in NLP_parsers_annotators_main. |  
 | 3.1.4 | 9/11/2022 | 1. added hover-over information to various GUI widgets; 2. improved the automatic update of the NLP Suite upon closing a GUI. |  
 | 3.1.3 | 9/10/2022 | 1. fixed a bug on CLOSE for automatic update. |  
