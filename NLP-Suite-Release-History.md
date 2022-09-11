@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.1.4 | 9/11/2022 | 1. added hover-over information to various GUI widgets; 2. improved the automatic update of the NLP Suite upon closing a GUI. |  
 | 3.1.3 | 9/10/2022 | 1. fixed a bug on CLOSE for automatic update. |  
 | 3.1.2 | 9/10/2022 | 1. changed the output names when extracting sentences in a search (extract to extract_with_searchword and extract_minus to extract_wo_searchword; 2. added code lines to process Continents correctly in Nominatim since CoreNLP NER often tags continents incorrectly and, as a result, Nominatim geocodes them incorrectly; 3. improved user interaction with GIS_main; 4. improved user interaction with SVO_main; 5. completed the SVO extraction with spaCy and Stanza; 6. fixed a bug in the dropdown menu for parsers in NLP_parsers_annotators_main.py. |  
 | 3.1.1 | 9/7/2022 | 1. moved requirements.txt to src; 2. passed CoreNLP NER tags to Nominatim to improve geocoding; 3. added NER tags to GIS output files; 4. updated all ?HELP message in the file search by word and n-grams/co-occurrence VIEWER functions. |  
