@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.2.1 | 9/14/2022 |  1. added a reminder in CoNLL Table analyzer for blank clause tag values when using a CoNLL table produced by Stanford CoreNLP neural network parser; 2. added reminders in Stanford_CoreNLP_coreference and Stanford_CoreNLP_NER that, for now, the algorithms behind those GUIs are based only on Stanford CoreNLP (and not on spaCy or Stanza); 2.fixed a bub in sentiment analysis with SentiWordNet; 3. fixed a bug with message non defined when checking Java installation; 4. forced user to select a language when setting up parser and language options. |  
 | 3.2.0 | 9/14/2022 | 1. commented out (again) computing Excel charts by sentence index until function efficiency is improved; 2. added kaleido (used by plotLy to requirements and added the check for its installation in charts_plotly_util. |  
 | 3.1.9 | 9/14/2022 | 1. fixed several bugs with the CoNLL table analyzer; 2. fixed several bugs with variable-name changes in the html dictionary annotator (work to be completed). |  
 | 3.1.8 | 9/13/2022 | 1. updated the hover-over effects on GUI widgets. |  
