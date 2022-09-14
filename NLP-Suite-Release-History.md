@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.1.9 | 9/14/2022 | 1. fixed several bugs with the CoNLL table analyzer; 2. fixed several bugs with variable-name changes in the html dictionary annotator (work to be completed). |  
 | 3.1.8 | 9/13/2022 | 1. updated the hover-over effects on GUI widgets. |  
 | 3.1.7 | 9/12/2022 | 1. added hover-over info in the NLP_setup_package_language_main.py GUI and improved user messages; 2. added hover-over info in NLP_welcome_main.py; 3. made several layout improvements for Mac; 4. uniformed the CoNLL table layout for all three packages (spaCy, Stanford CoreNLP, Stanza). |  
 | 3.1.6 | 9/11/2022 | 1. Fixed bug in closing the NLP Suite from the welcome GUI; 2. fixed a bug in NLP_parsers_annotators_main with spaCy as the selected package. |  
