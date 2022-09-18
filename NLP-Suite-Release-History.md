@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.2.5 | 9/18/2022 | 1. fixed a bug when hovering over non optionmenu widgets; 2. disabled all options in CoNLL_table_analyzer when a non CoNLL table file is selected in input. |  
 | 3.2.4 | 9/18/2022 | 1. Improved geocoding; 2. added warning for user that collocations are not available when searching the CoNLL table in the CoNLL_table_analyzer; 3. improved display of charts when plotting with multiple series on a chart; 4. added plots of coreference resolution output; 5. added plots of found/not-found GIS output. |  
 | 3.2.3 | 9/16/2022 | 1. made edits to some of the scripts in the GIS pipeline to improve nominatim geocoding of locations and export non-distinct non-geocoded locations; 2. added the visualization of BERT sentiment analysis; 3. fixed a bug in html_annotator_gender; 4. fixed a bug in returning from NLP_setup_package_language not updating the hover-over information; 5. improved the tkinter visualization of widgets (adding light green for labels and disabled widgets). |  
 | 3.2.2 | 9.14.2022 | 1. added BERT to the list of sentiment analysis options; 2. made a minor change to the NLP_menu_main which seems to cause problems to some users. |  
