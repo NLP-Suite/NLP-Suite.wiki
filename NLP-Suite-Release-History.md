@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.2.7 | 9/19/2022 | 1. fixed a bug when saving dataframes with no header using df_to_csv in IO_csv_util. |  
 | 3.2.6 | 9/18/2022 | 1. fixed a bug when hovering over non optionmenu widgets; 2. disabled all options in CoNLL_table_analyzer when a non CoNLL table file is selected in input; 3. fixed bug in GIS geocoding. |  
 3. fixed bugs in the CoNLL table search and visualize charts.
 | 3.2.5 | 9/18/2022 | 1. fixed a bug when hovering over non optionmenu widgets; 2. disabled all options in CoNLL_table_analyzer when a non CoNLL table file is selected in input. |  
