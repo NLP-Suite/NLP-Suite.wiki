@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.2.8 | 9/20/2022 | 1. converted several file handling functions from  csv to pandas; 2. fixed a bug in processing a locations file in GIS_main; 3. added charts to n-grams; 4. fixed a bug in CoNLL_table_analyzer (although results are still not 100% accurate);  5. added the output subdirectory to many scripts to consolidate output;  6. prepared several functions for a faster approach to GIS. |  
 | 3.2.7 | 9/19/2022 | 1. fixed a bug when saving dataframes with no header using df_to_csv in IO_csv_util. |  
 | 3.2.6 | 9/18/2022 | 1. fixed a bug when hovering over non optionmenu widgets; 2. disabled all options in CoNLL_table_analyzer when a non CoNLL table file is selected in input; 3. fixed bug in GIS geocoding. |  
 3. fixed bugs in the CoNLL table search and visualize charts.
