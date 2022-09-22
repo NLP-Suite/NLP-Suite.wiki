@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.1 | 9/22/2022 | 1. fixed a bug with sentiment analysis in Stanza; 2. added the option of not exporting Json files with Stanford CoreNLP annotators; 3. added the visualization of all charts to spaCy and Stanza. |  
 | 3.3.0 | 9/21/2022 | 1. fixed a bug when processing charts by document for alphabetic variables that need counting. |  
 | 3.2.9 | 9/21/2022 | 1. generalized the preparation of charts in the function visualize_charts with X-Axis and Y-Axis options; 2. added nn/PCFG to output filenames of CoreNLP parser. |  
 | 3.2.8 | 9/20/2022 | 1. converted several file handling functions from  csv to pandas; 2. fixed a bug in processing a locations file in GIS_main; 3. added charts to n-grams; 4. fixed a bug in CoNLL_table_analyzer (although results are still not 100% accurate);  5. added the output subdirectory to many scripts to consolidate output;  6. prepared several functions for a faster approach to GIS. |  
