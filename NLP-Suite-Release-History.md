@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.3 | 9/30/2022 | 1. Changed all reminders to timed Yes/No questions; 2. added countdown timer to message displays; 3. added saving output files in special subfolders of the output folder; 4. improved the layout of the CoNLL_table_analyzer; 5. added visualization for CoNLL table search and K sentences; 6. improved the layout of all NLP Suite tools in the NLP main menu page. |  
 | 3.3.2 | 9/23/2022 | 1. Improved the efficiency of geocoding location data by a factor of 12 (from 3 hours to 15 minutes with 25,000 locations); 2. openExcel charts directly on the Chart worksheet, rather than on the Data worksheet; 3. fixed bug in opening CoreNLP, spaCy, and Stanza output with charts; 4. improved the user interaction in handling of the output subdirectories by NLP tool; 5. fixed several bugs in the visualization of charts due to the change in variable name columns_to_be_plotted. |  
 | 3.3.1 | 9/22/2022 | 1. fixed a bug with sentiment analysis in Stanza; 2. added the option of not exporting Json files with Stanford CoreNLP annotators; 3. added the visualization of all charts to spaCy and Stanza. |  
 | 3.3.0 | 9/21/2022 | 1. fixed a bug when processing charts by document for alphabetic variables that need counting. |  
