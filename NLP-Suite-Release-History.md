@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.8 | 10/19/2022 | 1. Uniformed output directories in SVO for all packages (except SENNA; to come). |  
 | 3.3.7 | 10/18/2022 | 1. Fixed bug in CLOSE in NLP_welcome_main; 2. Fixed bugs in Mac in parses_annotators in opening GUIs; 3. Fixed bugs in opening empty config files; 4. changed all calls to GUI_util.GUI_top(... |  
 | 3.3.6 | 10/18/2022 | 1. Fixed a bug in the selection of old csv config files; 2. fixed a bug in parsers_annotators; 3. added a warning in parsers_annotators when both parser and annotator are run; 4. improved the display of Yes/No reminders for Windows. |  
 | 3.3.5 | 10/17/2022 | 1. Reorganized GUIs to simplify their layout (for Stanford CoreNLP memory etc. options and date options); 2. started fixing the layout of GUIs for Mac; 3. fixed bugs in narrative_analysis GUI (missing variable); 4. fixed bug in html_annotator_gender(import with wrong filename); 5. improved the message display of the wordclouds GUI. |  
