@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.0 | 10/20/2022 | 1. Improved the display of IO configuration options in NLP_IO_setup; 2. fixed a display issue in the IO configuration text box to display the correct hover-over date information; 3. fixed CoNLL_table_analyzer bug; 4. fixed coref bug and SVO; 5. fixed parsers_annotators bug. |  
 | 3.3.9 | 10/19/2022 | 1. Uniformed SENNA SVO output to the standard  output format of all SVO packages; 2. fixed a bug in STEP2-install_NLP-Suite.ps1 for Windows setup. |  
 | 3.3.8 | 10/19/2022 | 1. Uniformed output directories in SVO for all packages (except SENNA; to come). |  
 | 3.3.7 | 10/18/2022 | 1. Fixed bug in CLOSE in NLP_welcome_main; 2. Fixed bugs in Mac in parses_annotators in opening GUIs; 3. Fixed bugs in opening empty config files; 4. changed all calls to GUI_util.GUI_top(... |  
