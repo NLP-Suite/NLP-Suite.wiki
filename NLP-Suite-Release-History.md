@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.2 | 10/21/2022 | 1. Generalized the use of dates embedded in filenames not in the format 'mm-dd-yyyy'; this can be used for instance in N-grams viewer. |  
 | 3.4.1 | 10/21/2022 | 1. fixed an index bug in spaCY SVO with faulty input text; 2. fixed bug in CoNLL_table_analyzer; 3. fixed bug in N-Grams Co-occurrences VIEWER; 4. fixed bugs in Gensim and Mallet topic modeling; 5. simplified display of subject, verb, object social actor and actions files in SVO. |  
 | 3.4.0 | 10/20/2022 | 1. Improved the display of IO configuration options in NLP_IO_setup; 2. fixed a display issue in the IO configuration text box to display the correct hover-over date information; 3. fixed CoNLL_table_analyzer bug; 4. fixed coref bug and SVO; 5. fixed parsers_annotators bug. |  
 | 3.3.9 | 10/19/2022 | 1. Uniformed SENNA SVO output to the standard  output format of all SVO packages; 2. fixed a bug in STEP2-install_NLP-Suite.ps1 for Windows setup. |  
