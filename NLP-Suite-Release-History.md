@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.4 | 10/25/2022 | 1. Improved user messages in NGrams_CoOccurrences_VIEWER GUI; 2. fixed a bug when opening a file/directory containing a date in NLP_IO_setup_main; 3. fixed a bug in html_annotator_gender_main when selecting non-supported options and improved the GUI; 4. added charts for normalized date for CoreNLP SVO & OpenIE; 4. fixed bug in Stanza due to nan NER value; 5. added GIS output to Stanza; 6. restricted the display of user warning for missing external software only when the software is needed; 7. removed SENNA from SVO options. |  
 | 3.4.3 | 10/21/2022 | 1. fixed a bug in SVO when using filters; 2. improved the layout of OK warnings on MAC. |  
 | 3.4.2 | 10/21/2022 | 1. Generalized the use of dates embedded in filenames not in the format 'mm-dd-yyyy'; this can be used for instance in N-grams viewer. |  
 | 3.4.1 | 10/21/2022 | 1. fixed an index bug in spaCY SVO with faulty input text; 2. fixed bug in CoNLL_table_analyzer; 3. fixed bug in N-Grams Co-occurrences VIEWER; 4. fixed bugs in Gensim and Mallet topic modeling; 5. simplified display of subject, verb, object social actor and actions files in SVO. |  
