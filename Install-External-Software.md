@@ -5,7 +5,6 @@
 - Gephi
 - Google Earth Pro
 - Microsoft C++
-- SENNA
 - MALLET
 - WordNet
 
