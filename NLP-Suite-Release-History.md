@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.7 | 10/27/2022 | 1. Removed the Yes/No reminder question about Json when running Stanford CoreNLP annotators and moved the option as a widget in NLP_setup_package_language_main.py; 2. completed the algorithm and visualization for SVO with spaCy. |
 | 3.4.6 | 10/26/2022 | 1. Fixed a potential bug in checking for the correct folder for Stanford CoreNLP. |  
 | 3.4.5 | 10/26/2022 | 1. Uniformed the sentiment analysis output from spaCy and Stanza to BERT and CoreNLP.
 | 3.4.4 | 10/25/2022 | 1. Improved user messages in NGrams_CoOccurrences_VIEWER GUI; 2. fixed a bug when opening a file/directory containing a date in NLP_IO_setup_main; 3. fixed a bug in html_annotator_gender_main when selecting non-supported options and improved the GUI; 4. added charts for normalized date for CoreNLP SVO & OpenIE; 4. fixed bug in Stanza due to nan NER value; 5. added GIS output to Stanza; 6. restricted the display of user warning for missing external software only when the software is needed; 7. removed SENNA from SVO options. |  
