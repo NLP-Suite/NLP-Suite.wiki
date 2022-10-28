@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.8 | 10/28/2022 | 1. Removed the Yes/No reminder question about Json when running Stanford CoreNLP annotators and moved the option as a widget in NLP_setup_package_language_main.py; 2. completed the algorithm and visualization for SVO with spaCy; 3. fixed a bug in Ngrams VIEWER when aggregation is different from 'year.' |  
 | 3.4.7 | 10/27/2022 | 1. Removed the Yes/No reminder question about Json when running Stanford CoreNLP annotators and moved the option as a widget in NLP_setup_package_language_main.py; 2. completed the algorithm and visualization for SVO with spaCy. |
 | 3.4.6 | 10/26/2022 | 1. Fixed a potential bug in checking for the correct folder for Stanford CoreNLP. |  
 | 3.4.5 | 10/26/2022 | 1. Uniformed the sentiment analysis output from spaCy and Stanza to BERT and CoreNLP.
