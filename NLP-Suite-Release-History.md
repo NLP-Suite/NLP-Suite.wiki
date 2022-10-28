@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.5.0 | 10/28/2022 | 1. Added Started running and Finished running for sPacy and Stanza with annotator; 2. changed the NER GUI to add BERT, spaCy, Stanza as options; 3. improved the display of NLP_package_annotators GUI and correctly saved selected options; 4. added BERT Word2Vec to Word2Vec GUI. |  
 | 3.4.9 | 10/28/2022 | 1. Fixed bug in the selection of inputFilename followed by input_main_dir_path; added inputFilename.set(''). |  
 | 3.4.8 | 10/28/2022 | 1. Removed the Yes/No reminder question about Json when running Stanford CoreNLP annotators and moved the option as a widget in NLP_setup_package_language_main.py; 2. completed the algorithm and visualization for SVO with spaCy; 3. fixed a bug in Ngrams VIEWER when aggregation is different from 'year.'; 4. fixed a bug in Gensim Word2Vec importing nltk.data. |  
 | 3.4.7 | 10/27/2022 | 1. Removed the Yes/No reminder question about Json when running Stanford CoreNLP annotators and moved the option as a widget in NLP_setup_package_language_main.py; 2. completed the algorithm and visualization for SVO with spaCy. |
