@@ -12,13 +12,11 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Mino Cha** (Spring 2022 - Present)  
   Working on checking and developing various measures of style; added spaCy and Stanza to the NLP Suite; worked on expediting the KML algorithm in the GIS pipeline; contributed to the development of timed reminders and alerts.
 - **Tony Chen Gu** (Spring 2022)  
-  Working on extending the visualization options of the NLP Suite  
+  Worked on extending the visualization options of the NLP Suite to plotLy  
 - **Mina Song** (Fall 2021 - Spring 2022)  
   Developed the Gensim Word2Vec algorithm
 - **Chen Gong** (Fall 2021 - Spring 2022)  
   Extended the CoNLL table search using CoNLL U format; worked on generalizing the knowledge graphs DBpedia and YAGO
-- **Siyan Pu** (Fall 2021)  
-  Worked improving algorithms for Excel charts  
 - **Austin Cai** (Fall 2021)  
   Worked on developing SQLite queries and N-grams viewer
 - **Ziyang Hu** (Fall 2019 - Present)  
