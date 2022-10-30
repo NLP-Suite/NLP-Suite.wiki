@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.5.2 | 10/30/2022 | 1. Re-added visuals to spaCy and Stanza lost after restructuring subdir; 2. continued to edit GUIs for optimal Mac layout. |  
 | 3.5.1 | 10/30/2022 | 1. Uniformed output subdir name and filenames for spaCy and Stanza; 2. changed the coreference GUI adding spaCy and BERT as coreference package options, besides Stanford CoreNLP (spaCy and BERT options soon to come); 3. changed environments.txt to always install the latest spaCy, Stanza, pandas. |  
 | 3.5.0 | 10/28/2022 | 1. Added Started running and Finished running for sPacy and Stanza with annotator; 2. changed the NER GUI to add BERT, spaCy, Stanza as options; 3. improved the display of NLP_package_annotators GUI and correctly saved selected options; 4. added BERT Word2Vec to Word2Vec GUI. |  
 | 3.4.9 | 10/28/2022 | 1. Fixed bug in the selection of inputFilename followed by input_main_dir_path; added inputFilename.set(''). |  
