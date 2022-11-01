@@ -3,8 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.5.3 | 11/01/1022 | 1. Fixed a bug in KML functions; the GIS pipeline should all be working correctly now; 2. added reminder about spaCy not processing specific annotators but always the parser; 3. fixed display of 'NLP package for basic functions' in the NLP_setup_package_language GUI
-4. continued to edit GUIs in preparation for MAC layout. |  
+| 3.5.3 | 11/01/2022 | 1. Fixed a bug in KML functions; the GIS pipeline should all be working correctly now; 2. added reminder about spaCy not processing specific annotators but always the parser; 3. fixed display of 'NLP package for basic functions' in the NLP_setup_package_language GUI 4. continued to edit GUIs in preparation for MAC layout. |  
 | 3.5.2 | 10/30/2022 | 1. Re-added visuals to spaCy and Stanza lost after restructuring subdir; 2. continued to edit GUIs for optimal Mac layout. |  
 | 3.5.1 | 10/30/2022 | 1. Uniformed output subdir name and filenames for spaCy and Stanza; 2. changed the coreference GUI adding spaCy and BERT as coreference package options, besides Stanford CoreNLP (spaCy and BERT options soon to come); 3. changed environments.txt to always install the latest spaCy, Stanza, pandas. |  
 | 3.5.0 | 10/28/2022 | 1. Added Started running and Finished running for sPacy and Stanza with annotator; 2. changed the NER GUI to add BERT, spaCy, Stanza as options; 3. improved the display of NLP_package_annotators GUI and correctly saved selected options; 4. added BERT Word2Vec to Word2Vec GUI. |  
