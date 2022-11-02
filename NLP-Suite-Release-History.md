@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.6 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac; 2. fixed a bug with missing open_file_directory_button_width in Mac. |  
 | 3.5.5 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |   
 | 3.5.4 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |  
 | 3.5.3 | 11/01/2022 | 1. Fixed a bug in KML functions; the GIS pipeline should all be working correctly now; 2. added reminder about spaCy not processing specific annotators but always the parser; 3. fixed display of 'NLP package for basic functions' in the NLP_setup_package_language GUI 4. continued to edit GUIs in preparation for MAC layout. |  
