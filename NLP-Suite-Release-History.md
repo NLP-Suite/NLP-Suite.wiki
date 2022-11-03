@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.7 | 11/02/2022 | 1. Fixed bugs in the shape of stories algorithms; 2. fixed bog on pandas on_bad_lines. |  
 | 3.3.6 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac; 2. fixed a bug with missing open_file_directory_button_width in Mac. |  
 | 3.5.5 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |   
 | 3.5.4 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |  
