@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.3.8 | 11/03/2022 | 1. Changed all IO_files_util.make_output_subdirectory to silent=True to avoid stopping the code waiting for a user answer; 2. fixed bug in selecting in NLP_menu_main the option Parsers & annotators (BERT, CoreNLP, spaCy, Stanza)'. |  
 | 3.3.7 | 11/02/2022 | 1. Fixed bugs in the shape of stories algorithms; 2. fixed bog on pandas on_bad_lines. |  
 | 3.3.6 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac; 2. fixed a bug with missing open_file_directory_button_width in Mac. |  
 | 3.5.5 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |   
