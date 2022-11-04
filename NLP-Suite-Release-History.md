@@ -3,10 +3,11 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.3.9 | 11/03/2022 | 1. Fixed bug for missing MAC widgets; 2. fixed bug for nltk tokenizer replacing it with Stanza in Word2Vec. |  
-| 3.3.8 | 11/03/2022 | 1. Changed all IO_files_util.make_output_subdirectory to silent=True to avoid stopping the code waiting for a user answer; 2. fixed bug in selecting in NLP_menu_main the option Parsers & annotators (BERT, CoreNLP, spaCy, Stanza)'. |  
-| 3.3.7 | 11/02/2022 | 1. Fixed bugs in the shape of stories algorithms; 2. fixed bog on pandas on_bad_lines. |  
-| 3.3.6 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac; 2. fixed a bug with missing open_file_directory_button_width in Mac. |  
+| 3.6.0 | 11/04/2022 | 1. Added the field Multi-word Expression for NER tags based on BIEOS for spaCy and Stanza; 2. improved the user-interaction in the visualization_main GUI when visualizing network graphs. |  
+| 3.5.9 | 11/03/2022 | 1. Fixed bug for missing MAC widgets; 2. fixed bug for nltk tokenizer replacing it with Stanza in Word2Vec. |  
+| 3.5.8 | 11/03/2022 | 1. Changed all IO_files_util.make_output_subdirectory to silent=True to avoid stopping the code waiting for a user answer; 2. fixed bug in selecting in NLP_menu_main the option Parsers & annotators (BERT, CoreNLP, spaCy, Stanza)'. |  
+| 3.5.7 | 11/02/2022 | 1. Fixed bugs in the shape of stories algorithms; 2. fixed bog on pandas on_bad_lines. |  
+| 3.5.6 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac; 2. fixed a bug with missing open_file_directory_button_width in Mac. |  
 | 3.5.5 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |   
 | 3.5.4 | 11/02/2022 | 1. Continued to improve the GUI layout for Mac. |  
 | 3.5.3 | 11/01/2022 | 1. Fixed a bug in KML functions; the GIS pipeline should all be working correctly now; 2. added reminder about spaCy not processing specific annotators but always the parser; 3. fixed display of 'NLP package for basic functions' in the NLP_setup_package_language GUI 4. continued to edit GUIs in preparation for MAC layout. |  
