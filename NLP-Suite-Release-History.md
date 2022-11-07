@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.1 | 11/06/2022 | 1. Minimized the number of SVO annotators to the required ones (coref, gender, quote); 2. improved the speed performance of Stanford CoreNLP; 3. improved the user-interaction of wordcloud_main when using csv files for input; 4. fixed a bug in computing statistical measures (e.g.,  skewness, kurtosis) and charts; 5. started adding timing warnings for algorithms; 6. removed the script NLP_setup_download_nltk_stanza.py from src and from STEP2 Mac and Windows installation files; 7. fixed a bug in sentiWordNet for sentiment analysis; 8. standardized handling of normalized dates in SVO, OpenIE, and Normalized date annotator and added chart visualization; 9. most Mac GUIs should now parallel the Windows layout. |  
 | 3.6.0 | 11/04/2022 | 1. Added the field Multi-word Expression for NER tags based on BIEOS for spaCy and Stanza; 2. improved the user-interaction in the visualization_main GUI when visualizing network graphs. |  
 | 3.5.9 | 11/03/2022 | 1. Fixed bug for missing MAC widgets; 2. fixed bug for nltk tokenizer replacing it with Stanza in Word2Vec. |  
 | 3.5.8 | 11/03/2022 | 1. Changed all IO_files_util.make_output_subdirectory to silent=True to avoid stopping the code waiting for a user answer; 2. fixed bug in selecting in NLP_menu_main the option Parsers & annotators (BERT, CoreNLP, spaCy, Stanza)'. |  
