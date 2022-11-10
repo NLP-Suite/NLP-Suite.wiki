@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.3 | 11/09/2022 | 1. Fixed a repetition of normalized dates in CoreNLP SVO. |  
 | 3.6.2 | 11/09/2022 | 1. added the Filter subdirectory to SVO; 2. added the normalized-date subdirectory to SVO; 3. fixed a bug with sentiment_analysis_SentiWordNet_util.py; 4. fixed bug in opening NER (GUI) from parsers_annotators_main; 5. fixed a bug in Ngrams_CoOccurrences VIEWER for languages other than English; 6. fixed a bug in SVO spaCy and Stanza; 7. exported the Date type in SVO; 8. completed the visualization of BERT word embeddings. |  
 | 3.6.1 | 11/06/2022 | 1. Minimized the number of SVO annotators to the required ones (coref, gender, quote); 2. improved the speed performance of Stanford CoreNLP; 3. improved the user-interaction of wordcloud_main when using csv files for input; 4. fixed a bug in computing statistical measures (e.g.,  skewness, kurtosis) and charts; 5. started adding timing warnings for algorithms; 6. removed the script NLP_setup_download_nltk_stanza.py from src and from STEP2 Mac and Windows installation files; 7. fixed a bug in sentiWordNet for sentiment analysis; 8. standardized handling of normalized dates in SVO, OpenIE, and Normalized date annotator and added chart visualization; 9. most Mac GUIs should now parallel the Windows layout. |  
 | 3.6.0 | 11/04/2022 | 1. Added the field Multi-word Expression for NER tags based on BIEOS for spaCy and Stanza; 2. improved the user-interaction in the visualization_main GUI when visualizing network graphs. |  
