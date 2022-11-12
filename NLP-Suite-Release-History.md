@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.5 | 11/12/2022| 1. Redesigned the visualization_main in preparation of interactive output; 2. Fixed an spaCy SVO bug with last sentence w/o a . |  
 | 3.6.4 | 11/10/2022 | 1. Fixed a potential bug with Google Earth in spaCy and Stanza; 2. SVO for spaCy and Stanza completed. |  
 | 3.6.3 | 11/09/2022 | 1. Fixed a repetition of normalized dates in CoreNLP SVO. |  
 | 3.6.2 | 11/09/2022 | 1. added the Filter subdirectory to SVO; 2. added the normalized-date subdirectory to SVO; 3. fixed a bug with sentiment_analysis_SentiWordNet_util.py; 4. fixed bug in opening NER (GUI) from parsers_annotators_main; 5. fixed a bug in Ngrams_CoOccurrences VIEWER for languages other than English; 6. fixed a bug in SVO spaCy and Stanza; 7. exported the Date type in SVO; 8. completed the visualization of BERT word embeddings. |  
