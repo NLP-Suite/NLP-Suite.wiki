@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.8 | 11/18/2022 | 1. Improved Sunburster interactive chart; 2. completed the Gensim Word2Vec script. |  
 | 3.6.7 | 11/17/2022 | 1. Improved the output of SVO; 2. improved Gensim Word2Vec performance; 3. improved BERT word embeddings; 4. finalized the visualization GUI options for Sunburster. |  
 | 3.6.6 | 11/14/2022 | 1. Designed the DB_PCACE_data_analyzer_main.py for analyzing PC-ACE data; 2. fixed a bug in Stanza sentiment analysis. |  
 | 3.6.5 | 11/12/2022| 1. Redesigned the visualization_main in preparation of interactive output; 2. Fixed an spaCy SVO bug with last sentence w/o a . |  
