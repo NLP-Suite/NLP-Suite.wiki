@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.2 | 11/21/2022 | 1. Fixed a bug in reminders when running the parsers_annotators GUI; 2. Completed BERT Word2Vec with all distance measures calculated. |  
 | 3.7.1 | 11/20/2022 | 1. Added the option of NOT splitting documents in Sunburster; 2. in Word2Vec added csv files for a. the 2-dimensional Euclidean distance between words; b. the n-dimensional Euclidean distance between words; c. the cosine distance between words; 3. added the option of computing distances and for how many top words; 4. added distance measure to BERT Word2Vec. |  
 | 3.7.0 | 11/19/2022 | 1. Added the option of NOT splitting documents in Sunburster; 2. in Word2Vec added csv files for a. the 2-dimensional Euclidean distance between words; b. the n-dimensional Euclidean distance between words; c. the cosine distance between words; 3. added the processing of dates embedded in the filename to create dynamic Google Earth Pro maps. |  
 | 3.6.9 | 11/18/2022 | 1. Fixed a bug in BERT_util with importing TransformerSummarizer; 2. Fixed a warning message in NLP_menu_main GUI with the selection of Word embeddings (Word2Vec) (via BERT) warning user that option is not available yet. |  
