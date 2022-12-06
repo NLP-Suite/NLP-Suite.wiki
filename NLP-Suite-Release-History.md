@@ -3,6 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.4 | 12/06/2022 | 1. Expanded the visualization options in DB_PCACE_data_analyzer_main.py GUI; 2. added the chart-type widget to all GUIs in preparation of allowing users to choose their preferred chart option; 3, added user reminders in terminal/command line for Word2Vec;
+4. renamed all filenames for Word2Vec to improve user friendliness; 5. improved the Word2Vec GUI layout; 6. added a reminder about TensorFlow potential error when running on Mac with M1 or M2 chip; 7. added the option of NOT plotting Word2Vec vector space which may be computationally very draining, particularly for BERT; 8 extensively rewritten the setup functions for external software. |  
 | 3.7.3 | 11/21/2022 | 1. Fixed a bug in calling BERT Word2Vec. |  
 | 3.7.2 | 11/21/2022 | 1. Fixed a bug in reminders when running the parsers_annotators GUI; 2. Completed BERT Word2Vec with all distance measures calculated. |  
 | 3.7.1 | 11/20/2022 | 1. Added the option of NOT splitting documents in Sunburster; 2. in Word2Vec added csv files for a. the 2-dimensional Euclidean distance between words; b. the n-dimensional Euclidean distance between words; c. the cosine distance between words; 3. added the option of computing distances and for how many top words; 4. added distance measure to BERT Word2Vec. |  
