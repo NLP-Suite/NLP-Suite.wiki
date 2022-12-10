@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.8 | 12/10/2022 | 1. fixed potential problems from a variable name change; 2. improved the layout of the wordclouds GUI. |  
 | 3.7.7 | 12/09/2022 | 1. added the button widget "Manipulate & visualize csv data" to all GUIs; 2. fixed the style_analysis GUI layout for Mac and Windows. |  
 | 3.7.6 | 12/08/2022 | 1. added hover-over info in some GUIs. |  
 | 3.7.5 | 12/06/2022 | 1. consolidated MALLET & Gensim topic modeling into a single GUI; 2. added hover-over effects in wordclouds GUI. |  
