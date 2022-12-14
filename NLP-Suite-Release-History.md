@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.9 | 12/14/2022 | 1. added the stopword option and csv file input option to BERT Word2Vec; 2. improved the layout and user messages of the knowledge_graphs_DBpedia_YAGO_main GUI. |
 | 3.7.8 | 12/10/2022 | 1. fixed potential problems from a variable name change; 2. improved the layout of the wordclouds GUI. |  
 | 3.7.7 | 12/09/2022 | 1. added the button widget "Manipulate & visualize csv data" to all GUIs; 2. fixed the style_analysis GUI layout for Mac and Windows. |  
 | 3.7.6 | 12/08/2022 | 1. added hover-over info in some GUIs. |  
