@@ -10,9 +10,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Naman Sahni** (Fall 2022 - Present)  
   Adding BERT to the NLP Suite range of tools
 - **Mino Cha** (Spring 2022 - Present)  
-  Working on checking and developing various measures of style; added spaCy and Stanza to the NLP Suite; worked on expediting the KML algorithm in the GIS pipeline; contributed to the development of timed reminders and alerts.
+  Worked on checking and developing various measures of style; added spaCy and Stanza to the NLP Suite; worked on expediting the KML algorithm in the GIS pipeline; contributed to the development of timed reminders and alerts; rewrote the Gensim Word2Vec algorithm, adding measures of similarity.
 - **Tony Chen Gu** (Spring 2022)  
-  Worked on extending the visualization options of the NLP Suite to plotLy  
+  Worked on extending the visualization options of the NLP Suite to Plotly  
 - **Mina Song** (Fall 2021 - Spring 2022)  
   Developed the Gensim Word2Vec algorithm
 - **Chen Gong** (Fall 2021 - Spring 2022)  
