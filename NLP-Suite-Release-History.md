@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.2 | 12/19/2022 | 1. eliminated a repeated entry in the dropdown menu of the CoNLL_table_analyzer; 2. added output txt files in the split by Begin-Middle_End option of the file_splitter_main (to be continued). |  
 | 3.8.1 | 12/18/2022 | 1. Added the option of using a single click to select or double click to expand in the ontology class widget in the knowledge_graph_DBpedia_YAGO_main; 2. added hover-over effects to several GUIs. |  
 | 3.8.0 | 12/16/2022 | 1. added the split file option by K sentences (BME) (to be completed for split txt files); 2. setup knowledge_graphs_DBpedia_YAGO_main to accept several ontology classes w/o color selection (defaulting to blue) in preparation of omitting HTML output (to be completed); 3. added BERT (English model) and BERT (Multilingual model) options for sentiment analysis; 4. moved the import of some packages to the line where the package is run so that a GUI can still be displayed in full. |  
 | 3.7.9 | 12/14/2022 | 1. added the stopword option and csv file input option to BERT Word2Vec; 2. improved the layout and user messages of the knowledge_graphs_DBpedia_YAGO_main GUI. |
