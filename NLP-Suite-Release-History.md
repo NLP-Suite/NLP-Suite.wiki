@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.4 | 12/22/2022 | 1. added hover-over effects to several GUIs; 2. improved the SVO algorithms options; 3. added a TIPS file for date embedded in filename; 4. added different K values for beginning and end in repetition finder in CoNLL_table_analyzer; 5. added the interactive timeline chart in data_visualization (to be continued). |  
 | 3.8.3 | 12/20/2022 | 1. improved the user friendliness of NLP_setup_package_language_main GUI. |  
 | 3.8.2 | 12/19/2022 | 1. eliminated a repeated entry in the dropdown menu of the CoNLL_table_analyzer; 2. added output txt files in the split by Begin-Middle_End option of the file_splitter_main (to be continued). |  
 | 3.8.1 | 12/18/2022 | 1. Added the option of using a single click to select or double click to expand in the ontology class widget in the knowledge_graph_DBpedia_YAGO_main; 2. added hover-over effects to several GUIs. |  
