@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.6 | 12/25/2022 | 1. Completed the rewriting of the functions (and GUI layout) for the 3 NLP_setup options (IO, NLP packages, external software). |  
 | 3.8.5 | 12/23/2022 | 1. Added Java to the list of external software in NLP_setup_external_software_main. |  
 | 3.8.4 | 12/22/2022 | 1. added hover-over effects to several GUIs; 2. improved the SVO algorithms options; 3. added a TIPS file for date embedded in filename; 4. added different K values for beginning and end in repetition finder in CoNLL_table_analyzer; 5. added the interactive timeline chart in data_visualization (to be continued). |  
 | 3.8.3 | 12/20/2022 | 1. improved the user friendliness of NLP_setup_package_language_main GUI. |  
