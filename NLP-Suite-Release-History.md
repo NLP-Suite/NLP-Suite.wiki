@@ -3,7 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.8.7 | 12/26/2022 | 1. Completed the rewriting of the functions tdo enable/disable the RUN button in all GUIs. |  
+| 3.8.8 | 12/27/2022 | 1. Fixed a bug in NLP_setup_package_language_main; 2. rearranged import calls to a. avoid double tkinter screen; b. avoid displaying user messages before the complete layout of a GUI. |  
+| 3.8.7 | 12/26/2022 | 1. Completed the rewriting of the functions to enable/disable the RUN button in all GUIs. |  
 | 3.8.6 | 12/25/2022 | 1. Completed the rewriting of the functions (and GUI layout) for the 3 NLP_setup options (IO, NLP packages, external software). |  
 | 3.8.5 | 12/23/2022 | 1. Added Java to the list of external software in NLP_setup_external_software_main. |  
 | 3.8.4 | 12/22/2022 | 1. added hover-over effects to several GUIs; 2. improved the SVO algorithms options; 3. added a TIPS file for date embedded in filename; 4. added different K values for beginning and end in repetition finder in CoNLL_table_analyzer; 5. added the interactive timeline chart in data_visualization (to be continued). |  
