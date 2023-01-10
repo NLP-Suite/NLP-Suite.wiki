@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.9 | 1/10/2023 | 1. Added videos and YouTube videos handler. | 
 | 3.8.8 | 12/27/2022 | 1. Fixed a bug in NLP_setup_package_language_main; 2. rearranged import calls to a. avoid double tkinter screen; b. avoid displaying user messages before the complete layout of a GUI. |  
 | 3.8.7 | 12/26/2022 | 1. Completed the rewriting of the functions to enable/disable the RUN button in all GUIs. |  
 | 3.8.6 | 12/25/2022 | 1. Completed the rewriting of the functions (and GUI layout) for the 3 NLP_setup options (IO, NLP packages, external software). |  
