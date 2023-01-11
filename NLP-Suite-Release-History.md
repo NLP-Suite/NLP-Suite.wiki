@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.1 | 1/11/2023 | 1. changed vlc to python-vlc in requirements.txt to avoid STEP2 error; 2. added the handling of vlc in IO_libraries_util; 3. removed the videos folder from the NLP Suite, now stored on YouTube. |  
 | 3.9.0 | 1/10/2023 | 1. Removed a circular reference in videos_util.py. |  
 | 3.8.9 | 1/10/2023 | 1. Added videos and YouTube videos handler. | 
 | 3.8.8 | 12/27/2022 | 1. Fixed a bug in NLP_setup_package_language_main; 2. rearranged import calls to a. avoid double tkinter screen; b. avoid displaying user messages before the complete layout of a GUI. |  
