@@ -60,4 +60,4 @@ If you want to **join the team** send an email to Roberto, Rafael, or Wei. We ne
 
 - Roberto rfranzo@emory.edu
 - Rafael rafael.piloto@emory.edu
-- Wei wei.dai@emory.edu
+- Wei dvd.ai@stanford.edu
