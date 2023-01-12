@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.5 | 1/12/2023 | 1. Added error trapping to YouTube video lookups in case of programming error with the video url. |  
 | 3.9.4 | 1/12/2023 | 1. Implemented a webbrowser approach to YouTube videos instead of vcl and pafy. |  
 | 3.9.3 | 1/11/2023 | 1. Fixed the layout of the parsers_annotators_main. |  
 | 3.9.2 | 1/11.2023 | 1. Connected the Social Security option for names for states and year in the html_gender_annotator GUI; 2. disconnected temporarily all the video displays since vlc and pafy are creating multiple problems. |  
