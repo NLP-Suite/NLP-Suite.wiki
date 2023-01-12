@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.2 | 1/11.2023 | 1. Connected the Social Security option for names for states and year in the html_gender_annotator GUI; 2. disconnected temporarily all the video displays since vlc and pafy are creating multiple problems. |  
 | 3.9.1 | 1/11/2023 | 1. changed vlc to python-vlc in requirements.txt to avoid STEP2 error; 2. added the handling of vlc in IO_libraries_util; 3. removed the videos folder from the NLP Suite, now stored on YouTube. |  
 | 3.9.0 | 1/10/2023 | 1. Removed a circular reference in videos_util.py. |  
 | 3.8.9 | 1/10/2023 | 1. Added videos and YouTube videos handler. | 
