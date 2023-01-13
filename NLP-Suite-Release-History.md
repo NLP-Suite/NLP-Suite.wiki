@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.7 | 1/13/2023 | 1. Prepared the data_visualization_main for new plot options; 2. eliminated a potential error in STEP2; 3. changed the deprecated Image.ANTIALIAS to Image.LANCZOS. |  
 | 3.9.6 | 1/12/2023 | 1. Added the Open TIPS file button to the NLP_welcome_main GUI to prepare for an opening TIPS file. |  
 | 3.9.5 | 1/12/2023 | 1. Added error trapping to YouTube video lookups in case of programming error with the video url. |  
 | 3.9.4 | 1/12/2023 | 1. Implemented a webbrowser approach to YouTube videos instead of vcl and pafy. |  
