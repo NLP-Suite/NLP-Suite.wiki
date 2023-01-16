@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.0 | 1. rewrote requirements.txt commenting all blank lines to avoid installation errors; 2. rewrote STEP2 for Mac & Windows to avoid exiting if the installation fails for a  specific module in requirements; 3. edited the access to YouTube videos as items in Playlist. |  
 | 3.9.9 | 1/14/2023 | 1. fixed bugs in the call to the function getGoogleAPIkey; 2. fixed bugs in the call to the GIS TIPS files in SVO_main; 3. started initializing the DB_PCACE_analyser main. |  
 | 3.9.8 | 1/14/2023 | 1. Edited STEP2 installation script to process requirements.txt one package at a time continuing to the end if a package installation fails; 2. edited the SVO wordclouds algorithm to visualize word frequencies for the same word differently for S, V, and O. |  
 | 3.9.7 | 1/13/2023 | 1. Prepared the data_visualization_main for new plot options; 2. eliminated a potential error in STEP2; 3. changed the deprecated Image.ANTIALIAS to Image.LANCZOS. |  
