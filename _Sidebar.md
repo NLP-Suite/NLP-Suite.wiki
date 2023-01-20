@@ -6,6 +6,7 @@
 &emsp;[**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
 &emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite-the-NLP-Suite)  
 &emsp;[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-NLP-Suite-Team)  
+&emsp;[**YouTube videos**](https://www.youtube.com/@NLPsuite)  
 
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)  
 
