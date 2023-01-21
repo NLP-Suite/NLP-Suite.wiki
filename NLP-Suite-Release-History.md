@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.3 | 1/21/2023 | 1. Improved the GUI_util to avoid GitHub Issue 983 to no avail for Mac; Issue still Open; 2. Prepared the data_visualization_main GUI to be connected to the Plotly charts util. |  
 | 3.4.2 | 1/20/2023 | 1. Added the option of watching videos in the four fundamental GUIs: NLP_menu_main.py, NLP_setup_package_language_main.py, NLP_setup_IO_main.py, NLP_setup_external_software_main.py; 2. reinstated STEP3 as an executable file. |  
 | 3.4.1 | 1/18/2023 | 1. implemented the sampling of a corpus by search words (file_search_byWord_main); 2. prepared the GUI sample_data_main (to be completed). |  
 | 3.4.0 | 1/16/2023 | 1. rewrote requirements.txt commenting all blank lines to avoid installation errors; 2. rewrote STEP2 for Mac & Windows to avoid exiting if the installation fails for a  specific module in requirements; 3. edited the access to YouTube videos as items in Playlist. |  
