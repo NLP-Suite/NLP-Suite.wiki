@@ -10,8 +10,6 @@ Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-His
 - [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
 
 ![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true)  
-
-##  Watch YouTube NLP Suite videos(https://www.youtube.com/@NLPsuite) 
   
 ## What is the NLP Suite
 
