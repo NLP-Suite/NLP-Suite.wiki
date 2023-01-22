@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.5 | 1/22/2023 | 1. Improved the Mac layout of the data_visualization GUI; 2. added a check to prevent a question in external software if Java already installed. |  
 | 3.4.4 | 1/22/2023 | 1. completed the data_visualization_main GUI and connected all available options (Sankey option still under development). |  
 | 3.4.3 | 1/21/2023 | 1. Improved the GUI_util to avoid GitHub Issue 983 to no avail for Mac; Issue still Open; 2. Prepared the data_visualization_main GUI to be connected to the Plotly charts util. |  
 | 3.4.2 | 1/20/2023 | 1. Added the option of watching videos in the four fundamental GUIs: NLP_menu_main.py, NLP_setup_package_language_main.py, NLP_setup_IO_main.py, NLP_setup_external_software_main.py; 2. reinstated STEP3 as an executable file. |  
