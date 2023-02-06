@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.6 | 2/5/2023 | 1. Fixed bug in the functions for external software installation and completely rewrote the functions for setting up external software; 2. added a dropdown menu of data tools in all the GUIs; 3. completed the Sankey plot; 4. fixed bug in filename in file_spell_checker; 5. added the 'Processing file' line in terminal for Co-occurrences; 6. added the function to sample a corpus by string values contained in the filename; 7. fixed bug with filenames in CoNLL_table_analyzer; 8, fixed bug in opening files. |  
 | 3.4.5 | 1/22/2023 | 1. Improved the Mac layout of the data_visualization GUI; 2. added a check to prevent a question in external software if Java already installed. |  
 | 3.4.4 | 1/22/2023 | 1. completed the data_visualization_main GUI and connected all available options (Sankey option still under development). |  
 | 3.4.3 | 1/21/2023 | 1. Improved the GUI_util to avoid GitHub Issue 983 to no avail for Mac; Issue still Open; 2. Prepared the data_visualization_main GUI to be connected to the Plotly charts util. |  
