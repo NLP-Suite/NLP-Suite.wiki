@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.4.9 | 2/7/2023 | 1. Further improved the external software functions; 2. changed a reminder to timed_alert from showWarning to avoid stopping functions; 3. completed the NER_main GUI; 4. connected all functions using external software to the new function external_software_install in IO_libraries_util. |  
 | 3.4.8 | 2/6/2023 | 1. fixed error with + + in IO_libraries_util; 2. added user message that SVO only works correctly for the English language only. | 
 | 3.4.7 | 2/6/2023 | 1. Fixed bug in NLP_setup_package_language_main where Stanford CoreNLP is always selected, regardless of user selection. |  
 | 3.4.6 | 2/5/2023 | 1. Fixed bug in the functions for external software installation and completely rewrote the functions for setting up external software; 2. added a dropdown menu of data tools in all the GUIs; 3. completed the Sankey plot; 4. fixed bug in filename in file_spell_checker; 5. added the 'Processing file' line in terminal for Co-occurrences; 6. added the function to sample a corpus by string values contained in the filename; 7. fixed bug with filenames in CoNLL_table_analyzer; 8, fixed bug in opening files. |  
