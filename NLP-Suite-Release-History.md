@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.5.0 | 2/9/2023 | 1. Fixed bug in the external software display; 2. Fixed a bug in knowledge_graph_WordNet_main to check and download the NLTK wordnet resource. |  
 | 3.4.9 | 2/7/2023 | 1. Further improved the external software functions; 2. changed a reminder to timed_alert from showWarning to avoid stopping functions; 3. completed the NER_main GUI; 4. connected all functions using external software to the new function external_software_install in IO_libraries_util. |  
 | 3.4.8 | 2/6/2023 | 1. fixed error with + + in IO_libraries_util; 2. added user message that SVO only works correctly for the English language only. | 
 | 3.4.7 | 2/6/2023 | 1. Fixed bug in NLP_setup_package_language_main where Stanford CoreNLP is always selected, regardless of user selection. |  
