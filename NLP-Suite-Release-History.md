@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.5.4 | 2/13/2023 | 1. Improved the layout of the parsers _annotators_main GUI; 2. fixed a bug with the Quote/dialogue annotator (via CoreNLP) in the parsers _annotators_main. |  
 | 3.5.3 | 2/13/2023 | 1. completed the TIPS file for the NLP_welcome_main GUI; 2. improved the local & GitHub release version displays. |  
 | 3.5.2 | 2/12/2023 | 1. fixed variable name change open_setup_external_software_button. |  
 | 3.5.1 | 2/12/2023 | 1. added a TIPS file for the NLP_welcome_main GUI, linking humanists' and social scientists' questions to NLP Suite tools; 2. added code to avoid warning the user of updating the NLP Suite every time you close a GUI when multiple GUIs are open; warning now only on the last CLOSE; 3. improved the checks for the 3 setup options in the NLP_menu_main GUI. |  
