@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.5.6 | 2/15/2023 | 1. fixed LANCZ0S deprecated warning; 2. fixed bug in Google_Earth_main. |  
 | 3.5.5 | 2/14/2023 | 1. fixed bugs in processing different options in GIS_Google_Earth_main. |  
 | 3.5.4 | 2/13/2023 | 1. Improved the layout of the parsers_annotators_main GUI; 2. fixed a bug with the Quote/dialogue annotator (via CoreNLP) in the parsers _annotators_main. |  
 | 3.5.3 | 2/13/2023 | 1. completed the TIPS file for the NLP_welcome_main GUI; 2. improved the local & GitHub release version displays. |  
