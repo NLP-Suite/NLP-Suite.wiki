@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.0 | 2/23/2023 | 1. Fixed a bug in the parser_annotator_main GUI when selecting to run a parser with the CoNLL table analyzer checkbox ticked. |  
 | 3.5.9 | 2/23/2023 | 1. Fixed the RUN button missing in the narrative_analysis GUI; 2. fixed a bug with keyword 'coref' in Stanford_CoreNLP_util. |  
 | 3.5.8 | 2/19/2023 | 1. Fixed a checkbox state in coreference_main GUI always set to disabled even when a single file is in INPUT. |  
 | 3.5.7 | 2/16/2023 | 1. fixed a bug when running the N-grams viewer from the CORPUS Analysis tools. |  
