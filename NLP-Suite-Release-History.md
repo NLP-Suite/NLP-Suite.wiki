@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.6.1 | 2/24/2023 | 1. Added the option of setting the timeout limit for Stanford CoreNLP to speed up processing; 2. added a test in NLP_menu_main for potential error with Anaconda installation with Mac M1 & M2 chips. |  
+| 3.6.1 | 2/24/2023 | 1. Added the option of setting the timeout limit in the NLP_setup_package_language_main GUI for Stanford CoreNLP to speed up processing; 2. added a test in NLP_menu_main for potential error with Anaconda installation with Mac M1 & M2 chips. |  
 | 3.6.0 | 2/23/2023 | 1. Fixed a bug in the parser_annotator_main GUI when selecting to run a parser with the CoNLL table analyzer checkbox ticked. |  
 | 3.5.9 | 2/23/2023 | 1. Fixed the RUN button missing in the narrative_analysis GUI; 2. fixed a bug with keyword 'coref' in Stanford_CoreNLP_util. |  
 | 3.5.8 | 2/19/2023 | 1. Fixed a checkbox state in coreference_main GUI always set to disabled even when a single file is in INPUT. |  
