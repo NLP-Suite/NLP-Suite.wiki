@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.3 | 2/27/2023 | 1. edited the test for Mac M1 & M2 chips (tensorflow-metal & tensorflow.macos) with instructions on what to do in case of errors with tensorflow. |  
 | 3.6.2 | 2/26/2023 | 1. rewrote the filter and lemma functions for SVO in SVO_util. |  
 | 3.6.1 | 2/24/2023 | 1. Added the option of setting the timeout limit in the NLP_setup_package_language_main GUI for Stanford CoreNLP to speed up processing; 2. added a test in NLP_menu_main for potential error with Anaconda installation with Mac M1 & M2 chips. |  
 | 3.6.0 | 2/23/2023 | 1. Fixed a bug in the parser_annotator_main GUI when selecting to run a parser with the CoNLL table analyzer checkbox ticked. |  
