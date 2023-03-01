@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.4 | 2/28/2023 | 1. improved the user interface in the test for Mac M1 & M2 chips in NLP_menu_main; 2. added hover-over effects to the knowledge_graphs_WordNet_main GUI; 3. added a check for GUI-specific config files in all the scripts that require a specific type of input (e.g., a csv file); when the GUI-specific config file is present, the I/O configuration is automatically set to the GUI-specific option. |  
 | 3.6.3 | 2/27/2023 | 1. edited the test for Mac M1 & M2 chips (tensorflow-metal & tensorflow.macos) with instructions on what to do in case of errors with tensorflow. |  
 | 3.6.2 | 2/26/2023 | 1. rewrote the filter and lemma functions for SVO in SVO_util. |  
 | 3.6.1 | 2/24/2023 | 1. Added the option of setting the timeout limit in the NLP_setup_package_language_main GUI for Stanford CoreNLP to speed up processing; 2. added a test in NLP_menu_main for potential error with Anaconda installation with Mac M1 & M2 chips. |  
