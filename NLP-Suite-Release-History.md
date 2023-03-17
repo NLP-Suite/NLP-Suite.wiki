@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.5 | 3/17/2023 | 1. fixed a bug in the sentiment_analysis GUI when opening the shape of stories GUI; 2. improved the Stanford_CoreNLP_util; 3. fixed a problem in the NLP_setup GUIs when users close the GUIs with the top-left-most red button in Mac or the top-right-most X  button in Windows instead of using the CLOSE button that would run special functions. |  
 | 3.6.4 | 2/28/2023 | 1. improved the user interface in the test for Mac M1 & M2 chips in NLP_menu_main; 2. added hover-over effects to the knowledge_graphs_WordNet_main GUI; 3. added a check for GUI-specific config files in all the scripts that require a specific type of input (e.g., a csv file); when the GUI-specific config file is present, the I/O configuration is automatically set to the GUI-specific option. |  
 | 3.6.3 | 2/27/2023 | 1. edited the test for Mac M1 & M2 chips (tensorflow-metal & tensorflow.macos) with instructions on what to do in case of errors with tensorflow. |  
 | 3.6.2 | 2/26/2023 | 1. rewrote the filter and lemma functions for SVO in SVO_util. |  
