@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.6.7 | 3/22/2023 | 1. export the Stanford CoreNLP error file to the subdirectory of the output directory rather than the main output directory; 2. fixed a bug in GIS_pipeline_util for wrong check of empty dataframe. |  
 | 3.6.6 | 3/19/2023 | 1. uniformed the export of BERT sentiment analysis output to a sentiment_BERT subdirectory following the new NLP Suite standard for output; 2. added the option of changing the installation directory of an external software in NLP_setup_external_software_main; 3. fixed a bug in Stanford_CoreNLP_coreference due to a new timeout parameter. |  
 | 3.6.5 | 3/17/2023 | 1. fixed a bug in the sentiment_analysis GUI when opening the shape of stories GUI; 2. improved the Stanford_CoreNLP_util; 3. fixed a problem in the NLP_setup GUIs when users close the GUIs with the top-left-most red button in Mac or the top-right-most X  button in Windows instead of using the CLOSE button that would run special functions. |  
 | 3.6.4 | 2/28/2023 | 1. improved the user interface in the test for Mac M1 & M2 chips in NLP_menu_main; 2. added hover-over effects to the knowledge_graphs_WordNet_main GUI; 3. added a check for GUI-specific config files in all the scripts that require a specific type of input (e.g., a csv file); when the GUI-specific config file is present, the I/O configuration is automatically set to the GUI-specific option. |  
