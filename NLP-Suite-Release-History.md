@@ -3,6 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.2 | 4/13/2023 | 1. Fixed a bug in Word2Vec GUI for Word sense induction. |  
+| 3.7.1 | 4/132/2023 | 1. improved SVO GUI layout. |  
 | 3.7.0 | 4/12/2023 | 1. improved user messages in the shape of stories GUI; 2.  added file opening in Word2Vec GUI; 3. edited the layout of the SVO GUI. |  
 | 3.6.9 | 4/10/2023 | 1. improved the GUI layout for GIS_main, SVO_main, CoNLL_table_analyzer, NER_main; 2. fixed a bug in spell_checker functions; 3. fixed a bug in timeline function in visualization_main GUI; 4. fixed a bug in the file_search_byWord_main for -K and +K; 5. added sort options in NLP_setup_IO_main for files read into the NLP Suite and extended the option to all NLP functions; 6. added a new data_visualization_basic_main GUI for boxplots and multiple bar charts (to be completed). |  
 | 3.6.8 | 3/23/2023 | 1. removed the timeout option for Stanford CoreNLP; 2. improved the messages for dates embedded in the filename in the ?HELP and Read Me buttons of several GUIs. |  
