@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.4 | 4/20/2023 | 1. fixed a bug with Gensim Word2Vec; 2. fixed bugs in both gender annotator and annotator GUIs; 3. fixed a bug in Word Sense Induction. |   
 3.7.3 | 4/16/2023 | 1. added the option of using geocoded data in GIS_main and GIS_Google_Earth_Pro_main; 2. added the option in GIS_Google_Earth_Pro_main of creating heat maps via Google Maps; 3. trapped a potential error with Word sense induction in Word2Vec_main if the words to be analysed are too infrequent for k-means; 4. trapped a potential error with wordclouds displays. |  
 | 3.7.2 | 4/13/2023 | 1. Fixed a bug in Word2Vec GUI for Word sense induction. |  
 | 3.7.1 | 4/132/2023 | 1. improved SVO GUI layout. |  
