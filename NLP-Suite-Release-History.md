@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.6 | 4/21/2023 | 1. replaced error_bad_lines=False with on_bad_lines='skip' to avoid an error with Pandas release 2.0. |  
 | 3.7.5 | 4/21/2023 | 1. fixed a bug with undefined numFiles in def compute_sentence_complexity; 2. fixed a bug in def compute_sentence_complexity for Pandas append (concat in Pandas 2.0). |  
 | 3.7.4 | 4/20/2023 | 1. fixed a bug with Gensim Word2Vec; 2. fixed bugs in both gender annotator and annotator GUIs; 3. fixed a bug in Word Sense Induction. |   
 3.7.3 | 4/16/2023 | 1. added the option of using geocoded data in GIS_main and GIS_Google_Earth_Pro_main; 2. added the option in GIS_Google_Earth_Pro_main of creating heat maps via Google Maps; 3. trapped a potential error with Word sense induction in Word2Vec_main if the words to be analysed are too infrequent for k-means; 4. trapped a potential error with wordclouds displays. |  
