@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.7.8 | 4/25/2023 | 1. Fixed a layout problem with one of the nominalization output files when processing multiple input files. |  
 | 3.7.7 | 4/22/2023 | 1. Improved the visualization of Python wordclouds for stopwords. |  
 | 3.7.6 | 4/21/2023 | 1. replaced error_bad_lines=False with on_bad_lines='skip' to avoid an error with Pandas release 2.0. |  
 | 3.7.5 | 4/21/2023 | 1. fixed a bug with undefined numFiles in def compute_sentence_complexity; 2. fixed a bug in def compute_sentence_complexity for Pandas append (concat in Pandas 2.0). |  
