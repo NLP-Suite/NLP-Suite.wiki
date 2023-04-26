@@ -31,10 +31,10 @@ The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language 
 Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
-- Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, SENNA, spaCy, Stanza)
+- Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, spaCy, Stanza)
 - topic modelling (via Mallet and Gensim)  
-- Word2Vec (word embeddings via Gensim and spaCy)
-- geocoding and mapping, automatically going from texts to maps (via Nominatim or Google and Google Earth Pro and Google Maps)
+- Word2Vec (word embeddings via BERT and Gensim)
+- geocoding and mapping, automatically going from texts to maps (via Stanford CoreNLP NER annotator, Nominatim or Google, and Google Earth Pro and Google Maps)
 - n-grams and co-occurrences with related viewer
 - word clouds
 - text readability and sentence complexity measures  
@@ -55,7 +55,7 @@ The NLP Suite also provides a wide range of **pre-processing tools** such as
 
 ### Unique Selling Proposition (USP)  
 
-The **Unique Selling Proposition (USP)** of the NLP Suite is its **easiness of use**. The NLP Suite interacts with the user with a set of user-friendly GUIs (**Graphical User Interface**) each with HELP buttons, ReadMe buttons, reminder messages that the user can turn On and Off, and TIPS files for extensive explanations of the algorithms behind the GUIs (nearly 130 TIPS files for all GUIs at present).  
+The **Unique Selling Proposition (USP)** of the NLP Suite is its **easiness of use**. The NLP Suite interacts with the user with a set of user-friendly GUIs (**Graphical User Interface**) each with hover-over help on most widgets in a GUI, HELP buttons, ReadMe buttons, reminder messages that the user can turn On and Off, and TIPS files for extensive explanations of the algorithms behind the GUIs (nearly 130 TIPS files for all GUIs at present).  
 
 Click [**here**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) for more information on the NLP Suite architecture.
 
