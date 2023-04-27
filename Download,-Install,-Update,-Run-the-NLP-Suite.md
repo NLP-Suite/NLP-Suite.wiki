@@ -84,7 +84,7 @@ Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.comman
 
   STEP2 of the NLP Suite installation process requires the freeware **Git** installed on your machine. 
 
-  **The Python packages SENNA and WordCloud require the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Windows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
+  **The Python package WordCloud requires the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Windows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
  
 Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on desktop for easy running of the NLP Suite.  
 
@@ -158,7 +158,7 @@ STEP3 will add a shortcut to your command prompt that will allow you to type NLP
 
 ## External freeware software  
 
-You will need a handful of freeware external software (JAVA JDK, Stanford CoreNLP, SENNA, WordNet, Gephi, Google Earth Pro). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK.  
+You will need a handful of freeware external software (JAVA JDK, Gephi, Google Earth Pro, Stanford CoreNLP, WordNet). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK. **After installing the NLP Suite, a GUI will makke it very easy for you to install these software packages.** 
 
 Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software.** 
  
