@@ -158,9 +158,9 @@ STEP3 will add a shortcut to your command prompt that will allow you to type NLP
 
 ## External freeware software  
 
-You will need a handful of freeware external software (JAVA JDK, Gephi, Google Earth Pro, Stanford CoreNLP, WordNet). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK. **After installing the NLP Suite, a GUI will makke it very easy for you to install these software packages.** 
+You will need a handful of freeware external software (JAVA JDK, Gephi, Google Earth Pro, MALLET, Stanford CoreNLP, WordNet). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK. 
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software) to **install external freeware software.** 
- 
+**After installing the NLP Suite, a GUI will make it very easy for you to install these software packages.**  
+
 ---
 
