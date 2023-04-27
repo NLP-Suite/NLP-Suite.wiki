@@ -28,7 +28,8 @@ The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language 
 - parser (via several different types of parsing algorithms: spaCy, Stanford CoreNLP, Stanza)
 - specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis)
 
-Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis**  
+Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis** including the cutting-edge **BERT**
+ 
 - sentiment analysis (and related calculation and visualization of the `shape of stories`)
 - knowledge-base annotators (DBpedia, YAGO, WordNet)
 - Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, spaCy, Stanza)
