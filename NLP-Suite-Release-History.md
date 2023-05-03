@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.2 | 5/3/2023 | 1. improved the gender algorithms with Social Security data. |  
 | 3.8.1 | 4/28/2023 | 1. fixed bug for missing labels_x_indented_indented_coordinate for Mac in GUI_IO_util. |  
 | 3.8.0 | 4/27/2023 | 1. improved the I/O options in the GIS GUI. |  
 | 3.7.9 | 4/26/2023 | 1. fixed a __ in output filenames of nominalization files; 2. added the opening of output chart files to MALLET output; 3. fixed a bug in filesToOpen in SVO. |  
