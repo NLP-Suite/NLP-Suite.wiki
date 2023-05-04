@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.8.3 | 5/4/2023 | 1. improved the chart output format of the CoNLL_table_analyzer GUI; 2. improved the N-Grams/Co-Occurrences VIEWER GUI. |  
 | 3.8.2 | 5/3/2023 | 1. improved the gender algorithms with Social Security data. |  
 | 3.8.1 | 4/28/2023 | 1. fixed bug for missing labels_x_indented_indented_coordinate for Mac in GUI_IO_util. |  
 | 3.8.0 | 4/27/2023 | 1. improved the I/O options in the GIS GUI. |  
