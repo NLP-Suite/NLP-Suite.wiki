@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.8.6 | 5/11/2023 | 1. Improved the use of US social security first names databases in the html_annotator_gender GUI. |  
+| 3.8.6 | 5/11/2023 | 1. added videos to several GUIs; 2. improved the use of US social security first names databases in the html_annotator_gender GUI. |  
 | 3.8.5 | 5/5/2023 | 1. fixed a bug in Co-Occurrence VIEWER with a date option selected. |  
 | 3.8.4 | 5/5/2023 | 1. added the boxplot and comparative bar chart options to the data_visualization_basic GUI; 2. consolidated all charts in a single charts_util; 3. fixed a bug in Sankey chart when using 2 variables only. |  
 | 3.8.3 | 5/4/2023 | 1. improved the chart output format of the CoNLL_table_analyzer GUI; 2. improved the N-Grams/Co-Occurrences VIEWER GUI. |  
