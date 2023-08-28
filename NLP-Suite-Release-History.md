@@ -3,8 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 3.9.1 | 8/27/2023 | **1.** Fixed a bug in NLP_menu_main when selecting the option "Sample corpus (ALL options GUI)" under Pre-processing tools;
-**2.** improved the display of user messages about the RUN button with wrong/missing IO information; **3.** fixed a bug of missing file for timechart in data_visualization_main; **4.** added TIPS file for specialized visuals to the data_visualization GUI. |
+| 3.9.1 | 8/27/2023 | **1.** Fixed a bug in NLP_menu_main when selecting the option "Sample corpus (ALL options GUI)" under Pre-processing tools; **2.** improved the display of user messages about the RUN button with wrong/missing IO information; **3.** fixed a bug of missing file for timechart in data_visualization_main; **4.** added TIPS file for specialized visuals to the data_visualization GUI. |
 | 3.9.0 | 8/23/2023 | **1.** Edited the GIS scripts to avoid asking for Goggle geocoder API when using Nominatim as geocoder; **2.** edited GUI_util to replace Image.ANTIALIAS, no longer supported, with Image.LANCZOS.
 | 3.8.8 | 8/13/2023 | Release 3.8.8 reflects a **large number of bug fixes and improvements**, the result of summer 2023 work on the NLP Suite.  
 | 3.8.7 | 6/4/2023 | **1.** rewrote the SVO_util functions, fixing bugs with spaCy and Stanza SVO; **2.** made the SVO GUI more user-friendly; **3.** fixed bug in style analysis GUI; **4.** added the chart visualization to BERT NER; **5.** uniformed the output layout of spaCy NER to all other NER packages; **6.** fixed a bug in reminders; **7** fixed bugs in the opening of output files in the CoNLL_table_analyzer_main GUI; **8.** fixed bugs in the statistics_csv_main GUIs.
