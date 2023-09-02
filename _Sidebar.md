@@ -1,5 +1,7 @@
 [**Home**](https://github.com/NLP-Suite/NLP-Suite/wiki)
 
+[**What's new in this & previous releases**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)  
+
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)  
 &emsp;[**What the NLP Suite does**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#What-the-NLP-Suite-does)  
 &emsp;[**The history**](https://github.com/NLP-Suite/NLP-Suite/wiki#A-brief-history-of-the-NLP-Suite)  
@@ -14,5 +16,3 @@
 &emsp;[**Quick download & install**](https://github.com/NLP-Suite/NLP-Suite/releases)  
 
 [**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))  
-
-[**What's new in this & previous releases**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)  
