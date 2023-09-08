@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.4 | 9/7/2023 | **1.** fixed a bug in wordclouds_main GUI with wrong filename; **2.** fixed a bug with Mac external software installation. | 
 | 3.9.3 | 9/1/2023 | **1.** Improved the display of information when clicking on a Google Earth Pro pin in GIS_main; **2.** improved the user interface in the functions behind the NLP_setup_external_software_main.py GUI; **3.** fixed a filename bug in opening the config file NLP_default_package_language_config.csv; **4.** fixed a bug in GUI-specific I/O configuration not updating. |
 | 3.9.2 | 8/28/2023 | **1.** removed config directory from git push. |
 | 3.9.1 | 8/27/2023 | **1.** Fixed a bug in NLP_menu_main when selecting the option "Sample corpus (ALL options GUI)" under Pre-processing tools; **2.** improved the display of user messages about the RUN button with wrong/missing IO information; **3.** fixed a bug of missing file for timechart in data_visualization_main; **4.** added TIPS file for specialized visuals to the data_visualization GUI. |
