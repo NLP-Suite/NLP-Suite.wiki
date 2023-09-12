@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 3.9.7 | 9/12/2023 | **1.** fixed a bug when opening the CoNLL table analyzer from the parser GUI; **2.** fixed a potential bug in the saving of NLP_default_IO_config.csv; **3.** improved the user-interface errors when reading corpus files with wrong I/O information. |  
 | 3.9.6 | 9/10/2023 | **1.** improved the user interaction when there are missing IO values; **2.** removed the line import RF_charts_treemaper_util from data_visualization util; **3.** fixed a bug in file_search_byWord_util. |  
 | 3.9.5 | 9/8/2023 | **1.** improved the display of menu options in NLP_menu_main GUI to avoid multiple selections. |  
 | 3.9.4 | 9/7/2023 | **1.** fixed a bug in wordclouds_main GUI with wrong filename; **2.** fixed a bug with Mac external software installation. | 
