@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.0.0 | 9/22/2023 | **1.** Fixed a minor issue in the parsers_annotators_main with the CoNLL_table_analyzer checkbox state (normal/disabled); **2.** uniformed the MAC & Windows width for OK + Reset Show buttons in all GUIs. |  
 | 3.9.9 | 9/21/2023 | **1.** uniformed the width of Open file/dictionary buttons in all GUIs; **2.** improved the layout of the html_gender_annotator GUI; **3.** fixed a bug with language selection in Stanza. |  
 | 3.9.8 | 9/18/2023 | **1.** added a series of checks to the NLP_setup_package_language_main.py to avoid setup errors; **2.** Added the POTUS_webscraper based on beautifulsoup to extract POTUS speeches; **3.** fixed bugs in the creation of Excel charts; **4.** fixed bugs in TIPS filenames. |  
 | 3.9.7 | 9/12/2023 | **1.** fixed a bug when opening the CoNLL table analyzer from the parser GUI; **2.** fixed a potential bug in the saving of NLP_default_IO_config.csv; **3.** improved the user-interface errors when reading corpus files with wrong I/O information. |  
