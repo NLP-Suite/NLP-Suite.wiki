@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.0.2 | 9/24/2023 | **1.** Improved ?HELP and TIPS to remind the user that clausal tags are available ONLY when using Stanford CoreNLP PCFG parser (the nn parser does NOT produce clausal tags). |  
 | 4.0.1 | 9/23/2023 | **1.** Fixed an error with the reading of files when a specific sort order is specified. |  
 | 4.0.0 | 9/22/2023 | **1.** Fixed a minor issue in the parsers_annotators_main with the CoNLL_table_analyzer checkbox state (normal/disabled); **2.** uniformed the MAC & Windows width for OK + Reset Show buttons in all GUIs. |  
 | 3.9.9 | 9/21/2023 | **1.** uniformed the width of Open file/dictionary buttons in all GUIs; **2.** improved the layout of the html_gender_annotator GUI; **3.** fixed a bug with language selection in Stanza. |  
