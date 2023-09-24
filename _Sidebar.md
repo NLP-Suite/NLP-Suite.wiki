@@ -14,5 +14,3 @@
 
 [**Install the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)  
 &emsp;[**Quick download & install**](https://github.com/NLP-Suite/NLP-Suite/releases)  
-
-[**FAQ (Frequently Asked Questions)**](https://github.com/NLP-Suite/NLP-Suite/wiki/FAQ-(Frequently-Asked-Questions))  
