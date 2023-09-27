@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.0.5 | 9/27/2023| **1.** trapped user errors in Sunburst and Treemap. |  
 | 4.0.4 | 9/26/2023 | **1.** revised the data_visualization_1 and data_visualization_2 scripts. |  
 | 4.0.3 | 9/25/2023 | **1.** improved STEP2 for Mac; **2.** fixed a display overlap between Document and Sentence in GIS description field; **3.** added 2 TIPS files; **4.** fixed a display overlap in all GUIs with the Release version. |  
 | 4.0.2 | 9/24/2023 | **1.** Improved ?HELP and TIPS to remind the user that clausal tags are available ONLY when using Stanford CoreNLP PCFG parser (the nn parser does NOT produce clausal tags). |  
