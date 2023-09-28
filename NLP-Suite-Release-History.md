@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.0.6 | 9/27/2023 | **1.** fixed all bugs in the data_visualization_1_main.py GUI; **2.** fixed bugs with the Gephi_util.py; **3.** fixed bugs with Gephi_util. |  
 | 4.0.5 | 9/27/2023| **1.** trapped user errors in Sunburst and Treemap. |  
 | 4.0.4 | 9/26/2023 | **1.** revised the data_visualization_1 and data_visualization_2 scripts. |  
 | 4.0.3 | 9/25/2023 | **1.** improved STEP2 for Mac; **2.** fixed a display overlap between Document and Sentence in GIS description field; **3.** added 2 TIPS files; **4.** fixed a display overlap in all GUIs with the Release version. |  
