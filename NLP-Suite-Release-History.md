@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.0.9 | 9/29/2023 | **1.** fixed a display problem with charts by group columns (e.g., By Document). |  
 | 4.0.8 | 9/29/2023 | **1.** fixed an inconsequential bug in the export of sentiment analysis scores for Stanza; **2.** fixed a bug in the export of charts for sentiment analysis scores. |  
 | 4.0.7 | 9/28/2023 | **1.** Further improved error trapping for the sunburst visualization option; **2.** further improved the layout design of the DB_PCACE_data_analyzer_main GUI. |  
 | 4.0.6 | 9/27/2023 | **1.** fixed all bugs in the data_visualization_1_main.py GUI; **2.** fixed bugs with the Gephi_util.py; **3.** fixed bugs with Gephi_util. |  
