@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.0 | 9/30/2023 | **1.** fixed bugs in the creation of charts for document statistics and other charts; **2.** improved the output layout for sentiment analysis algorithms. |  
 | 4.0.9 | 9/29/2023 | **1.** fixed a display problem with charts by group columns (e.g., By Document). |  
 | 4.0.8 | 9/29/2023 | **1.** fixed an inconsequential bug in the export of sentiment analysis scores for Stanza; **2.** fixed a bug in the export of charts for sentiment analysis scores. |  
 | 4.0.7 | 9/28/2023 | **1.** Further improved error trapping for the sunburst visualization option; **2.** further improved the layout design of the DB_PCACE_data_analyzer_main GUI. |  
