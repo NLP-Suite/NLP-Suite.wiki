@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.2 | 10/1/2023 | **1.** made further improvements to the GIS algorithms. |  
 | 4.1.1 | 10/1/2023 | **1.** fixed bugs in the GIS algorithms. |  
 | 4.1.0 | 9/30/2023 | **1.** fixed bugs in the creation of charts for document statistics and other charts; **2.** improved the output layout for sentiment analysis algorithms. |  
 | 4.0.9 | 9/29/2023 | **1.** fixed a display problem with charts by group columns (e.g., By Document). |  
