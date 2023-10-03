@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.3 | 10/3/2023 | **1.** added a series of checks in the data visualization 2 GUI for Boxplots; **2.** added two updated TIPS files for data visualization; **3.** added a try/except for the Sankey charts. |  
 | 4.1.2 | 10/1/2023 | **1.** made further improvements to the GIS algorithms. |  
 | 4.1.1 | 10/1/2023 | **1.** fixed bugs in the GIS algorithms. |  
 | 4.1.0 | 9/30/2023 | **1.** fixed bugs in the creation of charts for document statistics and other charts; **2.** improved the output layout for sentiment analysis algorithms. |  
