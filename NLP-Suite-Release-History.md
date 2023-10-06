@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.6 | 10/6/2023 | **1.** completed the rewriting of the N-grams Viewer (Co-Occurrences Viewer still does not process date information). |  
 | 4.1.5 | 10/5/2023 | **1.** fixed a bug with the opening of coreference files. |  
 | 4.1.4 | 10/4/2023 | **1.** fixed a bug with Gephi; **2.** fixed bugs in the function statistics_csv_util.compute_csv_column_frequencies with no groups; **3.** fixed the wrong display of Infinitive verbs frequency. |  
 | 4.1.3 | 10/3/2023 | **1.** added a series of checks in the data visualization 2 GUI for Boxplots; **2.** added two updated TIPS files for data visualization; **3.** added a try/except for the Sankey charts. |  
