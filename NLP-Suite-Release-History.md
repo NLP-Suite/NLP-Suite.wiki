@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.7 | 10/7/2023 | **1.** fixed bugs in the export of files for the SVO algorithm. |  
 | 4.1.6 | 10/6/2023 | **1.** completed the rewriting of the N-grams Viewer (Co-Occurrences Viewer still does not process date information). |  
 | 4.1.5 | 10/5/2023 | **1.** fixed a bug with the opening of coreference files. |  
 | 4.1.4 | 10/4/2023 | **1.** fixed a bug with Gephi; **2.** fixed bugs in the function statistics_csv_util.compute_csv_column_frequencies with no groups; **3.** fixed the wrong display of Infinitive verbs frequency. |  
