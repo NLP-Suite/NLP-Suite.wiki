@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.1.9 | 10/9/2023 | **1.** fixed a bug in the WordNet GUI with the column header 'Word' (expected 'Term') leading to Key error. |  
 | 4.1.8 | 10/8/2023 | **1.** fixed a config filename bug in coreference_main.py |  
 | 4.1.7 | 10/7/2023 | **1.** fixed bugs in the export of files for the SVO algorithm. |  
 | 4.1.6 | 10/6/2023 | **1.** completed the rewriting of the N-grams Viewer (Co-Occurrences Viewer still does not process date information). |  
