@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.2.0 | 10/11/2023 | **1.** In the Style analysis GUI, modified the Vocabulary analysis option for Short words (<4 characters) to compute, instead, the word length for all words in a corpus; **2.** fixed bug in wordclouds_util word_str referenced before assignment. |  
 | 4.1.9 | 10/9/2023 | **1.** fixed a bug in the WordNet GUI with the column header 'Word' (expected 'Term') leading to Key error. |  
 | 4.1.8 | 10/8/2023 | **1.** fixed a config filename bug in coreference_main.py |  
 | 4.1.7 | 10/7/2023 | **1.** fixed bugs in the export of files for the SVO algorithm. |  
