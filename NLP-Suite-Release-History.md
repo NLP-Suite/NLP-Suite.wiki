@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.2.3 | 10/15/2023 | **1.** prepared the work for multi-name locations (e.g., United States, US); **2.** set the default Google Earth Pro pin color to red. |  
 | 4.2.2 | 10/12/2023 | **1.** prepared the work for multi-word locations incorrectly tagged by CoreNLP NER annotator; **2.** added Future to verb tenses in the CoNLL_verb_analysis_util. |  
 | 4.2.1 | 10/12/2023 | **1.** added M.K.A. Halliday's high-value, median-value, and low-value classification of modal verbs in CoNLL_verb_analysis_util; **2.** added a wordcloud display to the output of a CoNLL_table_search_util.py. |  
 | 4.2.0 | 10/11/2023 | **1.** In the Style analysis GUI, modified the Vocabulary analysis option for Short words (<4 characters) to compute, instead, the word length for all words in a corpus; **2.** fixed bug in wordclouds_util word_str referenced before assignment. |  
