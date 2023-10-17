@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.2.4 | 10/16/2023 | **1.** completed the development of GIS pipeline; **2.** rewrote the n-grams algorithms leading to greater efficiency (15 minutes instead of 5 hours for the GWR corpus). |  
 | 4.2.3 | 10/15/2023 | **1.** prepared the work for multi-name locations (e.g., United States, US); **2.** set the default Google Earth Pro pin color to red. |  
 | 4.2.2 | 10/12/2023 | **1.** prepared the work for multi-word locations incorrectly tagged by CoreNLP NER annotator; **2.** added Future to verb tenses in the CoNLL_verb_analysis_util. |  
 | 4.2.1 | 10/12/2023 | **1.** added M.K.A. Halliday's high-value, median-value, and low-value classification of modal verbs in CoNLL_verb_analysis_util; **2.** added a wordcloud display to the output of a CoNLL_table_search_util.py. |  
