@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.2.6 | 10/18/2023 | **1.** completed the n-grams algorithms with all options implemented; **2.** fixed bugs in the n-grams/co-occurrence VIEWER algorithms; **3.** added error trapping in the knowledge_graphs_WordNet_main; **4.** added a chart of countries found by the geocoder used for GIS. |  
 | 4.2.5 | 10/17/2023 | **1.** fixed a bug in the N-grams VIEWER when splitting multiple-word search words (e.g., Hong Kong). |  
 | 4.2.4 | 10/16/2023 | **1.** completed the development of GIS pipeline; **2.** rewrote the n-grams algorithms leading to greater efficiency (15 minutes instead of 5 hours for the GWR corpus). |  
 | 4.2.3 | 10/15/2023 | **1.** prepared the work for multi-name locations (e.g., United States, US); **2.** set the default Google Earth Pro pin color to red. |  
