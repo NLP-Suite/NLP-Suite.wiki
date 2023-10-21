@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.2.9 | 10/21/2023 | **1.** reorganized the style_analysis and NGrams_CoOccurrences GUI; **2.** in the CoNLL_table_analyzer and file_search_byWord GUIs added the options of searching for a word and extracting neighboring words (TO BE COMPLETED); **3.** improved the efficiency of the ngrams algorithms. |  
 | 4.2.8 | 10/19/2023 | **1.** improved the Ngrams_CoOccurrences_Viewer functions. |  
 | 4.2.7 | 10/18/2023 | **1.** improved the display of output from the CoNLL_table_analyzer. |  
 | 4.2.6 | 10/18/2023 | **1.** completed the n-grams algorithms with all options implemented; **2.** fixed bugs in the n-grams/co-occurrence VIEWER algorithms; **3.** added error trapping in the knowledge_graphs_WordNet_main; **4.** added a chart of countries found by the geocoder used for GIS. |  
