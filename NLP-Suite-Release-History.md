@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.3.1 | 10/22/2023 | **1.** added SVO_main.py. |  
 | 4.3.0 | 10/22/2023 | **1.** added the N-grams search option in the NGrams_CoOccurrences_main GUI; **2.** added the code to deal with multi-word NER values (e.g., PERSON, COUNTRY) split in two records by CoreNLP; **3.** added back SVO_main.py accidentally deleted. |  
 | 4.2.9 | 10/21/2023 | **1.** reorganized the style_analysis and NGrams_CoOccurrences GUI; **2.** in the CoNLL_table_analyzer and file_search_byWord GUIs added the options of searching for a word and extracting neighboring words (TO BE COMPLETED); **3.** improved the efficiency of the ngrams algorithms. |  
 | 4.2.8 | 10/19/2023 | **1.** improved the Ngrams_CoOccurrences_Viewer functions. |  
