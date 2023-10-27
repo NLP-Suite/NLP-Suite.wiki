@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.7 | 10/27/2023 | **1.** completed the work on nominalization. |  
 | 4.4.6 | 10/26/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields; **2.** added several warnings to pandas 2.0.2 incompatible with Gensim, charts, etc.; **3.** fixed minor bugs of variable names; **4.** continued the work on nominalization (a time chart to be added). |  
 | 4.4.5 | 10/25/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields. |  
 | 4.3.4 | 10/24/2023 | **1.** improved both the nominalization algorithms to account for typical nominalized verb ending (e.g., ion, ment) and the nominalization TIPS file. |  
