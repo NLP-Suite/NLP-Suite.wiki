@@ -3,7 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 4.4.4 | 10/25/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields. |  
+| 4.4.6 | 10/26/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields; **2.** added several warnings to pandas 2.0.2 incompatible with Gensim, charts, etc.; **3.** fixed minor bugs of variable names; **4.** continued the work on nominalization (a time chart to be added). |  
+| 4.4.5 | 10/25/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields. |  
 | 4.3.4 | 10/24/2023 | **1.** improved both the nominalization algorithms to account for typical nominalized verb ending (e.g., ion, ment) and the nominalization TIPS file. |  
 | 4.3.3 | 10/24/2023 | **1.** prepared the data_visualization_1_main.py GUI to process multiple selections of fields/search values. TO BE CONTINUED; **2.** added Sankey charts to the n-grams search in NGrams_CoOccurrences_main GUI; **3.** fixed an Excel chart display with MALLET topic modelling; **4.** fixed a bug in style_analysis_main for the hapax_words variable not assigned; **5.** added the colormap chart option to data_visualization1_main; **6.** added Sankey charts to coreference output. |  
 | 4.3.2 | 10/23/2023 | **1.** prepared the data_visualization_1_main.py GUI to process multiple selections of fields/search values. TO BE CONTINUED. |  
