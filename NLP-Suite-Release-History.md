@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.9 | 10/28/2023 | **1.** improved the n-grams scripts; **2.** added a line chart to the n-gram search for 1-grams; **3.** corrected the sort in the function get_data_to_be_plotted_with_counts leaving sorting in the order of the x-axis values. |  
 | 4.4.8 | 10/27/2023 | **1.** nominalization creates a line chart with values by date if the files embed a date. |  
 | 4.4.7 | 10/27/2023 | **1.** completed the work on nominalization. |  
 | 4.4.6 | 10/26/2023 | **1.** completed the work on generalizing the special charts to process any number and types of csv file fields; **2.** added several warnings to pandas 2.0.2 incompatible with Gensim, charts, etc.; **3.** fixed minor bugs of variable names; **4.** continued the work on nominalization (a time chart to be added). |  
