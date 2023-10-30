@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.1 | 10/29/2023 | **1.** completed the search function for N-grams; **2.** added wordcloud display in the word search functions; **3.** fixed a bug in pulling up N-grams from the NLP_menu_main GUI. |  
 | 4.4.0 | 10/29/2023 | **1.** improved the n-grams scripts; **2.** organized N-grams output by n-gram number; **3.** added a line chart to the n-gram search for 1-grams; **4.** corrected the sort in the function  get_data_to_be_plotted_with_counts leaving sorting in the order of the x-axis values. |  
 | 4.3.9 | 10/28/2023 | **1.** improved the n-grams scripts; **2.** added a line chart to the n-gram search for 1-grams; **3.** corrected the sort in the function get_data_to_be_plotted_with_counts leaving sorting in the order of the x-axis values. |  
 | 4.3.8 | 10/27/2023 | **1.** nominalization creates a line chart with values by date if the files embed a date. |  
