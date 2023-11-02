@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.3 | 11/1/2023 | **1.** fixed bugs in N-grams search function with Sankey visualization; **2.** improved the layout of the style analysis GUI; **3.** completed the development work of the file search by word with wordclouds visualization; **4.** completed the development work of the n-grams search with wordclouds visualization. | 
 | 4.4.2 | 10/30/2023 | **1.** moved the corpus statistics under the text statistics GUI and out of style analysis. |  
 | 4.4.1 | 10/29/2023 | **1.** completed the search function for N-grams; **2.** added wordcloud display in the word search functions; **3.** fixed a bug in pulling up N-grams from the NLP_menu_main GUI. |  
 | 4.4.0 | 10/29/2023 | **1.** improved the n-grams scripts; **2.** organized N-grams output by n-gram number; **3.** added a line chart to the n-gram search for 1-grams; **4.** corrected the sort in the function  get_data_to_be_plotted_with_counts leaving sorting in the order of the x-axis values. |  
