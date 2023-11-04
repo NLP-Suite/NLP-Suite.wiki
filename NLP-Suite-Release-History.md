@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.5 | 11/4/2023 | **1.** added Python folium pin map and heatmap to the GIS_pipeline; **2.** uniformed the layout of several GUIs when further GUI options are suggested, using a dropdown menu instead of a button. |  
 | 4.4.4 | 11/2/2023 | **1.** added the option of users selecting the type of chart to be displayed (bar, line, radar); **2.** fixed bugs with plotLy charts; **3.** fixed bugs in ngrams and file searches when users select the wrong file/search word. |  
 | 4.4.3 | 11/1/2023 | **1.** fixed bugs in N-grams search function with Sankey visualization; **2.** improved the layout of the style analysis GUI; **3.** completed the development work of the file search by word with wordclouds visualization; **4.** completed the development work of the n-grams search with wordclouds visualization. | 
 | 4.4.2 | 10/30/2023 | **1.** moved the corpus statistics under the text statistics GUI and out of style analysis. |  
