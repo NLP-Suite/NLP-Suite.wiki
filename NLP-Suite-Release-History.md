@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.4.9 | 11/12/2023 | **1.** fixed a bug with Plotly capitalized. |  
 | 4.4.8 | 11/12/2023 | **1.** added a check on the number of variables required by the various Excel/plotly charts; **2.** improved the layout of the data_visualization_2_main GUI; **3.** improved the user interaction in dealing with charts with improved dropdown menus. |  
 | 4.4.7 | 11/11/2023 | **1.** fixed various bugs in the search functions; **2.** uniformed the name of output directories for searches of various types (word, sentence, n-grams); **3.** added the option of searching for co-occurring words with sentence (rather than document) in NGrams_CoOccurrences_main; **4.** added the option of filtering data when drawing sunburst or treemap charts; **5.** added the option of computing and visualizing WordNet aggregated lemma values for POS nouns and POS verbs in the CoNLL_table_analyzer; **6.** added the Excel/plotly option in data_visualization_2_main GUI (**TO BE COMPLETED**); **7.** added a Sankey chart to the gender annotator; **8.** removed the legend from the Excel charts when only 1 series is processed. |  
 | 4.4.6 | 11/4/2023 | **1.** added the option of creating Excel/Plotly charts in the data_visualization_2_main GUI; **2.** fixed bug in N-grams VIEWER GUI. |  
