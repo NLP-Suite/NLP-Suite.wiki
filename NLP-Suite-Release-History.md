@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.5.3 | 11/21/2023 | **1.** fixed a bug with wordcloud visualization when using a csv file in input; **2.** extended the POS NPOUN to include proper nouns in Wordclouds; **3.** added a checkbox to compute corpus statistics by POS (Part of Speech) tag value in the statistics_txt_main GUI; **4.** uniformed the handling of ,'GUIs available for more options' in all GUIs that rely on the checkbox and menu. |  
 | 4.5.2 | 11/19/2023 | **1.** fixed minor bugs in the search functions; **2.** added the heatmap for topic composition and keys to MALLET topic modeling; **3.** added the script charts_matplotlib_seaborn_util to the NLP Suite. | 
 | 4.5.1 | 11/17/2023 | **1.** added CLOSE button to coref results and passed the right file back to SVO when doing manual coreferencing. | 
 | 4.5.0 | 11/16/2023 | **1.** fixed bug in verb analysis in the CoNLL table analyzer; **2.** improved the layout of the NGrams_CoOccurrences_main GUI; **3.** improved the user interaction for NGrams_CoOccurrences_main GUI; **4.** fixed a bug in SVO for GIS information; **5.** improved the display of GIS information in SVO to take into account multi-word locations; **6.** improved the handling of NER PERSON in SVO; **7.** changed the default display of wordcloud setting collocation to False. | 
