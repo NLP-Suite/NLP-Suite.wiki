@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.5.5 | 11/27/2023 | **1.** fixed a bug in the creation of a wordcloud with an empty input file; **2.** added an Organizations column in the SVO output; **3.** improved Stanford CoreNLP SVO using entitymentions values for Subjects and Objects; **4.** introduced a new GUI for a pipeline of data quality algorithms (file_checker_pre_processing_pipeline_main.py). |  
 | 4.5.4 | 11/22/2023 | **1.** fixed a bug in the export of the NER dataframe in Stanford_CoreNLP_util that prevented the visualization of NER charts. |  
 | 4.5.4 | 11/22/2023 | **1.** in the SVO wordclouds visualization, set the collocations parameter to False to avoid potential repetition of the same words; **2.** added new options to the dropdown menus in NLP_menu_main for statistical tools of textual analysis; **3.** fixed chart display bugs in the computation of clause, noun, verb, function words in the CoNLL table analyzer; **4.** added computation of overall noun and verb lists and frequencies in the CoNLL table analyzer. |  
 | 4.5.3 | 11/21/2023 | **1.** fixed a bug with wordcloud visualization when using a csv file in input; **2.** extended the 'Different colors by POS tags option in wordclouds to include proper nouns; **3.** added a checkbox to compute corpus statistics by POS (Part of Speech) tag value in the statistics_txt_main GUI; **4.** uniformed the handling of 'GUIs available for more options' in all GUIs that rely on the checkbox and menu. |  
