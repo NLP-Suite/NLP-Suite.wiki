@@ -41,7 +41,7 @@ Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a b
 - text readability and sentence complexity measures  
 - nominalization
 
-The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents, at the **individual document** level, and at the **sentence level**.
+The NLP Suite provides a wide range of **data visualization tools**: from geographic maps, to wordclouds, network graphs, charts of all kinds, Sankey charts, sunburst charts, boxplots, treemaps, color maps.
 
 The NLP Suite also provides a wide range of **pre-processing tools** such as   
 - file type converters from pdf/docx to txt 
@@ -52,9 +52,9 @@ The NLP Suite also provides a wide range of **pre-processing tools** such as
 - document similarities  
 - data handling scripts, such as `database and SQL`  
 
-![image](https://github.com/NLP-Suite/NLP-Suite/assets/79026295/cacffe99-8d12-407d-b180-29a934f23291)
+The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents, at the **individual document** level, and at the **sentence level**.
 
-The NLP Suite provides a wide range of **data visualization tools**: from geographic maps, to wordclouds, network graphs, charts of all kinds, Sankey charts, sunburst charts, boxplots, treemaps, color maps.
+![image](https://github.com/NLP-Suite/NLP-Suite/assets/79026295/cacffe99-8d12-407d-b180-29a934f23291)
 
 ### Unique Selling Proposition (USP)  
 
