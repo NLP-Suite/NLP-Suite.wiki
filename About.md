@@ -54,6 +54,8 @@ The NLP Suite also provides a wide range of **pre-processing tools** such as
 
 ![image](https://github.com/NLP-Suite/NLP-Suite/assets/79026295/cacffe99-8d12-407d-b180-29a934f23291)
 
+The NLP Suite provides a wide range of **data visualization tools**: from geographic maps, to wordclouds, network graphs, charts of all kinds, Sankey charts, sunburst charts, boxplots, treemaps, color maps.
+
 ### Unique Selling Proposition (USP)  
 
 The **Unique Selling Proposition (USP)** of the NLP Suite is its **easiness of use**. The NLP Suite interacts with the user with a set of user-friendly GUIs (**Graphical User Interface**) (over 50 GUIs at present), each GUI with `hover-over help` on most widgets, `HELP buttons`, `ReadMe buttons`, `reminder messages` that the user can turn On and Off, `videos`, and `TIPS files` for extensive explanations of the algorithms behind the GUIs (over 150 TIPS files for all GUIs at present).  
