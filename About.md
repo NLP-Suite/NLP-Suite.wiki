@@ -52,7 +52,7 @@ The NLP Suite also provides a wide range of **pre-processing tools** such as
 - document similarities  
 - data handling scripts, such as `database and SQL`  
 
-![image](https://i.imgur.com/Z2WtX8S.jpg)
+![image](https://github.com/NLP-Suite/NLP-Suite/assets/79026295/cacffe99-8d12-407d-b180-29a934f23291)
 
 ### Unique Selling Proposition (USP)  
 
