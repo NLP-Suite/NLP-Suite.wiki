@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.5.8 | 1/17/2024 | **1.** edited the HELP? and hover-over info for normalization and data transformation. Both options are now available. **2.** added Mac and Windows readme beta versions to help with installations. |  
 | 4.5.7 | 1/13/2024 | **1.** introduced the normalization option (i.e., dividing results by document size) and data transformation (e.g., log) options for plotting; **2.** fixed bugs in the computing of hapax values from Style analysis GUI; **3.** fixed wrong warning in SVO GUI for gender and quote annotators; **4.** added Sankey charts to SVO output. |  
 | 4.5.6 | 11/27/2023 | **1.** fixed a bug in the creation of a wordcloud with an empty input file; **2.** added an Organizations column in the SVO output; **3.** improved Stanford CoreNLP SVO using entitymentions values for Subjects and Objects; **4.** introduced a new GUI for a pipeline of data quality algorithms (file_checker_pre_processing_pipeline_main.py). |  
 | 4.5.5 | 11/22/2023 | **1.** fixed a bug in the export of the NER dataframe in Stanford_CoreNLP_util that prevented the visualization of NER charts. |  
