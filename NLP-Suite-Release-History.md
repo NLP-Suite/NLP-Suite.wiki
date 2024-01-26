@@ -3,7 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 4.6.0 | 1/22/2025 | **1.** fixed a bug in the NLP_menu_main when selecting the Co-Occurrences VIEWER and N-Grams VIEWER; **2.** removed the unnamed column in n-grams csv output thus removing a bug in the Search word(s) option in the N-grams Co-Occurrences GUI. | 
+| 4.6.1 | 1/25/2024 | **1.** fixed potential bug in importing stanza; **2.** fixed bug in computing document(s) statistics. |  
+| 4.6.0 | 1/24/2024 | **1.** fixed a bug in the NLP_menu_main when selecting the Co-Occurrences VIEWER and N-Grams VIEWER; **2.** removed the unnamed column in n-grams csv output thus removing a bug in the Search word(s) option in the N-grams Co-Occurrences GUI. | 
 | 4.5.9 | 1/22/2024 | **1. removed the txt version of readme files and left md versions only; 2. changed a test for internet connection from Bing to Google. |  
 | 4.5.8 | 1/17/2024 | **1.** edited the HELP? and hover-over info for normalization and data transformation. Both options are now available. **2.** added Mac and Windows readme beta versions to help with installations. |  
 | 4.5.7 | 1/13/2024 | **1.** introduced the normalization option (i.e., dividing results by document size) and data transformation (e.g., log) options for plotting; **2.** fixed bugs in the computing of hapax values from Style analysis GUI; **3.** fixed wrong warning in SVO GUI for gender and quote annotators; **4.** added Sankey charts to SVO output. |  
