@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.6.3 | 1/29/2024 | **1.** fixed a bug in a function call in the file_checker_converter_cleaner_main due to wrong number of parameters passed; **2.** changed the requirements.txt files setting specific package versions to avoid dependency errors (wordcloud, Pillow, stanza). |  
 | 4.6.2 | 1/26/2024 | **1.** fixed a bug by changing several lines of codes from 1 to 0 (e.g., a['Sort order'][0]) in the function def getFileList(). | 
 | 4.6.1 | 1/25/2024 | **1.** fixed potential bug in importing stanza; **2.** fixed bug in computing document(s) statistics. |  
 | 4.6.0 | 1/24/2024 | **1.** fixed a bug in the NLP_menu_main when selecting the Co-Occurrences VIEWER and N-Grams VIEWER; **2.** removed the unnamed column in n-grams csv output thus removing a bug in the Search word(s) option in the N-grams Co-Occurrences GUI. | 
