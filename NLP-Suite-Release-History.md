@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.6.5 | 2/2/2024 | **1.** fixed bug in NLP_menu_main for Co-Occurrences and N-grams options as not available. |  
 | 4.6.4 | 1/31/2024 | **1.** fixed a bug in the merge_main.py with wrong number of parameters; **2.** fixed bug with missing TIPS; **3.** fixed a bug with N-grams option for determiners. |  
 | 4.6.3 | 1/29/2024 | **1.** fixed a bug in a function call in the file_checker_converter_cleaner_main due to wrong number of parameters passed; **2.** changed the requirements.txt files setting specific package versions to avoid dependency errors (wordcloud, Pillow, stanza). |  
 | 4.6.2 | 1/26/2024 | **1.** fixed a bug by changing several lines of codes from 1 to 0 (e.g., a['Sort order'][0]) in the function def getFileList(). | 
