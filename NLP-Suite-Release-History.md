@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.6.7 | 2/6/2024 | **1.** fixed bug in file_search_byWord_main when running the case sensitive/insensitive option. |  
 | 4.6.6 | 2/5/2024 | **1.** added a vocab csv output file when computing 1-grams (charts to be added soon); **2.** fixed potential bug with Stanza not installed in NLP_menu_main when selecting Setup default NLP parsers & annotators... **3.** fixed a bug in data_visualization_main_1 with the Treemap option. |  
 | 4.6.5 | 2/2/2024 | **1.** fixed bug in NLP_menu_main for Co-Occurrences and N-grams options as not available. |  
 | 4.6.4 | 1/31/2024 | **1.** fixed a bug in the merge_main.py with wrong number of parameters; **2.** fixed bug with missing TIPS; **3.** fixed a bug with N-grams option for determiners. |  
