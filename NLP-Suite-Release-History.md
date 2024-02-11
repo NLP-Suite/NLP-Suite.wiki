@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.6.9 | 2/11/2024 | **1.** fixed a bug in the display of headers in file_search_byWord; **2.** added the lemmatize option in the file_search_byWord search. |  
 | 4.6.8 | 2/7/2024 | **1.** fixed bug in NGrams_CoOccurrences_main for Case sensitive option. |  
 | 4.6.7 | 2/6/2024 | **1.** fixed bug in file_search_byWord_main when running the case sensitive/insensitive option. |  
 | 4.6.6 | 2/5/2024 | **1.** added a vocab csv output file when computing 1-grams (charts to be added soon); **2.** fixed potential bug with Stanza not installed in NLP_menu_main when selecting Setup default NLP parsers & annotators... **3.** fixed a bug in data_visualization_main_1 with the Treemap option. |  
