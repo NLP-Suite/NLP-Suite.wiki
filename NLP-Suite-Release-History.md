@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 4.7.1 | 2/20/2024 | **Fixed bugs with word embeddings and word sense induction algorithms. |  
+| 4.7.1 | 2/20/2024 | **1.** Fixed bugs with word embeddings and word sense induction algorithms. |  
 | 4.7.0 | 2/16/2024 | **1.** fixed bugs and improved the Word Sense Induction algorithms (via BERT). |  
 | 4.6.9 | 2/11/2024 | **1.** fixed a bug in the display of headers in file_search_byWord; **2.** added the lemmatize option in the file_search_byWord search. |  
 | 4.6.8 | 2/7/2024 | **1.** fixed bug in NGrams_CoOccurrences_main for Case sensitive option. |  
