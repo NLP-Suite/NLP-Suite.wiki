@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.7.5 | 3/23/2024 | **1.** added videos to several GUIs; **2.** added the TIPS files to the GIS_Google_Earth_main GUI. |  
 | 4.7.4 | 3/17/2024 | **1.** added the BERT topic modeling option to the MALLET and Gensim topic modeling options; **2.** fixed a bug in MALLET heatmap | 
 | 4.7.3 | 3/6/2024 | **1.** added more search options to the file search ALL options GUI; **2.** fixed several data-dependent bugs by trapping errors; **3.** added options to the BERT word sense induction. | 
 | 4.7.2 | 3/1/2024 | **1.** added headers to MALLET output csv files; **2.** fixed bugs with docx to txt converter. |  
