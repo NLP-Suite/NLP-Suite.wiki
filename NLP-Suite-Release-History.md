@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.7.8 | 4/4/2024 | **1.** Uniformed the handling of mwe (multi-word expressions) in spaCy and Stanza for NER and depparse; **2.** added the package check for 'bertopic' in the topic_modeling_main.py to alert the user when the package is not available. |  
 | 4.7.7 | 4/3/2024 | **1.** added BERT topic modeling; **2.** simplified the references to available languages for parsers and annotators; **3.** fixed a bug in NER mwe (multi-word expression) for Stanza. |
 | 4.7.6 | 4/1/2024 | **1.** re-instated the ability of using different languages for parsers and annotators adding several checks of compatibility; **2.** replaced the current WSI (Word Sense Induction) algorithms with new ones. |  
 | 4.7.5 | 3/23/2024 | **1.** added videos to several GUIs; **2.** added the TIPS files to the GIS_Google_Earth_main GUI. |  
