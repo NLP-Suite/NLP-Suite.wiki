@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.8.1 | 4/11/2024 | **1.** fixed a bug in sentence complexity for missing parameter. |  
 | 4.8.0 | 4/7/2024 | **1.** temporarily disconnected GIS mapping when running SVO OpenIE. |  
 | 4.7.9 | 4/6/2024 | **1.** fixed a display bug in the index of Processing location (e.g., 171/341 for geocoding: ...); **2.** fixed a missing display in Google Earth Pro of sentence and document. |  
 | 4.7.8 | 4/4/2024 | **1.** Uniformed the handling of mwe (multi-word expressions) in spaCy and Stanza for NER and depparse; **2.** added the package check for 'bertopic' in the topic_modeling_main.py to alert the user when the package is not available. |  
