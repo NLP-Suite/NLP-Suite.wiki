@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.8.5 | 4/17/2024 | **1.** completely uniformed the output of CoreNLP, spaCy, Stanza SVO. | 
 | 4.8.4 | 4/16/2024 | **1.** Fixed bug in Stanza SVO; **2.** uniformed output for spaCy and Stanza SVO. |  
 | 4.8.3 | 4/15/2024 | **1.** Fixed the NLTK download bugs; **2.** Fixed display of NER values for Stanza in NER_main GUI; **3.** Fixed bugs in SVO extraction for spaCy (Stanza still giving problems). |  
 | 4.8.2 | 4/14/2024 | **1.** Fixed a number of minor bugs in the sentence_analysis_main GUI. |  
