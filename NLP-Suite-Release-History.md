@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 4.8.7 | 4/19/2024 | **1. fixed a potential bug with the display of output files in the WordNet GUI. | 
+| 4.8.7 | 4/19/2024 | **1.** fixed a potential bug with the display of output files in the WordNet GUI. | 
 | 4.8.6 | 4/19/2024 | **1.** added a checkbox to the search_byWord_main to allow the option of searching for search words CO-OCCURRING the same sentence/document; **2.** edited the TIPS files for style_analysis, function_words_analysis, and verb_analysis. | 
 | 4.8.5 | 4/17/2024 | **1.** completely uniformed the output of CoreNLP, spaCy, Stanza SVO. | 
 | 4.8.4 | 4/16/2024 | **1.** Fixed bug in Stanza SVO; **2.** uniformed output for spaCy and Stanza SVO. |  
