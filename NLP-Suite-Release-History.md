@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.8.8 | 4/20/2024 | **1.** Fixed a bug in the chart for abstract/concreteness scores in the style analysis GUI; **2.** fixed a bug in the output of Punctuation as figures of pathos (?!) in the style analysis GUI. | 
 | 4.8.7 | 4/19/2024 | **1.** fixed a potential bug with the display of output files in the WordNet GUI. | 
 | 4.8.6 | 4/19/2024 | **1.** added a checkbox to the search_byWord_main to allow the option of searching for search words CO-OCCURRING the same sentence/document; **2.** edited the TIPS files for style_analysis, function_words_analysis, and verb_analysis. | 
 | 4.8.5 | 4/17/2024 | **1.** completely uniformed the output of CoreNLP, spaCy, Stanza SVO. | 
