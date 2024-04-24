@@ -2,6 +2,8 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
+**WE ARE WORKING ON A NEW WEB-BASED APPROACH TO THE INSTALLATION AND RUNNING OF THE NLP SUITE BASED ON DOCKER. CLICK [HERE](https://github.com/NLP-Suite/nlp-suite-runner) TO PREVIEW.** 
+
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the **freeware, open source** NLP Suite package.  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
