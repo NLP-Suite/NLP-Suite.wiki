@@ -4,7 +4,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 - **Wei Dai** (Spring 2021 - Present)  
   Co-developed with Rafael the GitHub repository pages; developed the auto NLP Suite installation scripts; completed the development of the Gensim approach to topic modeling; contributed to fixing a number of minor bugs  
 - **Rafael Piloto** (Spring 2021 - Present)  
-  Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs  
+  Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs; in the Spring 2024 managed the team that started converting the NLP Suite to a web-based approach sing Docker
 - **Ayan-Yue Gupta** (Spring 2023 - Present)  
   Added the Word Sense Induction algorithms based on BERT word embeddings and K-means to the NLP Suite
 - **Simon/Shuyang Bian** (Fall 2022 - Present)  
