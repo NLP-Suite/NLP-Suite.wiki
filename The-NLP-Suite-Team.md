@@ -9,7 +9,7 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 Worked on converting the NLP Suite to a web-based approach using Docker
 - **Calla Gong** (Spring 2024)  
 Worked on converting the NLP Suite to a web-based approach using Docker
-- **Isaac/William Light** (Spring 2024)  
+- **Isaac (William) Light** (Spring 2024)  
 Worked on converting the NLP Suite to a web-based approach using Docker
 - **Sherry Rui** (Spring 2024)  
 Worked on converting the NLP Suite to a web-based approach using Docker
