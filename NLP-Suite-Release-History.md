@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.9.0 | 4/26/2024 | **1.** export the "feats" field for the Stanza parser and POS annotator. feats contains valuable information on verb Mood (e.g, indicative, imperative, subjunctive) not available in Stanford CoreNLP. |  
 | 4.8.9 | 4/22/2024 | **1.** added the case sensitive checkbox for case sensitive searches for categorical data in data_visualization_1_main.py; **2.** improved the user messages for Sunburst and treemap options; **3.** fixed several bugs arising from NUL values in the data. | 
 | 4.8.8 | 4/20/2024 | **1.** Fixed a bug in the chart for abstract/concreteness scores in the style analysis GUI; **2.** fixed a bug in the output of Punctuation as figures of pathos (?!) in the style analysis GUI. | 
 | 4.8.7 | 4/19/2024 | **1.** fixed a potential bug with the display of output files in the WordNet GUI. | 
