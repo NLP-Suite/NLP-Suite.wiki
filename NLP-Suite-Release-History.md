@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 4.9.2 | 7/1/2024 | **1.** rewrote the Stanza_functions_util; **2.** rewrote the SVO functions to account for multi-word expressions for PERSON, ORGANIZATION, and LOCATION, which can be social actors; **3.** rewrote the visualization function for the CoNLL table analyzer. |  
+| 4.9.2 | 7/1/2024 | **1.** rewrote the Stanza_functions_util; **2.** rewrote the SVO functions to account for multi-word expressions for PERSON, ORGANIZATION, and LOCATION, which can be social actors; **3.** rewrote the visualization functions for the CoNLL table analyzer. |  
 | 4.9.1 | 6/24/2024 | **1.** improved the Sankey charts; **2.** improved the Treemap charts; **3.** added the bubble charts; **4.** added separate TIPS files for each available specialized chart; **5.** fixed display bugs in the SVO for Sankey charts; **6.** fixed a bug in the display of dates in the description field for Google Earth Pro; **7.** rewrote the co-occurrences and word searches greatly reducing the time of execution (from 3 hours on the Chinese Government Work Reports searches to 10 minutes) and adding new options (e.g., co-occurrences within sentences). |  
 | 4.9.0 | 4/26/2024 | **1.** export the "feats" field for the Stanza parser and POS annotator. feats contains valuable information on verb Mood (e.g, indicative, imperative, subjunctive) not available in Stanford CoreNLP. |  
 | 4.8.9 | 4/22/2024 | **1.** added the case sensitive checkbox for case sensitive searches for categorical data in data_visualization_1_main.py; **2.** improved the user messages for Sunburst and treemap options; **3.** fixed several bugs arising from NUL values in the data. | 
