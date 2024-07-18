@@ -37,7 +37,7 @@ Worked on converting the NLP Suite to a web-based approach using Docker
   Completed and extended the generalized Stanford CoreNLP annotator, wrote several search functions and split document functions
 - **Matthew Chau** (Spring 2021)  
   Implemented the SENNA parser for SVO extraction
-- **Wenqin Dong** (Spring 2019 - Present)  
+- **Wenqin Dong** (Spring 2019 - Fall 2021)  
   Wrote/improved some of the fundamental scripts behind the NLP Suite: Stanford CoreNLP parser, completed the work for the SVO extraction, completed the work for the shape of stories script, extended the plagiarism function based on Lucene for the social_science_social_research_main
 - **Yilin Dong** (Spring 2018 - Spring 2019)  
   Greatly improved the nominalization algorithm, converted all NLP Python 2 scripts to Python 3, wrote some of the scripts behind the social_science_social_research_main
