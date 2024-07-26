@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.9.6 | 7/15/2024 | **1.** fixed function name bug for vocabulary analysis in style_analysis_main for NLTK unusual words; **2.** added the options of turning ON or OFF all reminders for ALL GUIs; **3.** added the TIPS file TIPS_NLP_Multi-Word Expressions (MWE) & Light Verb Constructions (LVC).pdf to the SVO GUI. |  
 | 4.9.5 | 7/15/2024 | **1.** fixed bugs in Stanford_CoreNLP_util when processing sentence splitter, and NER annotators from parsers_annotators_main; **2.** fixed bug in GIS in processing dates for Google Earth Pro; **3.** continued development of DB_PCACE_data_analyzer functions and added the TIPS file. |  
 | 4.9.4 | 7/6/2024 | **1.** fixed a filename bug in Stanza SVO; **2.** increased the accuracy of SVO extraction by adding str str(full_name.split()) in the function def replace_words_with_full_namesor such names as Chiang Kai-shek would not be replaced and would keep shek; **3.** continued to improve the functions in the GUI DB_PCACE_data_analyzer. | 
 | 4.9.3 | 7/3/2024 | **1.** fixed bugs in the NGrams_CoOccurrences_main GUI to compute n-grams; **2.** fixed bugs in the DB_PCACE_data_analyzer_main GUI. |  
