@@ -3,6 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.9.9 | 7/29/2024 | **1.** SVO minor changes  | 
+| 4.9.8 | 7/28/2024 | **1.** SVO minor changes  | 
 | 4.9.7 | 7/28/2024 | **1.** fixed a bug in the CoNLL_table_analyzer for function words; **2.** added error messages in SVO when processing Light Verb Constructions (LVC). |  
 | 4.9.6 | 7/15/2024 | **1.** fixed function name bug for vocabulary analysis in style_analysis_main for NLTK unusual words; **2.** added the options of turning ON or OFF all reminders for ALL GUIs; **3.** added the TIPS file TIPS_NLP_Multi-Word Expressions (MWE) & Light Verb Constructions (LVC).pdf to the SVO GUI. |  
 | 4.9.5 | 7/15/2024 | **1.** fixed bugs in Stanford_CoreNLP_util when processing sentence splitter, and NER annotators from parsers_annotators_main; **2.** fixed bug in GIS in processing dates for Google Earth Pro; **3.** continued development of DB_PCACE_data_analyzer functions and added the TIPS file. |  
