@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 4.9.9 | 8/5/2024 | **1.** fixed bug with BERT sentiment analysis moving by 2 documents instead of 1 in Processing file... **2.** improved all the algorithms in the file_cleaner_util. |  
 | 4.9.8 | 7/29/2024 | **1.** SVO minor changes  | 
 | 4.9.7 | 7/28/2024 | **1.** fixed a bug in the CoNLL_table_analyzer for function words; **2.** added error messages in SVO when processing Light Verb Constructions (LVC). |  
 | 4.9.6 | 7/15/2024 | **1.** fixed function name bug for vocabulary analysis in style_analysis_main for NLTK unusual words; **2.** added the options of turning ON or OFF all reminders for ALL GUIs; **3.** added the TIPS file TIPS_NLP_Multi-Word Expressions (MWE) & Light Verb Constructions (LVC).pdf to the SVO GUI. |  
