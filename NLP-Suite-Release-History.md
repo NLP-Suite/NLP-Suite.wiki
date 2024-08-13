@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 5.0.0 | 8/5/2024 | **1.** added the subdir output for the style analysis functions; **2.** added the option of exporting the subtree data in the CoNLL_table_analyzer for Clause Analysis. | 
 | 4.9.9 | 8/5/2024 | **1.** fixed bug with BERT sentiment analysis moving by 2 documents instead of 1 in Processing file... **2.** improved all the algorithms in the file_cleaner_util. |  
 | 4.9.8 | 7/29/2024 | **1.** SVO minor changes  | 
 | 4.9.7 | 7/28/2024 | **1.** fixed a bug in the CoNLL_table_analyzer for function words; **2.** added error messages in SVO when processing Light Verb Constructions (LVC). |  
