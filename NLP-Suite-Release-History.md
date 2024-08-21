@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 5.0.2 | 8/21/2024 | **1.** improved the user-friendliness of sentiment analysis GUI; **2.** improved the error messages for Java heap space error; **3.** fixed a bug in the statistics txt GUI. |  
 | 5.0.1 | 8/19/2024 | **1.** added the iconic vocabulary analysis to the style analysis functions. |  
 | 5.0.0 | 8/5/2024 | **1.** added the subdir output for the style analysis functions; **2.** added the option of exporting the subtree data in the CoNLL_table_analyzer for Clause Analysis. | 
 | 4.9.9 | 8/5/2024 | **1.** fixed bug with BERT sentiment analysis moving by 2 documents instead of 1 in Processing file... **2.** improved all the algorithms in the file_cleaner_util. |  
