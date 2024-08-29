@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 5.0.5 | 8/29/2024 | **1.** edited the LVC_verb_obj_obl_json.txt to export the object in SVO extractor; **2.** added the option of using a csv dictionary file for spell checking (TO BE COMPLETED). | 
 | 5.0.4 | 8/26/2024 | **1.** added TIPS files for all charts. **2.** improved the user interaction when creating colormap/heatmap charts.| 
 | 5.0.3 | 8/21/2024 | **1.** added slider widgets for min-rating and max-standard deviation to the iconic word function; **2.** improved the I/O operation in statistics_txt_main; **3.** added the Iconic language TIPS file. |  
 | 5.0.2 | 8/21/2024 | **1.** improved the user-friendliness of sentiment analysis GUI; **2.** improved the error messages for Java heap space error; **3.** fixed a bug in the statistics txt GUI. |  
