@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
-| 5.0.8 | 9/13/2024 | **1.** added the category parameter from GUI and util of bubble charts; **2.** added the selection of colors for bubble chart (TO BE COMPLETED) |  
+| 5.0.8 | 9/13/2024 | **1.** removed the category parameter from GUI and util of bubble charts; **2.** added the selection of colors for bubble chart (TO BE COMPLETED) |  
 | 5.0.7 | 9/2/2024 | **1.** added the function add_missing_blank_after_punctuation in file_cleaner_util to deal with missing blanks after punctuation (TO BE COMPLETED). |  
 | 5.0.6 | 8/31/2024 | **1.** improved the user interaction of the spell_checker_main and implemented the dataframe reading of the "true" value spelling dictionary (TO BE COMPLETED). | 
 | 5.0.5 | 8/29/2024 | **1.** edited the LVC_verb_obj_obl_json.txt to export the object in SVO extractor; **2.** added the option of using a csv dictionary file for spell checking (TO BE COMPLETED). | 
