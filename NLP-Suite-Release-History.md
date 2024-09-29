@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 5.1.0 | 9/29/2024 | **1.** extended to all _main scripts the new way of dealing with input config files based on corpus names rather than script name. |  
 | 5.0.9 | 9/22/2024 | **1.** fixed a bug in the display of the topic_modeling_main GUI; **2.** removed the path from the heatmap chart in MALLET topic modeling; **3.** completely rewrote the approach to selecting the corpus to work on; eliminated the config name based on the GUI name and selected instead the name of the corpus. |  
 | 5.0.8 | 9/13/2024 | **1.** removed the category parameter from GUI and util of bubble charts; **2.** added the selection of colors for bubble chart (TO BE COMPLETED) |  
 | 5.0.7 | 9/2/2024 | **1.** added the function add_missing_blank_after_punctuation in file_cleaner_util to deal with missing blanks after punctuation (TO BE COMPLETED). |  
