@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- | 
+| 5.1.2 | 11/21/2024 | **1.** improved the user interaction in the CoNLL_table_analyzer GUI for the -K +K words with a "option not available" message; **2.** improved the user interaction for the installation of NLTK resources; **3.** improved the spell-checker algorithm; **4.** continued the generalization of the DB_PCACE_data_analyzer; **5.** edited the sentiment analysis and shape of stories GUIs for Large Language Models. |  
 | 5.1.1 | 10/8/2024 | **1.** fixed a bug in the CoNLL table analyzer when a date is present in the CoNLL table; **2.** added the option of sing a previously-computed word-distance csv file in Word2Vec GUI. TO BE COMPLETED. | 
 | 5.1.0 | 9/29/2024 | **1.** extended to all _main scripts the new way of dealing with input config files based on corpus names rather than script name. |  
 | 5.0.9 | 9/22/2024 | **1.** fixed a bug in the display of the topic_modeling_main GUI; **2.** removed the path from the heatmap chart in MALLET topic modeling; **3.** completely rewrote the approach to selecting the corpus to work on; eliminated the config name based on the GUI name and selected instead the name of the corpus. |  
