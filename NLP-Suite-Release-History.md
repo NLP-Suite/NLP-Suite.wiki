@@ -2,7 +2,8 @@
 **[Open the download page](https://github.com/NLP-Suite/NLP-Suite/releases)** to **download and install the current release** of the **freeware, open-source** NLP Suite package.  
 
 | Release Version  | Date | Changes | 
-| ---------------- | ---- | ------- | 
+| ---------------- | ---- | ------- |
+| 5.1.4 | 12/26/2024 | **1.** fixed bug in YAGO output for Document ID; **2.** added visual charts to DBpedia and YAGO; **3.** fixed minor bug in file_search_byWord with missing pd import. | 
 | 5.1.3 | 11/26/2024 | **1.** fixed a bug in 2-way Sankey charts. |  
 | 5.1.2 | 11/21/2024 | **1.** improved the user interaction in the CoNLL_table_analyzer GUI for the -K +K words with a "option not available" message; **2.** improved the user interaction for the installation of NLTK resources; **3.** improved the spell-checker algorithm; **4.** continued the generalization of the DB_PCACE_data_analyzer; **5.** edited the sentiment analysis and shape of stories GUIs for Large Language Models. |  
 | 5.1.1 | 10/8/2024 | **1.** fixed a bug in the CoNLL table analyzer when a date is present in the CoNLL table; **2.** added the option of sing a previously-computed word-distance csv file in Word2Vec GUI. TO BE COMPLETED. | 
