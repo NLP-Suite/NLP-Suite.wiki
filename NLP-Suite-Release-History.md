@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 5.1.7 | 2/1/2025 | **1.** improved the display of wordclouds using a csv file in input with different colors for different columns; **2.** added extra GUI options dropdown menu to the wordclouds_main GUI; **3.** fixed bugs in the statistics_csv_main algorithms. |
 | 5.1.6 | 1/29/2025 | **1.** fixed a bug in the CoNLL_table_analyzer search; **2.** added the wordclouds display of search results with results of Searched token/word in red and Co-occurring token/word in blue. | 
 | 5.1.5 | 1/22/2025 | **1.** fixed several problems in the wordclouds display in wordclouds_main.py when using a csv file in input, whether a CoNLL file or a csv file. |  
 | 5.1.4 | 12/26/2024 | **1.** fixed bug in YAGO output for Document ID; **2.** added visual charts to DBpedia and YAGO; **3.** fixed minor bug in file_search_byWord with missing pd import. | 
