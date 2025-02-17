@@ -3,7 +3,8 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
-| 6.2.0 | 2/15/2025 | **1.** added the option 'Normalize by document size' to the data transformation menu, so as to display the message that all charts involving multiple documents are always automatically normalized by document size; **2.** in file_search_byWord_util to remove the line words_ = tokenize_stanza_text(stanzaPipeLine(docText)) were words_ was never used but used computational resources in an already slow routine; **3.** fixed package dependency issues in topic_modeling_main GUI. | 
+| 5.2.1 | 2/17/2025 | **1.** fixed bug in BERT word-sense-induction algorithm. | 
+| 5.2.0 | 2/15/2025 | **1.** added the option 'Normalize by document size' to the data transformation menu, so as to display the message that all charts involving multiple documents are always automatically normalized by document size; **2.** in file_search_byWord_util to remove the line words_ = tokenize_stanza_text(stanzaPipeLine(docText)) were words_ was never used but used computational resources in an already slow routine; **3.** fixed package dependency issues in topic_modeling_main GUI. | 
 | 5.1.9 | 2/4/2025 | **1.** fixed a bug in the CoNLL_table_search due to the header name "Word/Token"; **2.** added a more stringent check of the IOError in charts_Excel_util. | 
 | 5.1.8 | 2/3/2025 | **1.** added the option of adding a Wordcloud image title; **2.** fixed a bug in the style_analysis_util. | 
 | 5.1.7 | 2/1/2025 | **1.** improved the display of wordclouds using a csv file in input with different colors for different columns; **2.** added extra GUI options dropdown menu to the wordclouds_main GUI; **3.** fixed bugs in the statistics_csv_main algorithms. |
