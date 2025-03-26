@@ -2,7 +2,7 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
-A NEW WEB VERSION OF THE NLP SUITE BASED ON $${\color{red}DOCKER}$$ IS NOW AVAILABLE.  \
+A NEW WEB BASED $${\color{red}DOCKER}$$ VERSION IS NOW AVAILABLE.  \
 THE DOCKER VERSION IS MUCH EASIER TO INSTALL, ALTHOUGH FOR NOW IS NOT AS COMPLETE.\n
 CLICK [HERE](https://github.com/NLP-Suite/nlp-suite-runner) to open the page to **DOWNLOAD, INSTALL, AND RUN THE DOCKER VERSION.** 
 
