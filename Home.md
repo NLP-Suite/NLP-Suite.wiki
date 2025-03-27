@@ -6,7 +6,8 @@ A NEW WEB BASED $$\textcolor{red}{\text{DOCKER}}$$ **BETA VERSION** IS NOW AVAIL
 THE DOCKER VERSION IS MUCH EASIER TO INSTALL, ALTHOUGH FOR NOW IS NOT AS COMPLETE.  \
 CLICK [HERE](https://github.com/NLP-Suite/nlp-suite-runner) to open the page to **DOWNLOAD, INSTALL, AND RUN THE DOCKER VERSION.** 
 
-Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the **freeware, open source** NLP Suite package.  
+
+For the current-stable non-docker version based on TKinter GUIs, click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the **current release** of the **freeware, open source** NLP Suite package.  
 
 Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
 
