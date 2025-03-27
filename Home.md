@@ -6,7 +6,7 @@ Two versions are available of the **freeware, open source $$\textcolor{red}{\tex
    1. a new web-based docker BETA version;  
    2. a non-docker version based on TKinter GUIs.  
 
-For the $$\textcolor{red}{\text{DOCKER}}$$ **BETA VERSION** of the NLP Suite, ://github.com/NLP-Suite/nlp-suite-runner) CLICK [HERE](https
+For the $$\textcolor{red}{\text{DOCKER}}$$ **BETA VERSION** of the NLP Suite, CLICK [HERE](https://github.com/NLP-Suite/nlp-suite-runner) 
 to open the page to **DOWNLOAD, INSTALL, AND RUN THE DOCKER VERSION.** 
 THE DOCKER VERSION IS MUCH EASIER TO INSTALL, ALTHOUGH FOR NOW IS NOT AS COMPLETE as the current-stable TKinter version.  \
 
