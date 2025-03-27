@@ -2,7 +2,9 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
-Two versions are available of the **freeware, open source** NLP SUITE: a new web-based docker BETA version and a non-docker version based on TKinter GUIs.  \
+Two versions are available of the **freeware, open source NLP SUITE**:  \
+   1. a new web-based docker BETA version;  \
+   2. a non-docker version based on TKinter GUIs.  \
 
 For the $$\textcolor{red}{\text{DOCKER}}$$ **BETA VERSION** of the NLP Suite, ://github.com/NLP-Suite/nlp-suite-runner) CLICK [HERE](https
 to open the page to **DOWNLOAD, INSTALL, AND RUN THE DOCKER VERSION.** 
