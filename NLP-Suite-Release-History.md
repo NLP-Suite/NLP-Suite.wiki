@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 5.2.5 | 4/10/2025 | **1.** improved the GUI display of widgets in the WordNet GUI; **2.** improved the speed of SVO processing. |  
 | 5.2.4 | 4/4/2025 | **1.** improved the GIS_main GUI with hover-over effects and open Google_Earth GUI; **2.** improved the speed of SVO extractor. |  
 | 5.2.3 | 2/22/2025 | **1.** added the button View grammar to the DB_PCACE_data_analyzer_main GUI to display a selected database grammar; **2.** removed a 0 entry in the CoreNLP PCFG clausal tag column output; **3.** added a clausal_tags.csv output to the CoreNLP PCFG parser. |  
 | 5.2.2 | 2/20/2025 | **1**, added adverbs, adjectives, and ratio of content words vs. junk words in the CoNLL_table_analyzer_main.py GUI. |  
