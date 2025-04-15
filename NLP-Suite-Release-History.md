@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
-| 5.2.6 | 4/14/2025 | **1.** fixed a bug in SVO extraction for null values in the data; **2.** fixed the display of the run button and other buttons in the knowledge_graphs_WordNet_main GUI. |  
+| 5.2.6 | 4/14/2025 | **1.** fixed a bug in SVO extraction for null values in the data; **2.** fixed the display of the RUN button and other buttons in the knowledge_graphs_WordNet_main GUI. |  
 | 5.2.5 | 4/10/2025 | **1.** improved the GUI display of widgets in the WordNet GUI; **2.** improved the speed of SVO processing. |  
 | 5.2.4 | 4/4/2025 | **1.** improved the GIS_main GUI with hover-over effects and open Google_Earth GUI; **2.** improved the speed of SVO extractor. |  
 | 5.2.3 | 2/22/2025 | **1.** added the button View grammar to the DB_PCACE_data_analyzer_main GUI to display a selected database grammar; **2.** removed a 0 entry in the CoreNLP PCFG clausal tag column output; **3.** added a clausal_tags.csv output to the CoreNLP PCFG parser. |  
