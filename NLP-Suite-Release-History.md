@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 5.2.7 | 4/20/2025 | **1.** changed the timed alert to the use of an obsolete Stanford CoreNLP version to a reminder; **2.** fixed a bug with coreference of possessive pronouns (my) with a pronoun antecedent (I). | 
 | 5.2.6 | 4/14/2025 | **1.** fixed a bug in SVO extraction for null values in the data; **2.** fixed the display of the RUN button and other buttons in the knowledge_graphs_WordNet_main GUI. |  
 | 5.2.5 | 4/10/2025 | **1.** improved the GUI display of widgets in the WordNet GUI; **2.** improved the speed of SVO processing. |  
 | 5.2.4 | 4/4/2025 | **1.** improved the GIS_main GUI with hover-over effects and open Google_Earth GUI; **2.** improved the speed of SVO extractor. |  
