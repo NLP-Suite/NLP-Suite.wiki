@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 5.2.9 | 5/15/2025 | **1.** further improved the GUI of the DB_PCACE_data_analyzer_main.py; **2.** tracked the error def participant_simplex waiting for a solution; **3.** fixed an error with the Stanford CoreNLP quote annotator. |  
 | 5.2.8 | 5/13/2025 | **1.** improved the GUI of the DB_PCACE_data_analyzer_main.py; **2.** added the treemap, sunburst, colormap visuals to the SVO extracted via DB_PCACE_data_analyzer_main.py (in addition to Gephi and Sankey graphs); **3.** improved the TIPS behind the DB_PCACE_data_analyzer_main. |  
 | 5.2.7 | 4/20/2025 | **1.** changed the timed alert to the use of an obsolete Stanford CoreNLP version to a reminder; **2.** fixed a bug with coreference of possessive pronouns (my) with a pronoun antecedent (I). | 
 | 5.2.6 | 4/14/2025 | **1.** fixed a bug in SVO extraction for null values in the data; **2.** fixed the display of the RUN button and other buttons in the knowledge_graphs_WordNet_main GUI. |  
