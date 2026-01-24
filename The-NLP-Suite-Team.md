@@ -7,6 +7,9 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
   Co-developed with Wei the GitHub repository pages; contributed to fixing a number of minor bugs; in the Spring 2024 designed the new web-based approach to the NLP-Suite and new installation based on Docker and managed the team that worked on the project 
 - **Evan Amaya** (Fall 2025)  
 Worked on converting the NLP Suite to a web-based approach using Docker 
+- **Changmin Lee** (Fall 2025)  
+- **Ellen Noh** (Fall 2025)  
+Worked on converting the NLP Suite to a web-based approach using Docker 
 - **Aiden Amaya** (Spring 2024)  
 Worked on converting the NLP Suite to a web-based approach using Docker
 - **Calla Gong** (Spring 2024)  
