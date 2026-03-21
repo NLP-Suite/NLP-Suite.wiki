@@ -3,7 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
-| 5.3.1 | 3/21/2026 | **1.** 1.improved many functions in DB_PCACE_data_analyzer_util; **2.** fixed a bug in the plot function; **3.** added the option of exporting the file type in the file_manager_main with a bar chart of the frequency values. |  
+| 5.3.1 | 3/21/2026 | **1.** improved many functions in DB_PCACE_data_analyzer_util; **2.** fixed a bug in the plot function; **3.** added the option of exporting the file type in the file_manager_main with a bar chart of the frequency values. |  
 | 5.3.0 | 8/9/2025 | **1.** fixed a bug in SVO extraction (Issue 1601 SVO filter option); **2.** improved the output filename and chart titles for the Stanford CoreNLP NER annotator; **3.** added bar chart visuals in the semantic triplet extractor in DB_PCACE_data_analyzer_main.py; **4.** added semantic triplet, Subject, Verb, Object identifiers to the output of  the semantic triplet extractor in DB_PCACE_data_analyzer_main.py; **5.** continued to generalize the code of DB_PCACE_data_analyzer_main.py across different datasets with different grammar setups. |  
 | 5.2.9 | 5/15/2025 | **1.** further improved the GUI of the DB_PCACE_data_analyzer_main.py; **2.** tracked the error def participant_simplex waiting for a solution; **3.** fixed an error with the Stanford CoreNLP quote annotator. |  
 | 5.2.8 | 5/13/2025 | **1.** improved the GUI of the DB_PCACE_data_analyzer_main.py; **2.** added the treemap, sunburst, colormap visuals to the SVO extracted via DB_PCACE_data_analyzer_main.py (in addition to Gephi and Sankey graphs); **3.** improved the TIPS behind the DB_PCACE_data_analyzer_main. |  
