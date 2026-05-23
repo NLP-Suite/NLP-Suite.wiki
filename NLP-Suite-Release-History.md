@@ -3,6 +3,7 @@
 
 | Release Version  | Date | Changes | 
 | ---------------- | ---- | ------- |
+| 5.3.3 | 5/23/2026 | **1.** continued work on the functions in DB_PCACE_data_analyzer _main and _util and extensively modified the DB_SQL_main and DB_SQL_util via Claude code. **2.** Added several new visualization options and auto-fill of fields in the GUIs. |
 | 5.3.2 | 5/18/2026 | **1.** extensively modified the functions in DB_PCACE_data_analyzer _main and _util via Claude. |
 | 5.3.1 | 3/21/2026 | **1.** improved many functions in DB_PCACE_data_analyzer_util; **2.** fixed a bug in the plot function; **3.** added the option of exporting the file type in the file_manager_main with a bar chart of the frequency values. |  
 | 5.3.0 | 8/9/2025 | **1.** fixed a bug in SVO extraction (Issue 1601 SVO filter option); **2.** improved the output filename and chart titles for the Stanford CoreNLP NER annotator; **3.** added bar chart visuals in the semantic triplet extractor in DB_PCACE_data_analyzer_main.py; **4.** added semantic triplet, Subject, Verb, Object identifiers to the output of  the semantic triplet extractor in DB_PCACE_data_analyzer_main.py; **5.** continued to generalize the code of DB_PCACE_data_analyzer_main.py across different datasets with different grammar setups. |  
