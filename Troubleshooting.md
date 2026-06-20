@@ -1,113 +1,75 @@
 ### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-## Troubleshooting NLP Installation
-- [Verify Installation](#verify-installation): **MUST READ**
-  - [Verify Anaconda Installation (STEP1)](#Verify-Anaconda-Installation-STEP1)
-  - [Verify NLP Suite Installation (STEP2)](#Verify-NLP-Suite-Installation-STEP2)
-  - [Verify NLP Suite Startup](#Verify-NLP-Suite-Startup)
-- [Common Errors](#common-errors)
-  - [Corrupt or Rushed Installation](#corrupt-or-rushed-installation)
-  - [Missing Python Module or Package](#missing-python-module-or-package)
-  - [Anaconda Directory Already Exists](#anaconda-directory-already-exists)
-- [Troubleshooting Mac](#troubleshooting-mac)  
-  - [zsh vs bash](#zsh-vs-bash)
-  - [Developer cannot be verified warning](#Developer-cannot-be-verified-warning)
-- [Troubleshooting Windows](#troubleshooting-windows)
-  - [Microsoft C++](#Microsoft-C)
+# Troubleshooting
+
+## Standalone Application (PyInstaller build)
+
+### Windows
+
+| Problem | Solution |
+|---------|----------|
+| **"Windows protected your PC"** (SmartScreen) | Click **More info** → **Run anyway**. This only appears the first time. |
+| **"VCRUNTIME140.dll not found"** or similar DLL error | Install the [Microsoft Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) (free, one-time install), then try again. |
+| **Antivirus blocks or quarantines NLP_Suite.exe** | Some antivirus programs flag unsigned PyInstaller executables. Add the NLP_Suite folder to your antivirus exclusion list. |
+| **App starts but immediately closes** | Open a Command Prompt, navigate to the NLP_Suite folder, and run `NLP_Suite.exe` from the command line to see the error message. |
+| **"Permission denied" writing output files** | Make sure your output folder (default: `Documents\NLP_output`) is not read-only. Try running as Administrator if the problem persists. |
+
+### macOS
+
+| Problem | Solution |
+|---------|----------|
+| **"NLP_Suite cannot be opened because it is from an unidentified developer"** | Use the **NLP Suite Mac Setup** app (included in the download) to remove the quarantine. Click **Remove Quarantine from Executable** and **Remove Quarantine from Folder**, then click **Open NLP Suite**. |
+| **"NLP_Suite is damaged and can't be opened"** | Use the Mac Setup app to remove quarantine. If that doesn't work, open Terminal and run: `xattr -cr /path/to/NLP_Suite` (drag the NLP_Suite file into Terminal to get the path). |
+| **"NLP_Suite cannot be opened because Apple cannot check it for malicious software"** | Same fix — use the Mac Setup app to remove quarantine. |
+| **Mac Setup app itself is blocked** | Right-click **NLP Suite Mac Setup** in Finder → **Open** → click **Open** in the dialog. The Setup app only needs to be unblocked once. |
+| **App crashes on launch with no error** | Open Terminal, navigate to the NLP_Suite folder, and run `./NLP_Suite` to see the error output. |
+
+### Both Platforms
+
+| Problem | Solution |
+|---------|----------|
+| **First run: "No config file found"** | Normal — the app creates default config files automatically on first launch. If it fails, check that your Documents folder exists and is writable. |
+| **Stanza model download fails** | Stanza downloads language models on first use (~525 MB for English). Check your internet connection. If behind a proxy, set the `HTTPS_PROXY` environment variable. |
+| **spaCy model download fails** | Same as Stanza — requires internet on first use (~50 MB for the English model). Run the NLP Suite once with a working connection to download the models. |
+| **BERT model download is slow** | BERT models (up to ~3 GB total) are downloaded from Hugging Face on first use of each BERT feature. This is normal and only happens once per model. Check your internet connection if the download stalls. |
+| **Charts/visualizations don't open** | Check that your default browser is set. Plotly charts open as HTML files in your browser. PNG charts open in your default image viewer. |
+| **"No module named X" error** | This should not happen with the standalone build. If it does, [report the issue](https://github.com/NLP-Suite/NLP-Suite/issues) with the full error message. |
+| **Output files are empty** | Check that your input files are valid (UTF-8 encoded txt or csv). Check the output folder — files may have been written to a subdirectory. |
 
 ---
 
-## Verify Installation
+## Running from Source (developer setup)
 
-Use these steps to check that the installation of STEP1 and STEP2 have performed correctly.
+If you are running the NLP Suite from source code rather than the standalone build:
 
-### Verify Anaconda Installation (STEP1)**  
+### Verify your environment
 
-Open a command prompt/terminal and type `conda activate`  
-- **Correct Anaconda installation**  
-  Depending upon your machine, Mac or Windows, if Anaconda is **correctly installed**, you should see this. 
-  - **Mac**  
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_OK_Mac.png?raw=true)  
-  - **Windows**  
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/anaconda_OK_Windows.png?raw=true)  
+```bash
+# Check Python version (3.10+ required)
+python --version
 
-- **Incorrect Anaconda installation**  
-  Depending upon your machine, Mac or Windows, if Anaconda is **not correctly installed**, you should see this. Run STEP1 again and look for any errors.
-  - **Mac**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Anaconda_not_OK_Mac.png?raw=true)  
-  - **Windows**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/anaconda_not_OK_Windows.png?raw=true)  
-  
-**If something went fundamentally wrong in installing Anaconda in STEP1, you may need to delete Anaconda all together and start over. HOW DO YOU DO THAT? Open command line/prompt and type**  
-rm -rf ~/anaconda  
-Press Enter to execute the command and run STEP1 again.  
+# Check that key packages are installed
+python -c "import stanza; print(stanza.__version__)"
+python -c "import nltk; print(nltk.__version__)"
+python -c "import plotly; print(plotly.__version__)"
+```
 
-### **Verify NLP Suite Installation (STEP2)**  
+### Common errors
 
-STEP2 will always end the installation with the line 'Process completed' or 'Installation complete'. HOWEVER, ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PACKAGES. CHECK THE LONG LIST IN TERMINAL/COMMAND LINE FOR ANY ERRORS. You can use the CTRL+F command to search for such words as "error," "fail."   
-
-Open a command prompt/terminal and type `conda activate NLP`
-NLP must be in caps since the conda activate command is **case sensitive**. Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Anaconda-and-Python#What-is-an-Anaconda-environment) for **information on conda commands and environments**.
-If the conda activate NLP command gives you an error, you most likely did not run STEP 2 successfully. Try again and look for any errors. **Raise an Issue in GitHub**.  
-
-### **Verify NLP Suite Startup**  
-
-   Double click your appropriate "run" script and ensure you are able to see the following welcome message:  
-
-   ![image](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/nlp-welcome.png)  
-   (The NLP Graphical User Interface (GUI) after downloading, installing, and running the `NLP_welcome_main.py`)
+| Problem | Solution |
+|---------|----------|
+| **ModuleNotFoundError** | Install the missing package: `pip install <package-name>`. See the [install page](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite) for the full list. |
+| **NLTK resource not found** | Run `python -c "import nltk; nltk.download('wordnet'); nltk.download('punkt'); nltk.download('averaged_perceptron_tagger')"` |
+| **Tkinter not found** | On Linux: `sudo apt install python3-tk`. On macOS with Homebrew Python: `brew install python-tk`. Anaconda includes tkinter by default. |
+| **Stanford CoreNLP connection refused** | CoreNLP requires Java 8+ and must be running as a server. Consider using **Stanza** instead (pure Python, no Java). |
 
 ---
 
-## Common Errors
+## Reporting Issues
 
-### Corrupt or Rushed Installation
+If your problem is not listed above:
 
-When installing, there are various software programs that are being downloaded in the background and may take time to install properly. You **must wait before moving on to the next step/script** until you see that the current installation has completed. You can notice that the script has completed when you see the terminal is prompting you for another command:
-
-![mac](https://code2care.org/zsh/move-from-zsh-to-bash-shell-macos/images/Move%20from%20Zsh%20to%20Bash%20Shell%20macOS%20Terminal%20Example.png)
-
-![windows](https://upload.wikimedia.org/wikipedia/commons/b/b3/Command_Prompt_on_Windows_10_RTM.png)
-
----
-
-### Anaconda Directory Already Exists
-
-While running STEP 1, if you see `ERROR: File or Directory already exists: <PATH>`:
-1. Visit that path by opening a terminal and paste `open <PATH>`
-2. Delete that main folder
-
-EX: So if I get the error: `ERROR: File or Directory already exists: /Users/NLP-Suite/anaconda`
-Then I should delete the `anaconda` folder in `/Users/NLP-Suite/anaconda`
-
----
-
-### Missing Python Module or Package
-
-When running the NLP Suite, you may run into "package does not exist" errors or something similar. To fix this problem open your terminal/command prompt and type the following (each line followed by a RETURN):  
-
-Please, read the wiki section on [pip install packages & NLP environment](https://github.com/NLP-Suite/NLP-Suite/wiki/pip-install).
-
----
-
-## Troubleshooting Mac
-
-### zsh vs bash
-
-  Since macOS 10.15 (Catalina) the default macOS shell has been switched from `bash` to `zsh`. The NLP-Suite setup script has been optimized for zsh not bash. If you encounter errors with the installation of some Python packages (e.g., Stacy), most likely you are running bash. To ensure that you are running `zhs` open a terminal and type `chsh -s /bin/zsh`.  
-If you are running `bash`, open a terminal and enter `conda init bash`. Then run `STEP2` again.
-  [What Is ZSH?](https://en.wikipedia.org/wiki/Z_shell)
-
-### Developer cannot be verified warning  
-
-  Visit [The App Is From an Unidentified Developer](https://support.apple.com/en-us/HT202491) to fix the problem:  
-
-  ![mac](https://support.apple.com/library/content/dam/edam/applecare/images/en_US/macos/Big-Sur/macos-big-sur-alert-unverified-developer.png)
-
----
-
-## Troubleshooting Windows
-
-### Microsoft C++  
-
-Some of the Python packages (e.g., wordclouds) require the freeware (Community edition) Microsoft Visual C++ 14.0 or greater. If the installation of these packages gives an error because you do not have C++ on your machine, you will need to install it. Please, read the wiki section [Microsoft C++](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-External-Software#Microsoft-C) under **Installing External Software**.
+1. Note the **exact error message** (copy-paste from the terminal/command line)
+2. Note your **platform** (Windows 10/11, macOS version, Intel/Apple Silicon)
+3. Note whether you are using the **standalone build** or **running from source**
+4. [Open an issue](https://github.com/NLP-Suite/NLP-Suite/issues) with this information
