@@ -1,5 +1,5 @@
 - [Mission Statement & Target Audience](#Mission-Statement--Target-Audience)  
-- [**What the NLP Suite Does**](https://github.com/NLP-Suite/NLP-Suite/wiki/What-the-NLP-Suite-Does) page for more information.
+- [**What the NLP Suite Does**](https://github.com/NLP-Suite/NLP-Suite/wiki/What-the-NLP-Suite-Does)  
 - [License](#License)  
 - [How to Cite the NLP Suite](#How-to-Cite-the-NLP-Suite)  
 
