@@ -13,55 +13,6 @@ The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with
 
 ---
 
-## What the NLP Suite does
-
----
-
-The NLP Suite provides an **easy-to-use one-stop shop for many Natural Language Processing (NLP) tasks**. The NLP Suite relies on three different freeware cutting-edge parsers and annotators - [spaCy](https://spacy.io//), [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/), [Stanza](https://stanfordnlp.github.io/stanza/) -  to carry out many of these tasks, in particular: 
-- sentence splitting  
-- tokenizing  
-- lemmatizing  
-- Part-of-Speech (POS) tagging
-- DepRel (Dependency Relation)  
-- NER (Named Entity Recognition)
-- parser (via several different types of parsing algorithms: spaCy, Stanford CoreNLP, Stanza)
-- specialized annotators (e.g., gender, dialogue, normalized time references, coreference, sentiment analysis)
-
-Beyond the spaCy, Stanford CoreNLP, and Stanza tools, the NLP Suite provides a broad range of options for **automatic textual analysis** including the cutting-edge **BERT**
- 
-- sentiment analysis (and related calculation and visualization of the `shape of stories`)
-- knowledge-base annotators (DBpedia, YAGO, WordNet)
-- Subject-Verb-Object (SVO) extractor (based on Stanford CoreNLP EnhancedDependencies++, OpenIE, spaCy, Stanza)
-- topic modelling (via Mallet and Gensim)  
-- Word2Vec (word embeddings via BERT and Gensim)
-- geocoding and mapping, automatically going from texts to maps (via Stanford CoreNLP NER annotator, Nominatim or Google, and Google Earth Pro and Google Maps)
-- n-grams and co-occurrences with related viewer
-- word clouds
-- text readability and sentence complexity measures  
-- nominalization
-
-The NLP Suite provides a wide range of **data visualization tools**: from geographic maps, to wordclouds, network graphs, charts of all kinds, Sankey charts, sunburst charts, boxplots, treemaps, color maps.
-
-The NLP Suite also provides a wide range of **pre-processing tools** such as   
-- file type converters from pdf/docx to txt 
-- file mergers and splitters
-- file checkers and cleaners  
-  - utf-8 compliance checker
-  - spelling checkers
-- document similarities  
-- data handling scripts, such as `database and SQL`  
-
-The tools in the NLP Suite operate at the **corpus** level, i.e., on a large set of documents, at the **individual document** level, and at the **sentence level**.
-
-![image](https://github.com/NLP-Suite/NLP-Suite/assets/79026295/cacffe99-8d12-407d-b180-29a934f23291)
-
-### Unique Selling Proposition (USP)  
-
-The **Unique Selling Proposition (USP)** of the NLP Suite is its **easiness of use**. The NLP Suite interacts with the user with a set of user-friendly GUIs (**Graphical User Interface**) (over 50 GUIs at present), each GUI with `hover-over help` on most widgets, `HELP buttons`, `ReadMe buttons`, `reminder messages` that the user can turn On and Off, `videos`, and `TIPS files` for extensive explanations of the algorithms behind the GUIs (over 150 TIPS files for all GUIs at present).  
-
-Click [**here**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) for more information on the NLP Suite architecture.
-
----
 
 ## License  
 
