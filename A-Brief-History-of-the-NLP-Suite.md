@@ -1,3 +1,5 @@
+### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+
 The idea of the NLP Suite came out of **Franzosi**'s life-long work on computer-assisted textual analysis using [**PC-ACE**](https://pc-ace.com/) (Program for Computer-Assisted Coding of Events) and of the recent teaching of **Big/Small Data & Visualization (Emory Soc/Ling/QTM 446W)** in the Spring semester of **2016**. To the handful of NLP Java files in PC-ACE written by **Alberto Purpura** in the Fall 2016, we started adding a few Python scripts written by students (e.g., a Python wrapper of Stanford CoreNLP). These Python scripts were run from command line independently of PC-ACE, could only process one or a handful of files, were not user friendly and were very buggy and slow. 
 
 In the Spring semester of **2019**, with **Jack Hester** as TA, we worked hard to improve the Python algorithms and to introduce Graphical User Interface (GUI) in Tkinter for the major scripts. 
