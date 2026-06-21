@@ -1,4 +1,3 @@
-# How to Cite the NLP Suite
 
 ```
 Franzosi, Roberto. 2020. NLP Suite: A collection of natural language processing and visualization tools GitHub: https://github.com/NLP-Suite/NLP-Suite/wiki
