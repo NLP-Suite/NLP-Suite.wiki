@@ -1,4 +1,4 @@
-## NLP Suite Architecture
+### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
 **The NLP Suite is expanding in functions and help files on a weekly basis.** The current release consists of:
 
