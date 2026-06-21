@@ -12,4 +12,4 @@
 
 [**Supported Systems & Languages**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages)  
 
-[**Installation Instructions for the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)  
+[**Installation Instructions for the NLP Suite**](https://github.com/NLP-Suite/NLP-Suite/wiki/Installation-Instructions-for-the-NLP-Suite)  
