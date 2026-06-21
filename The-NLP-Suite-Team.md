@@ -1,5 +1,3 @@
-# The NLP Suite Team
-
 [**Join the team!!!**](#Join-the-team)
 
 The NLP Suite was developed by **Roberto Franzosi** at **Emory University** with the help of many current and past **Emory undergraduate students**:
