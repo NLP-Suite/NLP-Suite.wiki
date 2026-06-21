@@ -1,7 +1,5 @@
 ### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
 
-# Installation Instructions for the NLP Suite
-
 ## Quick Install (recommended)
 
 The NLP Suite is distributed as a standalone application — no Python, Anaconda, or Java installation required.
