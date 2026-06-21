@@ -2,30 +2,60 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
-Two versions are available of the **freeware, open source $$\textcolor{red}{\text{NLP SUITE}}$$**: 
-   1. a new web-based docker BETA version;  
-   2. a non-docker version based on TKinter GUIs.  
+Ah! The wiki Home page got reverted or lost the content we created. The GitHub wiki Home page is separate from the repo README.md.
 
-CLICK [HERE](https://github.com/NLP-Suite/nlp-suite-runner) to open the page to **DOWNLOAD, INSTALL, AND RUN THE $$\textcolor{red}{\text{DOCKER}}$$ VERSION.** 
-THE DOCKER VERSION IS MUCH EASIER TO INSTALL, ALTHOUGH FOR NOW IS NOT AS COMPLETE as the current-stable TKinter version.  
+You need to **manually edit the Home wiki page** and restore the correct content. Click **Edit** on that page and replace it with the README.md content:
 
-CLICK **[HERE](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the `download` page and install the $$\textcolor{red}{\text{current-stable}}$$ non-docker version based on TKinter GUIs.  
+```markdown
+# NLP Suite
 
-Click **[here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)** to view `Release history`, a complete list of **bug fixes and new algorithms** for **current and past NLP Suite releases**.   
+**A freeware, open-source package for Natural Language Processing and visualization**
 
-- [Watch YouTube NLP Suite videos](https://www.youtube.com/@NLPsuite)  
-- [What is the NLP Suite](#What-is-the-NLP-Suite)  
-- [A brief history of the NLP Suite](#A-brief-history-of-the-NLP-Suite)  
+The NLP Suite provides humanists and social scientists a wide range of computational tools for the analysis and visualization of text data — no programming required. Our target user is someone with little-to-no NLP expertise.
 
-![NLP Suite logo](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/logo-small.png?raw=true)  
-  
-## What is the NLP Suite
+## Get Started
 
-In an age of BIG DATA, the purpose of the `freeware, open-source` **NLP Suite** is rather to provide humanists and social scientists a wide range of **computational tools for the analysis and visualization of smaller datasets,** the more typical datasets humanists and social scientists use (e.g., the works of one Nobel Prize winner, a handful of in-depth interviews, a few thousand newspaper articles).
+**[Download and install the NLP Suite](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)** — download a zip, extract, and double-click. No Python, Anaconda, or Java installation needed.
 
-Furthermore, the NLP Suite is designed for non-specialists, for scholars with **no knowledge or little knowledge of Natural Language Processing.** As Rafael Piloto puts it, **our target user is a fourth grader**.
+Available for:
+- **Windows** 10/11 (64-bit)
+- **macOS** (Apple Silicon — M1/M2/M3/M4/M5)
 
-The NLP Suite runs on either **Windows** or **Mac** **Operating Systems**. Many of the core algorithms of the current release of the NLP Suite work for the **English Language** only (e.g., Stanford CoreNLP, WordNet). Check out [**supported OS & language**](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-&-Languages).
+## What Can It Do?
 
-The **NLP Suite is a freeware, open source package**, nearly all written in `Python`, that for specialized tasks relies on a wide range of `freeware Python packages and external software` (from Stanford CoreNLP to Stanza, Gephi, Google Earth Pro, Google Maps, MALLET, SENNA, WordNet). 
+The NLP Suite offers 50+ GUIs covering:
 
+- **Text analysis** — tokenization, lemmatization, POS tagging, named entity recognition, dependency parsing, coreference resolution, SVO extraction
+- **Sentiment & emotion analysis** — BERT, Stanza, VADER, SentiWordNet, ANEW, hedonometer, NRC emotion wheel (with Plutchik visualization)
+- **Topic modeling** — Gensim LDA, MALLET
+- **Word embeddings** — BERT, Gensim Word2Vec
+- **Knowledge graphs** — WordNet aggregation, DBpedia, YAGO
+- **Data visualization** — geographic maps (Google Earth, Folium), network graphs (Gephi, vis.js), word clouds, Sankey charts, sunburst charts, boxplots, treemaps, heatmaps, timelines, and more
+- **Corpus tools** — n-grams, co-occurrences, text readability, style analysis
+- **File handling & pre-processing** — file conversion (PDF/DOCX/RTF to TXT), file merging/splitting, spell checking, filename standardization, file searching, duplicate detection, encoding validation
+- **Style analysis & corpus statistics** — sentence complexity (Yngve, Frazier, subordination ratio, dependency distance), lexical diversity (TTR, MTLD, vocd-D), readability scores (Flesch, Gunning Fog, Coleman-Liau), character emotion arcs, entity timelines, frequency distributions, word type/token ratio
+
+## Key Features
+
+- **No programming needed** — everything is accessed through graphical user interfaces with ? help buttons and hover-over tooltips
+- **Self-contained** — the standalone build bundles Python, Stanza, spaCy, NLTK, WordNet, BERT, and 50+ other packages
+- **150+ TIPS files** — extensive documentation accessible from every GUI
+- **Sample data included** — start testing immediately on first launch
+
+## Resources
+
+- [Install the NLP Suite](https://github.com/NLP-Suite/NLP-Suite/wiki/Install-the-NLP-Suite)
+- [Supported Systems & Languages](https://github.com/NLP-Suite/NLP-Suite/wiki/Supported-Systems-Languages)
+- [NLP Suite Architecture](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture)
+- [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
+- [Release History](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)
+- [Report an issue](https://github.com/NLP-Suite/NLP-Suite/issues)
+
+## Development
+
+Created by Roberto Franzosi at Emory University. Licensed under the GNU General Public License.
+
+See the [About](https://github.com/NLP-Suite/NLP-Suite/wiki/About) page for citation information and the [NLP Suite Team](https://github.com/NLP-Suite/NLP-Suite/wiki/The-NLP-Suite-Team) page for contributors.
+```
+
+That restores the proper Home page with the TOC structure.
