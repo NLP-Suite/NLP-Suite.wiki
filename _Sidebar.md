@@ -12,4 +12,4 @@
 
 [Supported Systems & Languages](Supported-Systems-Languages)
 
-[Install the NLP Suite](Install-the-NLP-Suite)
+[Installation of the NLP Suite](Installation-of-the-NLP-Suite)
