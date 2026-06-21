@@ -5,8 +5,8 @@
 [**About**](https://github.com/NLP-Suite/NLP-Suite/wiki/About)  
 &emsp;[**What the NLP Suite Does**](https://github.com/NLP-Suite/NLP-Suite/wiki/What-the-NLP-Suite-Does)  
 &emsp;[**The history**](https://github.com/NLP-Suite/NLP-Suite/wiki/A-brief-history-of-the-NLP-Suite)  
-&emsp;[**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#License)  
-&emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/About/#How-to-cite-the-NLP-Suite)  
+&emsp;[**License**](https://github.com/NLP-Suite/NLP-Suite/wiki/License)  
+&emsp;[**How to cite**](https://github.com/NLP-Suite/NLP-Suite/wiki/How-to-cite-the-NLP-Suite)  
 &emsp;[**The Team**](https://github.com/NLP-Suite/NLP-Suite/wiki/The-NLP-Suite-Team)  
 &emsp;[**Watch YouTube NLP Suite videos**](https://www.youtube.com/@NLPsuite)  
 
