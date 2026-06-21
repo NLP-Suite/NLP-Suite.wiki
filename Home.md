@@ -2,11 +2,6 @@
 
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?col=Green&label=Latest%20Version)  
 
-Ah! The wiki Home page got reverted or lost the content we created. The GitHub wiki Home page is separate from the repo README.md.
-
-You need to **manually edit the Home wiki page** and restore the correct content. Click **Edit** on that page and replace it with the README.md content:
-
-```markdown
 # NLP Suite
 
 **A freeware, open-source package for Natural Language Processing and visualization**
