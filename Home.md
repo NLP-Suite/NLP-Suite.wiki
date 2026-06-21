@@ -40,7 +40,7 @@ The NLP Suite offers 50+ GUIs covering:
 - [NLP Suite Architecture](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture)
 - [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
 - [Release History](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History)
-- [The History](https://github.com/NLP-Suite/NLP-Suite/wiki/A Brief History of the NLP Suite)
+- [The History](https://github.com/NLP-Suite/NLP-Suite/wiki/A-Brief-History-of-the-NLP-Suite)
 - [Report an issue](https://github.com/NLP-Suite/NLP-Suite/issues)
 
 ## Development
