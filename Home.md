@@ -1,3 +1,5 @@
+### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
+
 **A freeware, open-source package for Natural Language Processing and visualization**
 
 The NLP Suite provides humanists and social scientists a wide range of computational tools for the analysis and visualization of text data — no programming required. Our target user is someone with little-to-no NLP expertise.
