@@ -1,166 +1,175 @@
 ### NLP Suite  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/NLP-Suite/NLP-Suite?color=Green&label=Latest%20Version)  
-- [Download the NLP Suite](#Download-the-NLP-Suite)  
-- [Unzip the downloaded NLP-Suite file](#Unzip-the-downloaded-NLP-Suite-file)  
-  [setup Mac/setup Windows folders](#setup-Macsetup-Windows-folders)  
-  [Mac/Windows executable files](#MacWindows-executable-files)  
- [Run executable files](#Run-executable-files)  
-- [Install Anaconda (STEP1)](#Install-Anaconda-STEP1)  
-  [Verify Anaconda installation](#Verify-Anaconda-installation)  
-- [Install NLP Suite (STEP2)](#Install-NLP-Suite-STEP2)  
-  [Install Git](#Install-Git)  
-  [Verify NLP Suite installation](#Verify-NLP-Suite-installation)  
-- [Update NLP Suite](#Update-NLP-Suite)  
-- [Run NLP Suite](#Run-NLP-Suite)  
-  [Verify NLP Suite Startup](#Verify-NLP-Suite-startup)  
-- [NLP environment shortcut (STEP3)](#NLP-environment-shortcut-STEP3)
-- [External freeware software](#External-freeware-software)
-- [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting)
+# Install the NLP Suite
 
-## Download the NLP Suite  
+## Quick Install (recommended)
 
-Click **[here](https://github.com/NLP-Suite/NLP-Suite/releases)** to open the download page and download the complete **current release** of the NLP Suite.  
-  Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Release-History) to view the **NLP Suite Release History**.  
+The NLP Suite is distributed as a standalone application — no Python, Anaconda, or Java installation required.
 
----
+### 1. Download
 
-## Unzip the downloaded NLP-Suite file  
+1. Go to [Releases](https://github.com/NLP-Suite/NLP-Suite/releases)
+2. Download the latest zip for your platform:
+   - `NLP-Suite-windows-x64` (Windows 10/11)
+   - `NLP-Suite-mac-arm64` (macOS Apple Silicon — M1/M2/M3/M4/M5)
 
- Once you download the zipped NLP Suite file, unzip it. 
-1. The folder should be called **NLP-Suite**. 
-2. You can place the NLP-Suite folder **anywhere you want on your laptop** (e.g., C:\Program Files (x86) or Desktop).
+No GitHub account needed.
 
-The extracted content should be like this in Mac and Windows.
+### System Requirements
 
-- **Mac**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/NLP_folder_Mac.png?raw=true)  
-- **Windows**  
-  ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/NLP_folder_Windows.png?raw=true)  
+| Resource | Minimum |
+|----------|---------|
+| Free disk space | **5 GB minimum**; **8 GB** with BERT features; **~10 GB** with all optional software (see breakdown below) |
+| Internet | Required for first run (model downloads) and for optional features (geocoding, web scraping) |
+| RAM | 4 GB (8 GB recommended for large corpora) |
 
----
+#### Disk space breakdown
 
-### setup Mac/setup Windows folders  
+| Component | Size | When downloaded |
+|-----------|------|-----------------|
+| Installer zip | ~1.5–2 GB | Initial download |
+| Extracted application | ~3.5 GB | On extraction |
+| Stanza English model | ~525 MB | First time you run a Stanza analysis |
+| spaCy English model | ~50 MB | First time you run a spaCy analysis |
+| NLTK data (wordnet, punkt, etc.) | Bundled | Already included in the installer |
+| BERT models (NER, similarity, topic modeling, WSI) | Up to ~3 GB | Only if you use BERT features, downloaded on first use of each |
+| MALLET (topic modeling) | ~50 MB | Only if you use MALLET; external download (see below) |
+| Stanford CoreNLP | ~550 MB | Only if you use CoreNLP instead of Stanza; requires Java |
+| Java JDK | ~300 MB | Only if you use Stanford CoreNLP |
+| Google Earth Pro | ~50 MB | Only if you use KML/Google Earth visualizations; Folium (included) is an alternative |
 
-Depending upon your machine, Mac or Windows, enter the `setup_Mac` or `setup_Windows` folder. They will look like this, with a handful of **executable files** that you will need to run to setup the NLP Suite.  
-  - **Mac**  
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Mac_setup_folder.png?raw=true)  
-  - **Windows**  
-   ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_setup_folder.png?raw=true)  
+### 2. Extract
 
-### Mac/Windows executable files  
+- **Windows:** Right-click the downloaded zip → **Extract All**
+- **macOS:** Double-click the zip in Finder
 
-What are executable files? Executable files are files that can run in command prompt/terminal. They have different extensions in Mac and Windows: `.command for Mac`, `.bat for Windows`.  
+### 3. Run
 
-### Run executable files
+#### Windows
 
-How do you run executable files? Mac and Windows run their executable files (.bat and .command) differently.  
-- **Mac** You execute a .command file by *right-clicking* on it, selecting *open*, and clicking *install* if prompted.  
-- **Windows** You execute a .bat file by *double clicking* on it.
+Double-click **NLP_Suite.exe** in the extracted folder.
 
----
+If Windows shows **"Windows protected your PC"**:
+1. Click **More info**
+2. Click **Run anyway**
 
-## Install Anaconda (STEP1)  
+This only happens the first time.
 
-Depending upon your machine, Mac or Windows, enter the `setup_Mac` or `setup_Windows` folder and run `STEP1-install_anaconda.command` (Mac) or `STEP1-install_anaconda.bat` (Windows).  
+#### macOS
 
-The STEP1 executable will install Anaconda. **Anaconda** is a distribution required by Python - the main programming language of the NLP Suite - to simplify package management and deployment. You will need Anaconda to run the NLP Suite, in case Anaconda is not installed on your machine. **No Anaconda, no NLP Suite.** Running STEP1 if Anaconda is already installed will not do anything. The script will simply exit. **No harm done!**   
+The download includes **NLP Suite Mac Setup.app** — use it to launch the NLP Suite for the first time:
 
----
+1. Double-click **NLP Suite Mac Setup**
+2. Click **Select NLP Suite Folder** and point it to the extracted `NLP_Suite` folder
+3. Click **Remove Quarantine from Executable** — this clears the macOS Gatekeeper block
+4. Click **Remove Quarantine from Folder** — allows all bundled files to run
+5. Click **Open NLP Suite**
 
-## Verify Anaconda installation  
+After the first launch, you can also run **NLP_Suite** directly by double-clicking it.
 
-Click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-Anaconda-installation-STEP1) to make sure all went well with the installation of Anaconda. **No Anaconda, no NLP Suite.**
+> **Why is this needed?** macOS blocks unsigned applications downloaded from the internet (Gatekeeper). The Setup app removes this quarantine flag so the NLP Suite can run. This is a one-time step.
 
----
+### 4. First Run
 
-## Install NLP Suite (STEP2)  
+On the very first launch, the NLP Suite automatically creates two default configuration files so you can start testing right away:
 
-Depending upon your machine, Mac or Windows, run `STEP2-install_NLP-Suite.command` (Mac) or `STEP2-install_NLP-Suite.ps1` (Windows). For Windows, the extension ps (Powershell) is required because the file installs an icon shortcut at the end. You will need to run `STEP2-install_NLP-Suite.ps1` through right-click -> run using Powershell  
+| Setting | Default value |
+|---------|--------------|
+| Input folder | `lib/sampleData/newspaperArticles` (bundled sample texts) |
+| Output folder | `~/Documents/NLP_output` (your Documents folder) |
+| NLP package | Stanza |
+| Language | English |
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_Powershell.png?raw=true)
-
-  The STEP2 executable will install all the NLP Suite Python and Java scripts. **No STEP2, no NLP Suite.** You can run STEP2 multiple times, if you wish. **No harm done!**  
-
-  **Running STEP2 may take several minutes, please be patient.**  
-
-  STEP2 of the NLP Suite installation process requires the freeware **Git** installed on your machine. 
-
-  **The Python package WordCloud requires the freeware computer language C++ installed on your machine. On a Mac, C++ typically comes already installed. In Windows, it may or may not. If you do not have C++ already installed, the installation of the package will fail, with errors. Please, read the page on Installing External Software.**
- 
-Step2, in Windows (but not in Mac!), will also create the **NLP Suite icon** on desktop for easy running of the NLP Suite.  
-
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true)
+You can change these at any time via the **I/O Configuration** options at the top of the main window.
 
 ---
 
-## Install Git
+## What's Included
 
-STEP2 requires the freeware **Git** installed on your machine. You will need to install it, unless it has already been installed on your machine.
+The standalone distribution bundles everything the NLP Suite needs:
 
-### Git for Mac
+- **Python runtime** and all Python packages (Stanza, spaCy, NLTK, BERT, Plotly, matplotlib, etc.)
+- **WordNet** lexical database (via NLTK — no separate download needed)
+- **NRC Emotion Lexicon** for emotion analysis
+- **Sample data** for testing (`lib/sampleData/`)
+- **TIPS** documentation and reminders
 
-Please `download Git for Mac` through [this link](https://git-scm.com/download/mac). The webpage will look like this. Install **Xcode** if you do not have problems with disk space on your machine; otherwise, select the **Binary installer**.
+### What is NOT included
 
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Mac.png?raw=true)
+| Tool | When needed | What to do |
+|------|------------|------------|
+| Stanford CoreNLP | Only if you select CoreNLP as your NLP package | [Download from Stanford](https://stanfordnlp.github.io/CoreNLP/) — but **Stanza** (included) does the same things without Java |
+| Java | Only if you use Stanford CoreNLP | [Download JDK](https://www.oracle.com/java/technologies/downloads/) |
+| Google Earth Pro | Only for KML/Google Earth map visualizations | [Download](https://www.google.com/earth/about/versions/#earth-pro) — or use **Folium** (included) as an alternative |
+| Google Maps API key | Only for Google Maps visualizations | [Get an API key](https://developers.google.com/maps/documentation/javascript/get-api-key) — or use **Folium** (included) |
+| Gephi | Only for network graph visualization | [Download](https://gephi.org/users/download/) |
 
-### Git for Windows
-
-Please `download Git for Windows` through [this link](https://git-scm.com/download/win). The webpage will look like this. The Git website should automatically detect whether you are running a 32-bit or 64-bit machine and just Click here to download the latest. Otherwise, select the 32-bit Git or 64-bit Git installer depending upon your machine. After the download run the exe file.  
-
-![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Git_download_Windows.png?raw=true)
-
----
-
-## Verify NLP Suite installation  
-
-The installation of all Python packages in STEP2 will end with the line 'Process completed' or 'Installation complete.' HOWEVER, **ERRORS COULD HAVE OCCURRED IN THE INSTALLATION OF SPECIFC PYTHON PACKAGES.** Please, read the **Troubleshooting** sections [Verify NLP Suite Installation (STEP2)](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-installation-STEP2) and [Missing Python Module or Package](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#missing-python-module-or-package).  
-
----
-
-## Update NLP Suite    
-
-The NLP Suite is continuously upgraded by the development team with bug fixes and new scripts and functions and made available on GitHub. To ensure that you are always running the latest release of the NLP Suite, the script will automatically check on GitHub for the latest release and update your release every time you exit the NLP Suite main GUI.  
+> **Tip:** For most users, the bundled tools (Stanza, Folium, vis.js) cover all functionality without any additional downloads.
 
 ---
 
-## Run NLP Suite    
+## Developer Setup (run from source)
 
-There are two ways of running the NLP Suite. You can do one or the other to get the same result.  
-- **Windows**  
-  - double click the **NLP_Suite** icon created by the Windows STEP2-install_NLP-Suite.ps1 installation script on your desktop.
+If you want to modify the NLP Suite source code or contribute to development:
 
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/Windows_NLP_desktop_icon.png?raw=true) 
+### Prerequisites
 
-  - Enter the setup_Windows folder and run `run_NLP-Suite.bat`.  
+- [Anaconda](https://www.anaconda.com/download) (Python 3.10+)
+- [Git](https://git-scm.com/downloads)
 
-- **Mac**  
-  Enter the setup_Mac folder and run `run_NLP-Suite.command`.
+### Steps
 
-- **Mac & Windows**  
-  In both Mac and Windows you can run any of the NLP Suite `_main.py` scripts (not the `_util.py` scripts!) directly from command prompt/terminal.  
+```bash
+# Clone the repository
+git clone https://github.com/NLP-Suite/NLP-Suite.git
+cd NLP-Suite
 
-    ![NLP Suite Folder](https://github.com/NLP-Suite/NLP-Suite/blob/current-stable/lib/images/GitHub/run_GUIscript_interminal.png?raw=true)  
+# Create a conda environment
+conda create -n NLP python=3.10 -y
+conda activate NLP
+
+# Install dependencies
+pip install pandas numpy scipy scikit-learn openpyxl xlrd
+pip install stanza spacy nltk gensim textblob textstat nrclex
+pip install langdetect langid autocorrect pyspellchecker fuzzywuzzy
+pip install transformers sentence-transformers
+pip install matplotlib plotly seaborn wordcloud mpld3 kaleido
+pip install folium geopy simplekml shapely geopandas
+pip install requests beautifulsoup4 lxml chardet tqdm psutil
+pip install pdfminer.six python-docx striprtf
+pip install Pillow SPARQLWrapper
+
+# Run the NLP Suite
+python NLP_Suite_main.py
+```
+
+### Branch structure
+
+| Branch | Purpose |
+|--------|---------|
+| `roberto` | Active development — latest features |
+| `current-stable` | Stable release — mirrors `roberto` after testing |
 
 ---
 
-##  Verify NLP Suite startup
+## Troubleshooting
 
-After installing Anaconda and NLP Suite, click [here](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting#Verify-NLP-Suite-startup) to make sure that the NLP Suite fires up correctly.
-
----
-
-## NLP environment shortcut (STEP3)  
-
-**You are nearly there.** You have installed Anaconda and the NLP Suite. There are two more very useful executable files in the setup_Mac and setup_Windows folders: `STEP3-NLP_environment` and `NLP_environment_shortcut_remove`.  
-
-STEP3 will add a shortcut to your command prompt that will allow you to type NLP and automatically be placed into your NLP Anaconda environment as well as in your NLP Suite Directory. THIS COMMAND IS VERY HELPFUL IF YOU NEED TO USE pip TO INSTALL PYTHON PACKAGES; THESE PYTHON PACKAGES MUST BE INSTALLED IN THE NLP ENVIRONMENT, RATHER THAN base, FOR THE NLP SUITE TO WORK. You can remove the NLP alias this script creates by running the NLP_environment_shortcut_remove.bat.
+| Problem | Solution |
+|---------|----------|
+| Windows: "Windows protected your PC" (SmartScreen) | Right-click **NLP_Suite.exe** → **Properties** → click **Unlock** (bottom right) → **OK** or **Apply**. (If that doesn't appear, try clicking **More info** → **Run anyway**) |
+| macOS: "cannot be opened because it is from an unidentified developer" | Use the **NLP Suite Mac Setup** app to remove quarantine, then click **Open NLP Suite** |
+| macOS: "NLP_Suite is damaged and can't be opened" | Use the Mac Setup app to remove quarantine. If that doesn't work, open Terminal and run: `xattr -cr /path/to/NLP_Suite` |
+| First run: no config files found | Normal — the app creates them automatically. If it doesn't, check that your Documents folder is writable |
+| Stanza model download fails | Check your internet connection. Stanza downloads language models on first use (~525 MB for English) |
 
 ---
 
-## External freeware software  
+## Need Help?
 
-You will need a handful of freeware external software (JAVA JDK, Gephi, Google Earth Pro, MALLET, Stanford CoreNLP, WordNet). **No external software, no NLP Suite.** Without these software **you will not be able to do very much with the NLP Suite**.  **Stanford CoreNLP**, in particular, is the basic engine of the NLP Suite analysis of language. And Stanford CoreNLP, in its turns, needs JAVA JDK. 
-
-**After installing the NLP Suite, a GUI will make it very easy for you to install these software packages.**  
+- Click the **?** buttons next to each option in any GUI for explanations
+- Use the **TIPS** and **README** buttons at the bottom of each GUI
+- Visit the [Troubleshooting](https://github.com/NLP-Suite/NLP-Suite/wiki/Troubleshooting) wiki page
+- [Report an issue](https://github.com/NLP-Suite/NLP-Suite/issues)
 
 ---
 
+Visit the [**NLP Suite Architecture**](https://github.com/NLP-Suite/NLP-Suite/wiki/NLP-Suite-Architecture) page for information on the NLP Suite design.
