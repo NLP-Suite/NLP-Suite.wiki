@@ -1,5 +1,3 @@
-# Supported Systems & Languages
-
 ## Supported Operating Systems
 
 | Platform | Status | Notes |
