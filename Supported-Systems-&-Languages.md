@@ -1,16 +1,36 @@
-## Supported Systems
+# Supported Systems & Languages
 
-Ensure your operating system is supported (Windows or Mac).
+## Supported Operating Systems
 
-The following systems have been tested on:
-
-- OS X (intel)
-- Windows 10
-
-The following systems are not officially supported, but have been proven to work:
-
-- OS X (Apple Silicon - using Rosetta)
+| Platform | Status | Notes |
+|----------|--------|-------|
+| **Windows 10/11** (64-bit) | Fully supported | Standalone build available |
+| **macOS** (Apple Silicon — M1/M2/M3/M4/M5) | Fully supported | Standalone build available |
+| **macOS** (Intel) | Run from source | No standalone build currently provided; may be added if needed |
+| **Linux** | Run from source | Not tested extensively; should work with the developer setup |
 
 ## Supported Languages
 
-Starting with release 3.0.0, the NLP Suite greatly expanded the range of languages it can process with the addition of the **Stanford CoreNLP** language models and of the **spaCy** and **Stanza** NLP packages (over sixty different languages for Stanza). Other algorithms only work for the **English Language** (e.g., WordNet).
+The NLP Suite supports **60+ languages** through integration with multiple NLP packages:
+
+| Package | Languages | Used for |
+|---------|-----------|----------|
+| **Stanza** | 60+ languages | Tokenization, POS tagging, NER, lemmatization, dependency parsing, sentiment analysis |
+| **spaCy** | 20+ languages | Tokenization, POS tagging, NER, lemmatization |
+| **BERT** | English + Multilingual | Sentiment analysis (English and multilingual models) |
+
+### English-only features
+
+Some dictionary-based algorithms are available only for English:
+
+- WordNet (noun/verb aggregation)
+- ANEW (sentiment/arousal/dominance)
+- Hedonometer (sentiment)
+- VADER (sentiment)
+- NRC Emotion Wheel (8-emotion analysis)
+- SentiWordNet (sentiment)
+- Style analysis (concreteness, iconicity)
+
+### Setting your language
+
+The NLP Suite language is configured in the **Setup NLP package and corpus language** dialog, accessible from the Setup menu at the bottom of most GUIs. The default is English with Stanza.
