@@ -4,7 +4,7 @@
 
 ## About
 * [What the NLP Suite Does](What-the-NLP-Suite-Does)
-* [The History](The-History)
+* [The History](A Brief History of the NLP Suite)
 * [License](License)
 * [How to Cite](How-to-Cite-the-NLP-Suite)
 * [The Team](The-NLP-Suite-Team)
