@@ -13,3 +13,9 @@
 [Supported Systems & Languages](Supported-Systems-Languages)
 
 [Installation of the NLP Suite](Installation-of-the-NLP-Suite)
+
+[Install External Software](Install-External-Software)
+
+[Troubleshooting](Troubleshooting)
+
+[NLP Suite Architecture](NLP-Suite-Architecture)
